@@ -1,1 +1,81 @@
-{}
+{
+ "name": "Jarvis",
+ "identifier": "app.jarvis.central.source",
+ "subtitle": "Apps do servidor de casa",
+ "sourceURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/altstore.json",
+ "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icon.png",
+ "tintColor": "#3d66ff",
+ "apps": [
+  {
+   "name": "Jarvis",
+   "bundleIdentifier": "app.jarvis.central",
+   "developerName": "Jarvis (servidor de casa)",
+   "subtitle": "Central de Controle do servidor",
+   "localizedDescription": "Central de Controle do servidor Jarvis em tela cheia, com widgets na tela inicial e na tela de bloqueio. Só funciona com a VPN privada do dono.",
+   "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icon.png",
+   "tintColor": "#3d66ff",
+   "category": "utilities",
+   "screenshots": [],
+   "versions": [
+    {
+     "version": "1.0.2",
+     "buildVersion": "2",
+     "date": "2026-12-07T18:35:59Z",
+     "localizedDescription": "Versão automática por build (para atualizar pelo AltStore)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.2/Jarvis-1.0.2.ipa",
+     "size": 1660076,
+     "minOSVersion": "17.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  },
+  {
+   "name": "Conduit",
+   "bundleIdentifier": "app.cogwheel.conduit",
+   "developerName": "cogwheel0 (código aberto)",
+   "subtitle": "App do Open WebUI (IA local Jarvis)",
+   "localizedDescription": "Cliente nativo do Open WebUI (código aberto). IPA oficial das releases do GitHub do autor.",
+   "iconURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/assets/icons/app_icon_square.png",
+   "tintColor": "#3d66ff",
+   "category": "utilities",
+   "screenshots": [],
+   "versions": [
+    {
+     "version": "4.3.1",
+     "buildVersion": "155",
+     "date": "2026-11-11T07:55:42Z",
+     "localizedDescription": "Conduit v4.3.1 (release oficial do GitHub)",
+     "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.1/conduit.ipa",
+     "size": 48367660,
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "4.3.0",
+     "buildVersion": "154",
+     "date": "2026-11-07T16:16:13Z",
+     "localizedDescription": "Conduit v4.3.0 (release oficial do GitHub)",
+     "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.0/conduit.ipa",
+     "size": 45894857,
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "4.2.2",
+     "buildVersion": "153",
+     "date": "2026-10-26T17:41:38Z",
+     "localizedDescription": "Conduit v4.2.2 (release oficial do GitHub)",
+     "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.2.2/conduit.ipa",
+     "size": 45348117,
+     "minOSVersion": "16.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
+  }
+ ],
+ "news": []
+}
