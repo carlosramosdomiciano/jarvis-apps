@@ -7,16 +7,25 @@
  "tintColor": "#3d66ff",
  "apps": [
   {
-   "name": "Jarvis",
+   "name": "Jarvis Home",
    "bundleIdentifier": "app.jarvis.central",
    "developerName": "Jarvis (servidor de casa)",
-   "subtitle": "Central de Controle do servidor",
-   "localizedDescription": "Central de Controle do servidor Jarvis em tela cheia, com widgets na tela inicial e na tela de bloqueio. Só funciona com a VPN privada do dono.",
+   "subtitle": "Central do ecossistema Jarvis",
+   "localizedDescription": "Jarvis Home: a Central do ecossistema Jarvis em tela cheia, com widgets na tela inicial e na tela de bloqueio. Só funciona com a VPN privada do dono.",
    "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icon.png",
    "tintColor": "#3d66ff",
    "category": "utilities",
    "screenshots": [],
    "versions": [
+    {
+     "version": "1.0.4",
+     "buildVersion": "4",
+     "date": "2026-12-07T23:16:42Z",
+     "localizedDescription": "Jarvis Home: novo nome do app e endereço jarvis.tail59b751.ts.net",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.4/Jarvis-1.0.4.ipa",
+     "size": 1660125,
+     "minOSVersion": "17.0"
+    },
     {
      "version": "1.0.3",
      "buildVersion": "3",
