@@ -13,11 +13,37 @@
    "bundleIdentifier": "app.jarvis.central",
    "developerName": "Jarvis · servidor de casa",
    "subtitle": "Central de controle da casa e do servidor",
-   "localizedDescription": "O Jarvis Home é a central de controle do servidor de casa no iPhone e no iPad: tudo o que acontece na casa e na máquina, num só lugar.\n\nO QUE ELE MOSTRA\n• Estado: diagnóstico completo com dezenas de checagens (serviços, containers, acessos, segurança, Home Assistant, IA) e avisos com a sugestão de correção.\n• Desempenho: CPU, memória, GPU, temperatura, disco, rede e mais, com histórico de até 24 horas.\n• Registro: o que mudou nos últimos 14 dias (reinícios, quedas, correções automáticas) e os programas que mais consomem agora.\n• Acessos: atalhos para o Home Assistant, o chat da IA (Conduit), o agente de programação (OpenCode), o painel da IA na nuvem, o terminal SSH (Termius) e a VPN (Tailscale). Cada atalho abre direto o app certo.\n• Ações: reiniciar a IA, o chat ou o Home Assistant com um toque.\n\nWIDGETS\nTela inicial (pequeno, médio e grande) e tela de bloqueio (circular, retangular e em linha), com o estado do servidor, da IA, a memória e os avisos. Atualizam sozinhos a cada ~15 minutos.\n\nSEGURANÇA\n• Sem senha e sem chave dentro do app: o servidor reconhece o aparelho pela identidade da VPN.\n• Só funciona com o Tailscale ligado. Sem a VPN, aparece uma tela com \"Tentar de novo\" e \"Abrir Tailscale\".\n• Nada é exposto na internet: o app fala só com o servidor, pela rede privada.\n\nRequer iOS 17 ou mais novo e acesso autorizado à VPN do servidor.",
+   "localizedDescription": "O Jarvis Home é a central de controle do servidor de casa no iPhone e no iPad: tudo o que acontece na casa e na máquina, num só lugar.\n\nO QUE ELE MOSTRA\n• Estado: diagnóstico completo com dezenas de checagens (serviços, containers, acessos, segurança, Home Assistant, IA) e avisos com a sugestão de correção.\n• Desempenho: CPU, memória, GPU, temperatura, disco, rede e mais, com histórico de até 24 horas.\n• Registro: o que mudou nos últimos 14 dias (reinícios, quedas, correções automáticas) e os programas que mais consomem agora.\n• Acessos: atalhos para o Home Assistant, o chat da IA (Conduit), o agente de programação (OpenCode), o painel da IA na nuvem, o terminal SSH (Termius) e a VPN (Tailscale). Cada atalho abre direto o app certo.\n• Ações: reiniciar a IA, o chat ou o Home Assistant com um toque.\n\nWIDGETS\nTela inicial (pequeno, médio e grande) e tela de bloqueio (circular, retangular e em linha), com o estado do servidor, da IA, a memória e os avisos. Atualizam sozinhos a cada ~15 minutos.\n\nSEGURANÇA\n• Sem senha e sem chave dentro do app: o servidor reconhece o aparelho pela identidade da VPN.\n• Só funciona com o Tailscale ligado. Sem a VPN, aparece uma tela com \"Tentar de novo\" e \"Abrir Tailscale\".\n• Nada é exposto na internet: o app fala só com o servidor, pela rede privada.\n\nRequer iOS 17 ou mais novo e acesso autorizado à VPN do servidor.\n\nAs capturas de tela usam dados fictícios de demonstração.",
    "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icon.png",
    "tintColor": "#3d66ff",
    "category": "utilities",
-   "screenshots": [],
+   "screenshots": [
+    {
+     "imageURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/screenshots/jarvis-home-1-resumo.png",
+     "width": 1290,
+     "height": 2796
+    },
+    {
+     "imageURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/screenshots/jarvis-home-2-desempenho.png",
+     "width": 1290,
+     "height": 2796
+    },
+    {
+     "imageURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/screenshots/jarvis-home-3-servicos.png",
+     "width": 1290,
+     "height": 2796
+    },
+    {
+     "imageURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/screenshots/jarvis-home-4-registro.png",
+     "width": 1290,
+     "height": 2796
+    },
+    {
+     "imageURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/screenshots/jarvis-home-5-acessos.png",
+     "width": 1290,
+     "height": 2796
+    }
+   ],
    "versions": [
     {
      "version": "1.0.4",
