@@ -1,7 +1,9 @@
 {
  "name": "Jarvis",
  "identifier": "app.jarvis.central.source",
- "subtitle": "Apps do servidor de casa",
+ "subtitle": "Apps do ecossistema Jarvis (casa inteligente + IA local)",
+ "description": "Fonte oficial dos apps do Jarvis, o ecossistema que roda num servidor doméstico próprio: automação da casa com Home Assistant, IA local (os modelos rodam no próprio servidor, sem nuvem obrigatória) e monitoramento completo da máquina.\n\nAqui ficam só os instaladores (IPA). O código-fonte é privado e cada IPA é verificado automaticamente antes de ser publicado: nenhuma senha, chave ou endereço interno vai junto.\n\nOs apps só funcionam dentro da VPN privada (Tailscale) do dono do servidor. Para qualquer outra pessoa, eles não acessam nada.\n\nAtualizações chegam sozinhas: cada versão nova do Jarvis Home aparece aqui em até 10 minutos depois de compilada. O Conduit vem direto das versões oficiais do autor.",
+ "website": "https://github.com/carlosramosdomiciano/jarvis-apps",
  "sourceURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/altstore.json",
  "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icon.png",
  "tintColor": "#3d66ff",
@@ -9,9 +11,9 @@
   {
    "name": "Jarvis Home",
    "bundleIdentifier": "app.jarvis.central",
-   "developerName": "Jarvis (servidor de casa)",
-   "subtitle": "Central do ecossistema Jarvis",
-   "localizedDescription": "Jarvis Home: a Central do ecossistema Jarvis em tela cheia, com widgets na tela inicial e na tela de bloqueio. Só funciona com a VPN privada do dono.",
+   "developerName": "Jarvis · servidor de casa",
+   "subtitle": "Central de controle da casa e do servidor",
+   "localizedDescription": "O Jarvis Home é a central de controle do servidor de casa no iPhone e no iPad: tudo o que acontece na casa e na máquina, num só lugar.\n\nO QUE ELE MOSTRA\n• Estado: diagnóstico completo com dezenas de checagens (serviços, containers, acessos, segurança, Home Assistant, IA) e avisos com a sugestão de correção.\n• Desempenho: CPU, memória, GPU, temperatura, disco, rede e mais, com histórico de até 24 horas.\n• Registro: o que mudou nos últimos 14 dias (reinícios, quedas, correções automáticas) e os programas que mais consomem agora.\n• Acessos: atalhos para o Home Assistant, o chat da IA (Conduit), o agente de programação (OpenCode), o painel da IA na nuvem, o terminal SSH (Termius) e a VPN (Tailscale). Cada atalho abre direto o app certo.\n• Ações: reiniciar a IA, o chat ou o Home Assistant com um toque.\n\nWIDGETS\nTela inicial (pequeno, médio e grande) e tela de bloqueio (circular, retangular e em linha), com o estado do servidor, da IA, a memória e os avisos. Atualizam sozinhos a cada ~15 minutos.\n\nSEGURANÇA\n• Sem senha e sem chave dentro do app: o servidor reconhece o aparelho pela identidade da VPN.\n• Só funciona com o Tailscale ligado. Sem a VPN, aparece uma tela com \"Tentar de novo\" e \"Abrir Tailscale\".\n• Nada é exposto na internet: o app fala só com o servidor, pela rede privada.\n\nRequer iOS 17 ou mais novo e acesso autorizado à VPN do servidor.",
    "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icon.png",
    "tintColor": "#3d66ff",
    "category": "utilities",
@@ -53,9 +55,9 @@
   {
    "name": "Conduit",
    "bundleIdentifier": "app.cogwheel.conduit",
-   "developerName": "cogwheel0 (código aberto)",
-   "subtitle": "App do Open WebUI (IA local Jarvis)",
-   "localizedDescription": "Cliente nativo do Open WebUI (código aberto). IPA oficial das releases do GitHub do autor.",
+   "developerName": "cogwheel0 (código aberto, GPL-3.0)",
+   "subtitle": "Converse com a IA local do Jarvis",
+   "localizedDescription": "Conduit é um app nativo e de código aberto para o Open WebUI. No ecossistema Jarvis, é o jeito de conversar com a IA que roda no próprio servidor de casa (modelos locais, sem enviar as conversas para empresas de IA).\n\n• Conversas com respostas em tempo real, histórico e anexos.\n• Entrada por voz e interface pensada para iPhone e iPad.\n• Conecta pela VPN privada do servidor, com a conta do Open WebUI.\n\nEsta fonte distribui o IPA OFICIAL publicado pelo autor (cogwheel0/conduit no GitHub), sem nenhuma modificação: só os links das versões são listados aqui.",
    "iconURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/assets/icons/app_icon_square.png",
    "tintColor": "#3d66ff",
    "category": "utilities",
@@ -95,5 +97,18 @@
    }
   }
  ],
- "news": []
+ "featuredApps": [
+  "app.jarvis.central"
+ ],
+ "news": [
+  {
+   "title": "Fonte do Jarvis renovada",
+   "identifier": "fonte-renovada-2026-12-07",
+   "caption": "Descrições completas do Jarvis Home e do Conduit: o que cada app faz, widgets e segurança.",
+   "date": "2026-12-07T23:30:00Z",
+   "tintColor": "#3d66ff",
+   "appID": "app.jarvis.central",
+   "notify": false
+  }
+ ]
 }
