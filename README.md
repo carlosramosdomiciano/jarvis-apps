@@ -48,9 +48,17 @@ A Central de Controle do servidor no iPhone e no iPad.
 - **Widgets:** tela inicial (pequeno, médio e grande) e tela de bloqueio (circular, retangular e em linha), atualizados a cada ~15 min.
 - **iOS 17 ou mais novo.**
 
-### Conduit
-App nativo e de código aberto ([cogwheel0/conduit](https://github.com/cogwheel0/conduit), GPL-3.0) para o Open WebUI. No Jarvis, é o chat com a IA local: respostas em tempo real, voz, imagens e arquivos.
-Esta fonte só aponta para o **IPA oficial** publicado pelo autor, sem nenhuma modificação.
+### Conduit — app de terceiros (não é deste projeto)
+
+> **Autor:** cogwheel ([@cogwheel0](https://github.com/cogwheel0)) · **Licença:** GPL-3.0
+> **Site oficial:** <https://conduit.mobile> · **Código:** [github.com/cogwheel0/conduit](https://github.com/cogwheel0/conduit)
+> **Lojas oficiais:** [App Store](https://apps.apple.com/app/id6749840287) · [Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit)
+
+Cliente nativo e de código aberto para o [Open WebUI](https://github.com/open-webui/open-webui): conversa com a IA do seu próprio servidor (inclusive modelos locais via Ollama) ou com APIs compatíveis com OpenAI, com respostas em tempo real, voz, imagens e arquivos. O app sozinho não traz IA: precisa de um servidor seu.
+
+**O que esta fonte faz com ele:** só **aponta** para o IPA oficial nas [Releases do autor](https://github.com/cogwheel0/conduit/releases), para que ele apareça no SideStore/AltStore junto com o Jarvis Home. Nenhum arquivo do Conduit é hospedado, modificado ou recompilado aqui, e as versões acompanham automaticamente as publicações dele. Se você usa a App Store, prefira a versão oficial de lá. Suporte e problemas vão para o [GitHub do autor](https://github.com/cogwheel0/conduit/issues).
+
+Este repositório não tem ligação oficial com o autor do Conduit nem com o projeto Open WebUI.
 
 ## Segurança e privacidade
 
