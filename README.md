@@ -48,6 +48,15 @@ A Central de Controle do servidor no iPhone e no iPad.
 - **Widgets:** tela inicial (pequeno, médio e grande) e tela de bloqueio (circular, retangular e em linha), atualizados a cada ~15 min.
 - **iOS 17 ou mais novo.**
 
+<p align="center">
+  <img src="screenshots/jarvis-home-1-resumo.png" width="160" alt="Resumo">
+  <img src="screenshots/jarvis-home-2-desempenho.png" width="160" alt="Desempenho">
+  <img src="screenshots/jarvis-home-3-servicos.png" width="160" alt="Serviços">
+  <img src="screenshots/jarvis-home-4-registro.png" width="160" alt="Registro">
+  <img src="screenshots/jarvis-home-5-acessos.png" width="160" alt="Acessos">
+</p>
+<p align="center"><sub>Resumo · Desempenho · Serviços · Registro · Acessos — capturas com dados fictícios de demonstração.</sub></p>
+
 ### Conduit — app de terceiros (não é deste projeto)
 
 > **Autor:** cogwheel ([@cogwheel0](https://github.com/cogwheel0)) · **Licença:** GPL-3.0
