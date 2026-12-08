@@ -57,11 +57,16 @@
    "bundleIdentifier": "app.cogwheel.conduit",
    "developerName": "cogwheel0 (código aberto, GPL-3.0)",
    "subtitle": "Converse com a IA local do Jarvis",
-   "localizedDescription": "Conduit é um app nativo e de código aberto para o Open WebUI. No ecossistema Jarvis, é o jeito de conversar com a IA que roda no próprio servidor de casa (modelos locais, sem enviar as conversas para empresas de IA).\n\n• Conversas com respostas em tempo real, histórico e anexos.\n• Entrada por voz e interface pensada para iPhone e iPad.\n• Conecta pela VPN privada do servidor, com a conta do Open WebUI.\n\nEsta fonte distribui o IPA OFICIAL publicado pelo autor (cogwheel0/conduit no GitHub), sem nenhuma modificação: só os links das versões são listados aqui.",
+   "localizedDescription": "Conduit é um app nativo e de código aberto para o Open WebUI. No ecossistema Jarvis, é o jeito de conversar com a IA que roda no próprio servidor de casa (modelos locais, sem enviar as conversas para empresas de IA).\n\n• Conversas com respostas em tempo real e todo o histórico do servidor.\n• Voz: ditado e modo de chamada por voz com a IA.\n• Imagens e arquivos nas conversas, escolha de modelo e respostas formatadas.\n• Conecta pela VPN privada do servidor, com a conta do Open WebUI.\n\nEsta fonte distribui o IPA OFICIAL publicado pelo autor (cogwheel0/conduit no GitHub), sem nenhuma modificação: só os links das versões são listados aqui.",
    "iconURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/assets/icons/app_icon_square.png",
    "tintColor": "#3d66ff",
    "category": "utilities",
-   "screenshots": [],
+   "screenshots": [
+    "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/1.png",
+    "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/2.png",
+    "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/3.png",
+    "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/4.png"
+   ],
    "versions": [
     {
      "version": "4.3.1",
