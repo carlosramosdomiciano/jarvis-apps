@@ -55,9 +55,9 @@
   {
    "name": "Conduit",
    "bundleIdentifier": "app.cogwheel.conduit",
-   "developerName": "cogwheel0 (código aberto, GPL-3.0)",
-   "subtitle": "Converse com a IA local do Jarvis",
-   "localizedDescription": "Conduit é um app nativo e de código aberto para o Open WebUI. No ecossistema Jarvis, é o jeito de conversar com a IA que roda no próprio servidor de casa (modelos locais, sem enviar as conversas para empresas de IA).\n\n• Conversas com respostas em tempo real e todo o histórico do servidor.\n• Voz: ditado e modo de chamada por voz com a IA.\n• Imagens e arquivos nas conversas, escolha de modelo e respostas formatadas.\n• Conecta pela VPN privada do servidor, com a conta do Open WebUI.\n\nEsta fonte distribui o IPA OFICIAL publicado pelo autor (cogwheel0/conduit no GitHub), sem nenhuma modificação: só os links das versões são listados aqui.",
+   "developerName": "cogwheel (cogwheel0) · código aberto",
+   "subtitle": "Cliente do Open WebUI · app oficial de cogwheel0",
+   "localizedDescription": "Conduit — cliente nativo de código aberto para o Open WebUI.\n\nAUTORIA\nEste app NÃO é do dono desta fonte. Foi criado e é mantido por cogwheel (GitHub: cogwheel0) e distribuído sob a licença GPL-3.0.\n• Site oficial: https://conduit.mobile\n• Código-fonte: https://github.com/cogwheel0/conduit\n• App Store (versão oficial): https://apps.apple.com/app/id6749840287\n• Google Play: https://play.google.com/store/apps/details?id=app.cogwheel.conduit\nSuporte, sugestões e problemas: abra uma issue no GitHub do autor.\n\nO QUE ESTA FONTE FAZ\nÉ só um atalho para o SideStore/AltStore: o download vem direto das Releases oficiais do autor no GitHub. Nenhum arquivo é hospedado, alterado ou recompilado aqui, e a lista de versões acompanha automaticamente as publicações dele. Se você usa a App Store, prefira a versão oficial de lá.\n\nO QUE É O CONDUIT\nUm app para conversar com a IA do seu próprio servidor Open WebUI (incluindo modelos locais via Ollama) ou com APIs compatíveis com OpenAI.\n• Respostas em tempo real e todo o histórico de conversas do servidor.\n• Voz: ditado e modo de chamada por voz com a IA.\n• Imagens e arquivos nas conversas, escolha de modelo e respostas formatadas.\n• Precisa de um servidor Open WebUI (ou API compatível) seu: o app sozinho não traz IA.\n\nEsta fonte não tem nenhuma ligação oficial com o autor nem com o projeto Open WebUI.",
    "iconURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/assets/icons/app_icon_square.png",
    "tintColor": "#3d66ff",
    "category": "utilities",
