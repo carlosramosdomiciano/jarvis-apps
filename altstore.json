@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.11",
+     "buildVersion": "11",
+     "date": "2026-12-08T16:49:56Z",
+     "localizedDescription": "IPA: limite de 60 min (o build era cancelado ao passar de 30) (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.11/Jarvis-1.0.11.ipa",
+     "size": 2086060,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.9",
      "buildVersion": "9",
      "date": "2026-12-08T13:24:21Z",
@@ -79,15 +88,6 @@
      "localizedDescription": "Jarvis Home: novo nome do app e endereço jarvis.tail59b751.ts.net",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.4/Jarvis-1.0.4.ipa",
      "size": 1660125,
-     "minOSVersion": "17.0"
-    },
-    {
-     "version": "1.0.3",
-     "buildVersion": "3",
-     "date": "2026-12-07T21:38:34Z",
-     "localizedDescription": "LEIAME: atualizações automáticas pelo SideStore",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.3/Jarvis-1.0.3.ipa",
-     "size": 1660077,
      "minOSVersion": "17.0"
     }
    ],
