@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.7",
+     "buildVersion": "7",
+     "date": "2026-12-08T03:09:47Z",
+     "localizedDescription": "Minigráficos: faixa mínima de 10% da escala",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.7/Jarvis-1.0.7.ipa",
+     "size": 2114012,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.4",
      "buildVersion": "4",
      "date": "2026-12-07T23:16:42Z",
