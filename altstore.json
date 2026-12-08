@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.12",
+     "buildVersion": "12",
+     "date": "2026-12-08T15:56:52-04:00",
+     "localizedDescription": "Compila o IPA no próprio servidor Linux (xtool + SDK do Xcode); GitHub Actions vira reserva manual (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.12/Jarvis-1.0.12.ipa",
+     "size": 976601,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.11",
      "buildVersion": "11",
      "date": "2026-12-08T16:49:56Z",
@@ -80,15 +89,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.7/Jarvis-1.0.7.ipa",
      "size": 2114012,
      "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.4",
-     "buildVersion": "4",
-     "date": "2026-12-07T23:16:42Z",
-     "localizedDescription": "Jarvis Home: novo nome do app e endereço jarvis.tail59b751.ts.net",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.4/Jarvis-1.0.4.ipa",
-     "size": 1660125,
-     "minOSVersion": "17.0"
     }
    ],
    "appPermissions": {
