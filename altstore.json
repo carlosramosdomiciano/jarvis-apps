@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.18",
+     "buildVersion": "18",
+     "date": "2026-12-09T14:25:37-04:00",
+     "localizedDescription": "Resumo clicável (cartões abrem o gráfico, estado/IA/alertas levam a Serviços), detalhe com explicação, CPU por processador lógico e % de uso (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.18/Jarvis-1.0.18.ipa",
+     "size": 2535713,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.17",
      "buildVersion": "17",
      "date": "2026-12-09T13:40:11-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Visual iOS 26/27: menu ⚡ com véu e transição do vidro, aviso some ao tocar/arrastar, toque longo nos cartões, folha de registros cresce do botão, Reduzir movimento (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.14/Jarvis-1.0.14.ipa",
      "size": 2450049,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.13",
-     "buildVersion": "13",
-     "date": "2026-12-08T16:56:54-04:00",
-     "localizedDescription": "Ícone igual ao build do Mac: Assets.car do Xcode guardado em linux/icone-mac (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.13/Jarvis-1.0.13.ipa",
-     "size": 2427057,
      "minOSVersion": "26.0"
     }
    ],
