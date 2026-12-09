@@ -1,8 +1,8 @@
 {
  "name": "Jarvis",
  "identifier": "app.jarvis.central.source",
- "subtitle": "Apps do ecossistema Jarvis (casa inteligente + IA local)",
- "description": "Fonte oficial dos apps do Jarvis, o ecossistema que roda num servidor doméstico próprio: automação da casa com Home Assistant, IA local (os modelos rodam no próprio servidor, sem nuvem obrigatória) e monitoramento completo da máquina.\n\nAqui ficam só os instaladores (IPA). O código-fonte é privado e cada IPA é verificado automaticamente antes de ser publicado: nenhuma senha, chave ou endereço interno vai junto.\n\nOs apps só funcionam dentro da VPN privada (Tailscale) do dono do servidor. Para qualquer outra pessoa, eles não acessam nada.\n\nAtualizações chegam sozinhas: cada versão nova do Jarvis Home aparece aqui em até 10 minutos depois de compilada. O Conduit vem direto das versões oficiais do autor.",
+ "subtitle": "Central de aplicativos do ecossistema Jarvis",
+ "description": "Central de aplicativos do ecossistema Jarvis: os apps que o dono deste servidor doméstico usa no iPhone e no iPad, reunidos numa fonte só para instalar, renovar e atualizar tudo pelo SideStore.\n\nO Jarvis é um servidor de casa com automação (Home Assistant), IA local (os modelos rodam no próprio servidor) e monitoramento completo da máquina.\n\nAPPS DESTA FONTE\n• Jarvis Home: app próprio, a central de controle da casa e do servidor. Só funciona dentro da VPN privada (Tailscale) do dono.\n• Conduit e Nuvio: apps de código aberto de outros autores. A fonte só aponta para os IPAs oficiais deles no GitHub: nada é hospedado, alterado ou recompilado aqui.\n\nATUALIZAÇÕES\nCada versão nova aparece aqui sozinha: o Jarvis Home em até 10 minutos depois de compilado, e os de terceiros assim que os autores publicam uma versão estável.\n\nCOM O LIVECONTAINER\nNa conta Apple gratuita cabem só 3 apps. Apps simples (como o Nuvio e o Conduit) podem rodar dentro do LiveContainer sem ocupar lugar; o Jarvis Home fica melhor instalado normalmente, para os avisos de falha em segundo plano funcionarem.\n\nO código-fonte do Jarvis é privado e cada IPA dele é verificado antes de publicar: nenhuma senha, chave ou endereço interno vai junto.",
  "website": "https://github.com/carlosramosdomiciano/jarvis-apps",
  "sourceURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/altstore.json",
  "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icon.png",
@@ -13,7 +13,7 @@
    "bundleIdentifier": "app.jarvis.central",
    "developerName": "Jarvis · servidor de casa",
    "subtitle": "Central de controle da casa e do servidor",
-   "localizedDescription": "O Jarvis Home é a central de controle do servidor de casa no iPhone e no iPad: tudo o que acontece na casa e na máquina, num só lugar.\n\nO QUE ELE MOSTRA\n• Estado: diagnóstico completo com dezenas de checagens (serviços, containers, acessos, segurança, Home Assistant, IA) e avisos com a sugestão de correção.\n• Desempenho: CPU, memória, GPU, temperatura, disco, rede e mais, com histórico de até 24 horas.\n• Registro: o que mudou nos últimos 14 dias (reinícios, quedas, correções automáticas) e os programas que mais consomem agora.\n• Acessos: atalhos para o Home Assistant, o chat da IA (Conduit), o agente de programação (OpenCode), o painel da IA na nuvem, o terminal SSH (Termius) e a VPN (Tailscale). Cada atalho abre direto o app certo.\n• Ações: reiniciar a IA, o chat ou o Home Assistant com um toque.\n\nWIDGETS\nDesligados por enquanto (cada widget gasta um App ID da conta Apple gratuita). Voltam numa atualização futura.\n\nSEGURANÇA\n• Sem senha e sem chave dentro do app: o servidor reconhece o aparelho pela identidade da VPN.\n• Só funciona com o Tailscale ligado. Sem a VPN, aparece uma tela com \"Tentar de novo\" e \"Abrir Tailscale\".\n• Nada é exposto na internet: o app fala só com o servidor, pela rede privada.\n\nRequer iOS 17 ou mais novo e acesso autorizado à VPN do servidor.\n\nAs capturas de tela usam dados fictícios de demonstração.",
+   "localizedDescription": "O Jarvis Home é a central de controle do servidor de casa no iPhone e no iPad: tudo o que acontece na casa e na máquina, num só lugar.\n\nO QUE ELE MOSTRA\n• Estado: diagnóstico completo com dezenas de checagens (serviços, containers, acessos, segurança, Home Assistant, IA) e avisos com a sugestão de correção.\n• Desempenho: CPU, memória, GPU, temperatura, disco, rede e mais, com histórico de até 24 horas.\n• Registro: o que mudou nos últimos 14 dias (reinícios, quedas, correções automáticas) e os programas que mais consomem agora.\n• Acessos: atalhos para o Home Assistant, o chat da IA (Conduit), o agente de programação (OpenCode), o painel da IA na nuvem, o terminal SSH (Termius) e a VPN (Tailscale). Cada atalho abre direto o app certo.\n• Ações: reiniciar a IA, o chat ou o Home Assistant com um toque.\n\nWIDGETS\nDesligados por enquanto (cada widget gasta um App ID da conta Apple gratuita).\n\nSEGURANÇA\n• Sem senha e sem chave dentro do app: o servidor reconhece o aparelho pela identidade da VPN.\n• Só funciona com o Tailscale ligado. Sem a VPN, aparece uma tela com \"Tentar de novo\" e \"Abrir Tailscale\".\n• Nada é exposto na internet: o app fala só com o servidor, pela rede privada.\n\nRequer iOS 26 ou mais novo e acesso autorizado à VPN do servidor.\n\nAs capturas de tela usam dados fictícios de demonstração.",
    "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icon.png",
    "tintColor": "#3d66ff",
    "category": "utilities",
@@ -144,6 +144,54 @@
     "entitlements": [],
     "privacy": {}
    }
+  },
+  {
+   "name": "Nuvio",
+   "bundleIdentifier": "com.nuvio.media",
+   "developerName": "NuvioMedia · código aberto",
+   "subtitle": "Player de mídia · app oficial da NuvioMedia",
+   "localizedDescription": "Nuvio — player de mídia gratuito e de código aberto.\n\nAUTORIA\nEste app NÃO é do dono desta fonte. É criado e mantido pela equipe NuvioMedia e distribuído sob a licença GPL-3.0.\n• Site oficial: https://nuvio.tv\n• Código-fonte: https://github.com/NuvioMedia/NuvioMobile\nSuporte, sugestões e problemas: abra uma issue no GitHub do projeto.\n\nO QUE ESTA FONTE FAZ\nÉ só um atalho: as versões vêm da fonte oficial do projeto e o download sai direto das Releases oficiais no GitHub. Nada é hospedado, alterado ou recompilado aqui. Só versões estáveis aparecem (as betas ficam de fora).\n\nO QUE É O NUVIO\nOrganiza as suas próprias fontes de mídia numa biblioteca com capas, notas, legendas e o ponto onde você parou salvo em todas as telas. O app não traz conteúdo: você conecta as suas fontes.\n\nEsta fonte não tem nenhuma ligação oficial com a equipe do Nuvio.",
+   "iconURL": "https://raw.githubusercontent.com/NuvioMedia/NuvioMobile/0.4.11/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
+   "tintColor": "#1E88E5",
+   "category": "entertainment",
+   "versions": [
+    {
+     "version": "1.0.1",
+     "buildVersion": "160",
+     "date": "2026-11-21T14:50:47Z",
+     "localizedDescription": "Nuvio 1.0.1 (release oficial do GitHub)\n\n- c31c30e1 fix(player): ignore gesture insets for bottom controls on android @skoruppa  \n- 4baf886e fix(ios): keep downloads out of iCloud and computer backups @claude  \n- f81edc65 fix(debrid): match TorBox alternative-hash cache answers @WhiteGiso  \n- 103c5e07 fix(trakt): prevent unbounded library refresh queue @enricopro",
+     "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/nuvio-1.0.1-full-release.ipa",
+     "size": 69936384,
+     "sha256": "3218eb0d6d30729014aba4e4f4db6edef7116504c297bc3533cc775aba06ed90",
+     "minOSVersion": "16.1"
+    },
+    {
+     "version": "1.0.0",
+     "buildVersion": "157",
+     "date": "2026-11-15T18:28:31Z",
+     "localizedDescription": "Nuvio 1.0.0 (release oficial do GitHub)\n\n# Nuvio 1.0.0\n\nThank you to everyone who has contributed to the project, tested the betas, and supported us along the way.\n\n> [!NOTE]\n> On Android, choose **Stable** in **Settings → About → Update channel** for fewer updates and a more stable build. Choose **Beta** for frequent updates, with possible breaking changes. If you were already on a beta build, you stay on **Beta** until you switch.",
+     "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.0/nuvio-1.0.0-full-release.ipa",
+     "size": 69922744,
+     "sha256": "d16afb96819d29477cad322c5f04c10769785023222d095fafd95ff8f54146b9",
+     "minOSVersion": "16.1"
+    },
+    {
+     "version": "0.6.13",
+     "buildVersion": "156",
+     "date": "2026-11-15T09:36:16Z",
+     "localizedDescription": "Nuvio 0.6.13 (release oficial do GitHub)\n\n- [i18n: add French strings and align birth and death wording (#2664)](https://github.com/NuvioMedia/NuvioMobile/pull/2664) @SK-Gits  \n- [i18n(vi): update latest Vietnamese strings (#2622)](https://github.com/NuvioMedia/NuvioMobile/pull/2622) @blueocean2308  \n- [perf: smoother cold start and home on Android (#2652)](https://github.com/NuvioMedia/NuvioMobile/pull/2652) @skoruppa  \n- [fix(home): show hero only after its source catalogs load (#2651)](https://github.com/NuvioMedia/NuvioMobile/pull/2651) @skoruppa  \n- [feat(player): basic keyboard support (#2633)](https://github.com/NuvioMedia/NuvioMobile/pull/2633) @skoruppa  \n- [fix(cw): dismiss a next up show by its content id, as on TV (#2632)](https://github.com/NuvioMedia/NuvioMobile/pull/2632) @skoruppa  \n- [feat(cw): choose what selecting a Continue Watching item opens (#2630)](https://github.com/NuvioMedia/NuvioMobile/pull/2630) @skoruppa  \n- [Translation improvements and adjustments for Slovak language (#2625)](https://github.com/NuvioMedia/NuvioMobile/pull/2625) @mmsw91  \n- [i18n: add French strings for chapter title setting (#2621)](https://github.com/NuvioMedia/NuvioMobile/pull/2621) @SK-Gits  \n- [feat(player): fall back to the next matching source on failure (#2612)](https://github.com/NuvioMedia/NuvioMobile/pull/2612) @skoruppa  \n- [fix(player): show each start-up step on the loading screen, like NuvioTV (#2611)](https://github.com/NuvioMedia/NuvioMobile/pull/2611) @skoruppa",
+     "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/0.6.13-beta/nuvio-0.6.13-full-release.ipa",
+     "size": 69922480,
+     "sha256": "e1e5608c40224cb8840b2afa61998d2e6c3b42556c7754138918b22b51bc31fa",
+     "minOSVersion": "16.1"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {
+     "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
+    }
+   }
   }
  ],
  "featuredApps": [
@@ -157,6 +205,15 @@
    "date": "2026-12-07T23:30:00Z",
    "tintColor": "#3d66ff",
    "appID": "app.jarvis.central",
+   "notify": false
+  },
+  {
+   "title": "Agora é a central de apps do Jarvis",
+   "identifier": "central-de-apps-2026-12-09",
+   "caption": "A fonte reúne os apps que o dono usa: Jarvis Home, Conduit e, agora, o Nuvio.",
+   "date": "2026-12-09T12:00:00Z",
+   "tintColor": "#3d66ff",
+   "appID": "com.nuvio.media",
    "notify": false
   }
  ]
