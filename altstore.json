@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.17",
+     "buildVersion": "17",
+     "date": "2026-12-09T13:40:11-04:00",
+     "localizedDescription": "Categoria Bateria: saúde, energia guardada, potência e tensão (ícones, textos e formato em volts) (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.17/Jarvis-1.0.17.ipa",
+     "size": 2483969,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.16",
      "buildVersion": "16",
      "date": "2026-12-09T13:05:05-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Ícone igual ao build do Mac: Assets.car do Xcode guardado em linux/icone-mac (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.13/Jarvis-1.0.13.ipa",
      "size": 2427057,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.12",
-     "buildVersion": "12",
-     "date": "2026-12-08T15:56:52-04:00",
-     "localizedDescription": "Compila o IPA no próprio servidor Linux (xtool + SDK do Xcode); GitHub Actions vira reserva manual (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.12/Jarvis-1.0.12.ipa",
-     "size": 976601,
      "minOSVersion": "26.0"
     }
    ],
