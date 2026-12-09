@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.15",
+     "buildVersion": "15",
+     "date": "2026-12-09T12:20:27-04:00",
+     "localizedDescription": "Detalhes ao abrir verificações e eventos do Registro (pacotes de atualização, Ubuntu Pro, motivo do reinício) (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.15/Jarvis-1.0.15.ipa",
+     "size": 2466562,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.14",
      "buildVersion": "14",
      "date": "2026-12-08T22:23:13-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "IPA: limite de 60 min (o build era cancelado ao passar de 30) (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.11/Jarvis-1.0.11.ipa",
      "size": 2086060,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.9",
-     "buildVersion": "9",
-     "date": "2026-12-08T13:24:21Z",
-     "localizedDescription": "Botão ⚡: Reiniciar tudo",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.9/Jarvis-1.0.9.ipa",
-     "size": 2173611,
      "minOSVersion": "26.0"
     }
    ],
