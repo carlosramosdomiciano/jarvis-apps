@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.14",
+     "buildVersion": "14",
+     "date": "2026-12-08T22:23:13-04:00",
+     "localizedDescription": "Visual iOS 26/27: menu ⚡ com véu e transição do vidro, aviso some ao tocar/arrastar, toque longo nos cartões, folha de registros cresce do botão, Reduzir movimento (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.14/Jarvis-1.0.14.ipa",
+     "size": 2450049,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.13",
      "buildVersion": "13",
      "date": "2026-12-08T16:56:54-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Botão ⚡: Reiniciar tudo",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.9/Jarvis-1.0.9.ipa",
      "size": 2173611,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.8",
-     "buildVersion": "8",
-     "date": "2026-12-08T04:36:46Z",
-     "localizedDescription": "Avisos de falha locais (BGAppRefresh), widget abre a aba certa e dest…",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.8/Jarvis-1.0.8.ipa",
-     "size": 2147311,
      "minOSVersion": "26.0"
     }
    ],
