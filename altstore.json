@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.23",
+     "buildVersion": "23",
+     "date": "2026-12-09T21:32:19-04:00",
+     "localizedDescription": "Energia: avisa ao ler o arquivo escolhido e quando o seletor falha (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.23/Jarvis-1.0.23.ipa",
+     "size": 2697641,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.22",
      "buildVersion": "22",
      "date": "2026-12-09T21:07:20-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Desempenho: tira a linha colorida sob o título de cada categoria (fica só o título) (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.19/Jarvis-1.0.19.ipa",
      "size": 2535521,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.18",
-     "buildVersion": "18",
-     "date": "2026-12-09T14:25:37-04:00",
-     "localizedDescription": "Resumo clicável (cartões abrem o gráfico, estado/IA/alertas levam a Serviços), detalhe com explicação, CPU por processador lógico e % de uso (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.18/Jarvis-1.0.18.ipa",
-     "size": 2535713,
      "minOSVersion": "26.0"
     }
    ],
