@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.30",
+     "buildVersion": "30",
+     "date": "2026-12-10T11:52:52-04:00",
+     "localizedDescription": "Gráfico detalhado sempre abre em 1 h; escolha vale até o app sair de cena; minigráficos alinhados pelo topo (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.30/Jarvis-1.0.30.ipa",
+     "size": 2957945,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.29",
      "buildVersion": "29",
      "date": "2026-12-10T08:30:52-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Acessos: chave \"Forçar nuvem no Claude\" no cartão Jarvis Nuvem (roteador do Claude Code), igual à web e ao Linux (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.26/Jarvis-1.0.26.ipa",
      "size": 2939784,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.25",
-     "buildVersion": "25",
-     "date": "2026-12-09T22:40:29-04:00",
-     "localizedDescription": "Energia: arrastar documento para a esquerda apaga (lixeira de 7 dias), menu de toque longo, Apagados recentemente com Restaurar (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.25/Jarvis-1.0.25.ipa",
-     "size": 2906074,
      "minOSVersion": "26.0"
     }
    ],
