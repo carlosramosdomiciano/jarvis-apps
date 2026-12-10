@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.29",
+     "buildVersion": "29",
+     "date": "2026-12-10T08:30:52-04:00",
+     "localizedDescription": "Detalhe: identificação do hardware no topo, barras de composição e blocos de informação (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.29/Jarvis-1.0.29.ipa",
+     "size": 2957928,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.28",
      "buildVersion": "28",
      "date": "2026-12-10T08:21:45-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Energia: arrastar documento para a esquerda apaga (lixeira de 7 dias), menu de toque longo, Apagados recentemente com Restaurar (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.25/Jarvis-1.0.25.ipa",
      "size": 2906074,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.24",
-     "buildVersion": "24",
-     "date": "2026-12-09T22:16:42-04:00",
-     "localizedDescription": "Energia: unidade no mesmo padrão da web (resumo, mês a mês só com documentos, documentos que expandem), PDF dentro do app com Fechar; ícone do topo com tamanho fixo (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.24/Jarvis-1.0.24.ipa",
-     "size": 2836888,
      "minOSVersion": "26.0"
     }
    ],
