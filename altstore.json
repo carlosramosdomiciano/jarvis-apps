@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.21",
+     "buildVersion": "21",
+     "date": "2026-12-09T20:55:19-04:00",
+     "localizedDescription": "Idioma: declara pt-BR para os controles do sistema (Colar, Arquivos, Mais) virem em português (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.21/Jarvis-1.0.21.ipa",
+     "size": 2698857,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.20",
      "buildVersion": "20",
      "date": "2026-12-09T20:06:12-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Categoria Bateria: saúde, energia guardada, potência e tensão (ícones, textos e formato em volts) (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.17/Jarvis-1.0.17.ipa",
      "size": 2483969,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.16",
-     "buildVersion": "16",
-     "date": "2026-12-09T13:05:05-04:00",
-     "localizedDescription": "Desempenho: em Tudo, um bloco por categoria com cabeçalho e linha (como o Gerenciador de Tarefas); filtro mostra só a categoria (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.16/Jarvis-1.0.16.ipa",
-     "size": 2483967,
      "minOSVersion": "26.0"
     }
    ],
