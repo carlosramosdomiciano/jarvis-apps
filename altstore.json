@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.20",
+     "buildVersion": "20",
+     "date": "2026-12-09T20:06:12-04:00",
+     "localizedDescription": "Botão ⚡ em vidro claro (sem tinta, raio na cor de destaque), como o botão escrever do Mail; ações do menu com tinta mais leve (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.20/Jarvis-1.0.20.ipa",
+     "size": 2535601,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.19",
      "buildVersion": "19",
      "date": "2026-12-09T16:06:20-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Desempenho: em Tudo, um bloco por categoria com cabeçalho e linha (como o Gerenciador de Tarefas); filtro mostra só a categoria (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.16/Jarvis-1.0.16.ipa",
      "size": 2483967,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.15",
-     "buildVersion": "15",
-     "date": "2026-12-09T12:20:27-04:00",
-     "localizedDescription": "Detalhes ao abrir verificações e eventos do Registro (pacotes de atualização, Ubuntu Pro, motivo do reinício) (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.15/Jarvis-1.0.15.ipa",
-     "size": 2466562,
      "minOSVersion": "26.0"
     }
    ],
