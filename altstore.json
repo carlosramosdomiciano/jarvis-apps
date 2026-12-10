@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.25",
+     "buildVersion": "25",
+     "date": "2026-12-09T22:40:29-04:00",
+     "localizedDescription": "Energia: arrastar documento para a esquerda apaga (lixeira de 7 dias), menu de toque longo, Apagados recentemente com Restaurar (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.25/Jarvis-1.0.25.ipa",
+     "size": 2906074,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.24",
      "buildVersion": "24",
      "date": "2026-12-09T22:16:42-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Idioma: declara pt-BR para os controles do sistema (Colar, Arquivos, Mais) virem em português (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.21/Jarvis-1.0.21.ipa",
      "size": 2698857,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.20",
-     "buildVersion": "20",
-     "date": "2026-12-09T20:06:12-04:00",
-     "localizedDescription": "Botão ⚡ em vidro claro (sem tinta, raio na cor de destaque), como o botão escrever do Mail; ações do menu com tinta mais leve (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.20/Jarvis-1.0.20.ipa",
-     "size": 2535601,
      "minOSVersion": "26.0"
     }
    ],
