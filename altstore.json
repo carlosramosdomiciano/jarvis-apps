@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.22",
+     "buildVersion": "22",
+     "date": "2026-12-09T21:07:20-04:00",
+     "localizedDescription": "Energia: Colar PDF lê a área de transferência inteira (PDF com qualquer rótulo, arquivo ou dados %PDF), como o app do Claude (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.22/Jarvis-1.0.22.ipa",
+     "size": 2697640,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.21",
      "buildVersion": "21",
      "date": "2026-12-09T20:55:19-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Resumo clicável (cartões abrem o gráfico, estado/IA/alertas levam a Serviços), detalhe com explicação, CPU por processador lógico e % de uso (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.18/Jarvis-1.0.18.ipa",
      "size": 2535713,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.17",
-     "buildVersion": "17",
-     "date": "2026-12-09T13:40:11-04:00",
-     "localizedDescription": "Categoria Bateria: saúde, energia guardada, potência e tensão (ícones, textos e formato em volts) (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.17/Jarvis-1.0.17.ipa",
-     "size": 2483969,
      "minOSVersion": "26.0"
     }
    ],
