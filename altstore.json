@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.26",
+     "buildVersion": "26",
+     "date": "2026-12-09T22:47:44-04:00",
+     "localizedDescription": "Acessos: chave \"Forçar nuvem no Claude\" no cartão Jarvis Nuvem (roteador do Claude Code), igual à web e ao Linux (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.26/Jarvis-1.0.26.ipa",
+     "size": 2939784,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.25",
      "buildVersion": "25",
      "date": "2026-12-09T22:40:29-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Energia: Colar PDF lê a área de transferência inteira (PDF com qualquer rótulo, arquivo ou dados %PDF), como o app do Claude (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.22/Jarvis-1.0.22.ipa",
      "size": 2697640,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.21",
-     "buildVersion": "21",
-     "date": "2026-12-09T20:55:19-04:00",
-     "localizedDescription": "Idioma: declara pt-BR para os controles do sistema (Colar, Arquivos, Mais) virem em português (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.21/Jarvis-1.0.21.ipa",
-     "size": 2698857,
      "minOSVersion": "26.0"
     }
    ],
