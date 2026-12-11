@@ -25,13 +25,24 @@ As versões novas aparecem sozinhas na aba de atualizações.
 
 ## Apps desta fonte
 
-| App | De quem é | O que faz | Atualização |
+| App | De quem é | O que faz | Canais |
 |:---|:---|:---|:---|
-| **Jarvis Home** | próprio | central de controle da casa e do servidor | compilado no servidor, publicado em até 10 min |
-| **Conduit** | [cogwheel0](https://github.com/cogwheel0/conduit) · GPL-3.0 | chat com a IA do servidor (Open WebUI) | segue as releases oficiais do autor |
-| **Nuvio** | [NuvioMedia](https://github.com/NuvioMedia/NuvioMobile) · GPL-3.0 | player de mídia | segue as versões estáveis oficiais do projeto |
+| **Jarvis Home** | próprio | central de controle da casa e do servidor | estável (compilado no servidor, publicado em até 10 min) |
+| **Conduit** | [cogwheel0/conduit](https://github.com/cogwheel0/conduit) · GPL-3.0 | chat com a IA do seu servidor (Open WebUI, LibreChat, Ollama…) | estável + beta (quando o autor publicar) |
+| **Nuvio** | [NuvioMedia/NuvioMobile](https://github.com/NuvioMedia/NuvioMobile) · GPL-3.0 | player de mídia para a sua biblioteca | estável + beta |
 
-Para os apps de terceiros, esta fonte **só aponta** para os IPAs oficiais publicados pelos autores no GitHub. Nada é hospedado, alterado ou recompilado aqui, e suporte e problemas ficam com os autores.
+### Conduit e Nuvio são espelhos
+
+Os dois apps de terceiros são **espelhos dos repositórios originais**: a cada 10 minutos o servidor lê as Releases oficiais no GitHub e copia para a fonte a versão, o build, as notas da versão, as permissões que o app pede (lidas do próprio IPA), o sha256 e o tamanho, e usa as capturas de tela oficiais. O download sai **direto do GitHub dos autores**: nada é hospedado, alterado ou recompilado aqui, e o SideStore confere o sha256 e o tamanho de cada IPA ao instalar. Suporte e problemas ficam com os autores.
+
+### Estável ou beta
+
+| Canal | Quem recebe | Como |
+|:---|:---|:---|
+| **Estável** | todo mundo | padrão; é também o único que a AltStore Classic mostra |
+| **Beta** (`nightly`) | só quem pedir | SideStore → **Ajustes → Beta Testing → Beta Updates** |
+
+Só entram betas **mais novas que a estável** (quando sai a estável seguinte, ela passa na frente). Desligando o Beta Updates, o SideStore volta a oferecer só as estáveis; para voltar de uma beta para a estável antes disso, instale o IPA estável por cima (por exemplo pelo cabo, com o iloader ou o Sideloadly). A chave vale para todos os apps de todas as fontes do SideStore, inclusive o próprio SideStore.
 
 ### Conta Apple gratuita: 3 apps e LiveContainer
 
@@ -77,7 +88,8 @@ A Central de Controle do meu servidor de casa no iPhone e no iPad: Home Assistan
 ```
 Jarvis Home: mudança no código (privado) → o servidor compila o IPA (Linux + xtool)
              → confere (gitleaks, identificador, endereços) → Release aqui + altstore.json
-Conduit/Nuvio: o servidor olha as versões oficiais dos autores a cada 10 min → altstore.json
+Conduit/Nuvio: o servidor lê as Releases oficiais (estáveis e betas) a cada 10 min
+               → confere bundle, versão, sha256 e permissões de cada IPA → altstore.json
                                     ↓
                      o SideStore mostra a atualização
 ```
