@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.33",
+     "buildVersion": "33",
+     "date": "2026-12-11T17:17:32-04:00",
+     "localizedDescription": "Resumo: eventos em coluna única; widget mostra a cota do Claude no lugar do modelo local (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.33/Jarvis-1.0.33.ipa",
+     "size": 3320089,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.32",
      "buildVersion": "32",
      "date": "2026-12-11T16:41:16-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Detalhe: identificação do hardware no topo, barras de composição e blocos de informação (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.29/Jarvis-1.0.29.ipa",
      "size": 2957928,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.28",
-     "buildVersion": "28",
-     "date": "2026-12-10T08:21:45-04:00",
-     "localizedDescription": "Desempenho: escala móvel em cada gráfico e painel de detalhe (informações + minigráficos) (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.28/Jarvis-1.0.28.ipa",
-     "size": 2923961,
      "minOSVersion": "26.0"
     }
    ],
