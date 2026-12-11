@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.32",
+     "buildVersion": "32",
+     "date": "2026-12-11T16:41:16-04:00",
+     "localizedDescription": "Aba Mais do iPhone: painel próprio (no lugar da lista do sistema) (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.32/Jarvis-1.0.32.ipa",
+     "size": 3219753,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.31",
      "buildVersion": "31",
      "date": "2026-12-11T08:00:11-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Desempenho: escala móvel em cada gráfico e painel de detalhe (informações + minigráficos) (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.28/Jarvis-1.0.28.ipa",
      "size": 2923961,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.27",
-     "buildVersion": "27",
-     "date": "2026-12-10T07:04:41-04:00",
-     "localizedDescription": "Remove a chave \"Forçar nuvem no Claude\" do cartão Jarvis Nuvem (decisão do dono: continuar pelo OpenCode) (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.27/Jarvis-1.0.27.ipa",
-     "size": 2906073,
      "minOSVersion": "26.0"
     }
    ],
