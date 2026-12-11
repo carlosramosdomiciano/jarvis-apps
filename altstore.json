@@ -2,7 +2,7 @@
  "name": "Jarvis",
  "identifier": "app.jarvis.central.source",
  "subtitle": "Central de aplicativos do ecossistema Jarvis",
- "description": "Central de aplicativos do ecossistema Jarvis: os apps que o dono deste servidor doméstico usa no iPhone e no iPad, reunidos numa fonte só para instalar, renovar e atualizar tudo pelo SideStore.\n\nO Jarvis é um servidor de casa com automação (Home Assistant), IA local (os modelos rodam no próprio servidor) e monitoramento completo da máquina.\n\nAPPS DESTA FONTE\n• Jarvis Home: app próprio, a central de controle da casa e do servidor. Só funciona dentro da VPN privada (Tailscale) do dono.\n• Conduit e Nuvio: apps de código aberto de outros autores. A fonte só aponta para os IPAs oficiais deles no GitHub: nada é hospedado, alterado ou recompilado aqui.\n\nATUALIZAÇÕES\nCada versão nova aparece aqui sozinha: o Jarvis Home em até 10 minutos depois de compilado, e os de terceiros assim que os autores publicam uma versão estável.\n\nCOM O LIVECONTAINER\nNa conta Apple gratuita cabem só 3 apps. Apps simples (como o Nuvio e o Conduit) podem rodar dentro do LiveContainer sem ocupar lugar; o Jarvis Home fica melhor instalado normalmente, para os avisos de falha em segundo plano funcionarem.\n\nO código-fonte do Jarvis é privado e cada IPA dele é verificado antes de publicar: nenhuma senha, chave ou endereço interno vai junto.",
+ "description": "Central de aplicativos do ecossistema Jarvis: os apps que o dono deste servidor doméstico usa no iPhone e no iPad, reunidos numa fonte só para instalar, renovar e atualizar tudo pelo SideStore.\n\nO Jarvis é um servidor de casa com automação (Home Assistant), IA local (os modelos rodam no próprio servidor) e monitoramento completo da máquina.\n\nAPPS DESTA FONTE\n• Jarvis Home: app próprio, a central de controle da casa e do servidor. Só funciona dentro da VPN privada (Tailscale) do dono.\n• Conduit e Nuvio: apps de código aberto de outros autores. A fonte só aponta para os IPAs oficiais deles no GitHub: nada é hospedado, alterado ou recompilado aqui.\n\nESPELHOS COM ESTÁVEL E BETA\nConduit e Nuvio são espelhos dos repositórios originais: versões, notas, permissões e capturas vêm das Releases e dos sites oficiais. As versões estáveis aparecem para todos; as betas ficam no canal de testes, que aparece ligando Ajustes do SideStore → Beta Testing → Beta Updates.\n\nATUALIZAÇÕES\nCada versão nova aparece aqui sozinha: o Jarvis Home em até 10 minutos depois de compilado, e os de terceiros em até 10 minutos depois que os autores publicam.\n\nCOM O LIVECONTAINER\nNa conta Apple gratuita cabem só 3 apps. Apps simples (como o Nuvio e o Conduit) podem rodar dentro do LiveContainer sem ocupar lugar; o Jarvis Home fica melhor instalado normalmente, para os avisos de falha em segundo plano funcionarem.\n\nO código-fonte do Jarvis é privado e cada IPA dele é verificado antes de publicar: nenhuma senha, chave ou endereço interno vai junto.",
  "website": "https://github.com/carlosramosdomiciano/jarvis-apps",
  "sourceURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/altstore.json",
  "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icon.png",
@@ -100,90 +100,182 @@
    "name": "Conduit",
    "bundleIdentifier": "app.cogwheel.conduit",
    "developerName": "cogwheel (cogwheel0) · código aberto",
-   "subtitle": "Cliente do Open WebUI · app oficial de cogwheel0",
-   "localizedDescription": "Conduit — cliente nativo de código aberto para o Open WebUI.\n\nAUTORIA\nEste app NÃO é do dono desta fonte. Foi criado e é mantido por cogwheel (GitHub: cogwheel0) e distribuído sob a licença GPL-3.0.\n• Site oficial: https://conduit.mobile\n• Código-fonte: https://github.com/cogwheel0/conduit\n• App Store (versão oficial): https://apps.apple.com/app/id6749840287\n• Google Play: https://play.google.com/store/apps/details?id=app.cogwheel.conduit\nSuporte, sugestões e problemas: abra uma issue no GitHub do autor.\n\nO QUE ESTA FONTE FAZ\nÉ só um atalho para o SideStore/AltStore: o download vem direto das Releases oficiais do autor no GitHub. Nenhum arquivo é hospedado, alterado ou recompilado aqui, e a lista de versões acompanha automaticamente as publicações dele. Se você usa a App Store, prefira a versão oficial de lá.\n\nO QUE É O CONDUIT\nUm app para conversar com a IA do seu próprio servidor Open WebUI (incluindo modelos locais via Ollama) ou com APIs compatíveis com OpenAI.\n• Respostas em tempo real e todo o histórico de conversas do servidor.\n• Voz: ditado e modo de chamada por voz com a IA.\n• Imagens e arquivos nas conversas, escolha de modelo e respostas formatadas.\n• Precisa de um servidor Open WebUI (ou API compatível) seu: o app sozinho não traz IA.\n\nEsta fonte não tem nenhuma ligação oficial com o autor nem com o projeto Open WebUI.",
+   "subtitle": "Espelho oficial · cliente do Open WebUI e de IAs compatíveis",
+   "localizedDescription": "Conduit — ESPELHO do repositório oficial github.com/cogwheel0/conduit\n\n\"Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.\"\n(descrição do repositório original)\n\nO QUE É\nUm app para conversar com a IA do seu próprio servidor: Open WebUI, LibreChat, Ollama ou qualquer API compatível com a OpenAI, além de agentes Hermes.\n• Respostas em tempo real e todo o histórico de conversas do servidor.\n• Voz: ditado e modo de chamada por voz com a IA.\n• Imagens e arquivos nas conversas, notas, pastas, escolha de modelo e respostas formatadas.\n• Precisa de um servidor seu (ou API compatível): o app sozinho não traz IA.\n\nVERSÕES DISPONÍVEIS AQUI\n• Estável: 4.3.1 (build 155, 2026-11-11)\n• Beta: nenhuma mais nova que a estável no momento\n\nAUTORIA E LINKS\nEste app NÃO é do dono desta fonte: é criado e mantido por cogwheel0, sob a licença GPL-3.0.\n• Código-fonte: https://github.com/cogwheel0/conduit\n• Releases oficiais: https://github.com/cogwheel0/conduit/releases\n• Site oficial: https://conduit.mobile\n• App Store (versão oficial, paga): https://apps.apple.com/app/id6749840287\n• Google Play: https://play.google.com/store/apps/details?id=app.cogwheel.conduit\n• ⭐ 2.602 estrelas no GitHub\nSuporte e problemas: https://github.com/cogwheel0/conduit/issues\n\nO QUE ESTE ESPELHO FAZ\nAcompanha as Releases oficiais a cada 10 minutos e aponta direto para os IPAs publicados pelos autores. Nada é hospedado, alterado ou recompilado aqui; o SideStore confere o sha256 e o tamanho de cada IPA na instalação. As capturas de tela são as oficiais.\n\nEsta fonte não tem nenhuma ligação oficial com os autores.",
    "iconURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/assets/icons/app_icon_square.png",
    "tintColor": "#3d66ff",
    "category": "utilities",
    "screenshots": [
-    "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/1.png",
-    "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/2.png",
-    "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/3.png",
-    "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/4.png"
+    {
+     "imageURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/chat-list.webp",
+     "width": 804,
+     "height": 1748
+    },
+    {
+     "imageURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/chat-reply.webp",
+     "width": 804,
+     "height": 1748
+    },
+    {
+     "imageURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/connect.webp",
+     "width": 804,
+     "height": 1748
+    },
+    {
+     "imageURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/ask-photo.webp",
+     "width": 804,
+     "height": 1748
+    },
+    {
+     "imageURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/voice-settings.webp",
+     "width": 804,
+     "height": 1748
+    },
+    {
+     "imageURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/notes.webp",
+     "width": 804,
+     "height": 1748
+    },
+    {
+     "imageURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/hermes-tab.webp",
+     "width": 804,
+     "height": 1748
+    }
    ],
    "versions": [
     {
      "version": "4.3.1",
      "buildVersion": "155",
      "date": "2026-11-11T07:55:42Z",
-     "localizedDescription": "Conduit v4.3.1 (release oficial do GitHub)",
      "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.1/conduit.ipa",
      "size": 48367660,
-     "minOSVersion": "16.0"
+     "sha256": "c7ccbcc27dee00e57162ae34326ce5bf4a516260950b3e35d77932268c94ead5",
+     "minOSVersion": "16.0",
+     "localizedDescription": "v4.3.1 · release oficial do GitHub (espelho)\n\nHighlights\n• LibreChat (Beta) becomes Conduit's fourth backend: sign in, chat with its model specs, agents and models, and keep its history in the Chats tab.\n• Hermes 0.23 works over the Desktop Gateway, a gateway's own Webapp listener and the API server, and gets Rooms, chat pinning and hiding, Context & Usage, error cards and background-work controls.\n• Open WebUI 0.13.3 is supported, with its terminals' coding agents offered as models and a full-screen Computer viewer for a terminal's desktop and browser.\n• iOS 26 uses many more of the system's own controls, and voice and read-aloud float on Liquid Glass islands.\n\nLibreChat (Beta)\n• Add a LibreChat server from the backend chooser or the LibreChat tab in the account sheet. Sign in with email and password or LDAP, two-step verification by code or backup code, or the server's single sign-on buttons. (#943, #953)\n• Switch between LibreChat and Open WebUI accounts in Accounts. Open WebUI accounts keep their session and data while LibreChat is in use. (#945–#948)\n• LibreChat chats fill the Chats tab, stay in sync and searchable, and can be read offline. Rename, pin, archive and delete work offline and reach the server later. (#949, #952)\n• The model picker lists the server's model specs, agents and each endpoint's models under foldable sections. Send, stream, stop and regenerate. A reply keeps running while another chat is open. (#950, #954)\n• Attach files, photos and camera shots. Turn on web search, code interpreter, file search and MCP servers. Answer tool approvals and questions, and insert prompts from the LibreChat prompt library with /. (#951, #955)\n• Share links, Branch into new chat, Duplicate Chat, memories in Personalization, and the server's speech engines. (#956)\n• Controls that only feed Open WebUI requests are hidden for LibreChat models.\n\nHermes\n\nHermes 0.23\n• Desktop Gateway: approvals, clarifications, sudo and secret prompts show again on Hermes 0.22 and later. The Toolsets page and MCP reloads work on 0.23. (#959)\n• Webapp listener: chat through a gateway's own Webapp listener: create, send, stop, steer, rename, branch and switch models, plus /model, /branch and /compress. Conduit waits for a gateway that is starting up and lists its installed skills. (#960)\n• API server: approvals can be answered on 0.22.1+, and refusals say what went wrong instead of a bare HTTP error. A chat started in another Hermes app offers Continue in a Copy. Runs interrupted or held by a restart recover, and dropped run streams resume. (#961)\n• Older servers: the reasoning effort you pick now applies to API server chats. PDFs are no longer offered there, since Hermes rejects them. On the Desktop Gateway, a PDF Hermes can't render is sent as a file the agent can read, instead of failing the message. API server scheduled jobs can be edited. Chats that start with the same words keep their own sessions. (#962)\n\nChats\n• Pin, Archive and Hide Hermes chats, with a Hidden Chats page in Hermes settings. Branch from Here and Undo Last Turn. Editing or regenerating a message in a Desktop Gateway chat now continues the same server session, with its context. (#964)\n• All of a turn's questions are answered in one form, also on API server runs. Edited files show as a diff card, with paths relative to the chat's working directory. Paid tools show their price on approvals, and the agent's plan stays above the composer. (#966, #1009)\n…"
     },
     {
      "version": "4.3.0",
      "buildVersion": "154",
      "date": "2026-11-07T16:16:13Z",
-     "localizedDescription": "Conduit v4.3.0 (release oficial do GitHub)",
      "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.0/conduit.ipa",
      "size": 45894857,
-     "minOSVersion": "16.0"
+     "sha256": "ded8e7e8364dacb8a3941ce27f18912c24ada2762c7b0b3572aa51369f69bdea",
+     "minOSVersion": "16.0",
+     "localizedDescription": "v4.3.0 · release oficial do GitHub (espelho)\n\nWhat's Changed\n• Add a seekable read-aloud player for cloud and device voices by @kapily in https://github.com/cogwheel0/conduit/pull/901\n• Filter playback voices by language by @kapily in https://github.com/cogwheel0/conduit/pull/902\n• Preserve per-chat text and recording drafts across restarts by @kapily in https://github.com/cogwheel0/conduit/pull/903\n• Use native floating context menus on iOS by @kapily in https://github.com/cogwheel0/conduit/pull/904\n• Customize and reorder response actions in Chat settings by @kapily in https://github.com/cogwheel0/conduit/pull/905\n• Add an Appearance option to hide the Notes shortcut by @kapily in https://github.com/cogwheel0/conduit/pull/906\n• Tighten the gap above the chat composer by @kapily in https://github.com/cogwheel0/conduit/pull/907\n• Add haptics when pull-to-refresh triggers by @kapily in https://github.com/cogwheel0/conduit/pull/908\n• Present the iOS browser with a vertical transition by @kapily in https://github.com/cogwheel0/conduit/pull/909\n• Show connection status with details and retry by @kapily in https://github.com/cogwheel0/conduit/pull/910\n• Require share_plus 13.3.1 for the iPhone presentation fix by @kapily in https://github.com/cogwheel0/conduit/pull/911\n• Use native iOS magnifiers and text selection menus by @kapily in https://github.com/cogwheel0/conduit/pull/913\n• Keep long composer text bounded and actions visible by @kapily in https://github.com/cogwheel0/conduit/pull/915\n• Use native iOS glass buttons, menus, and loading controls by @kapily in https://github.com/cogwheel0/conduit/pull/921\n• Use native iOS selection controls in settings by @kapily in https://github.com/cogwheel0/conduit/pull/922\n• Use native iOS confirmation alerts by @kapily in https://github.com/cogwheel0/conduit/pull/923\n• Use native iOS feedback banners by @kapily in https://github.com/cogwheel0/conduit/pull/924\n• Add configurable citation backgrounds and native iOS source menus by @kapily in https://github.com/cogwheel0/conduit/pull/926\n• Fix gaps between selected iOS message lines by @kapily in https://github.com/cogwheel0/conduit/pull/932\n• Keep notes working on Open WebUI 0.12.5 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/927\n• Edit note pages and show attachments as cards on Open WebUI 0.12.5 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/928\n• Support Open WebUI 0.12.5 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/929\n• Follow up on Open WebUI 0.12.5: shared replies, model picks and notes by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/934\n• Modern UI refresh: sliding sidebar navigation by @kapily in https://github.com/cogwheel0/conduit/pull/897\n• Keep temporary chats and webhooks working on Open WebUI 0.13.0 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/936\n• Add Open WebUI 0.13 approvals, title generation, tool switch and knowledge limits by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/937\n• Show MCP Apps in chats on Open WebUI 0.13 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/938\n• Live terminal updates and in-app port previews on Open WebUI 0.13 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/939\n• Polish the sliding sidebar's colours, open chat and haptics by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/957\n• Let iOS terminal previews through a sign-in proxy in front of Open WebUI by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/958\n\n…"
     },
     {
      "version": "4.2.2",
      "buildVersion": "153",
      "date": "2026-10-26T17:41:38Z",
-     "localizedDescription": "Conduit v4.2.2 (release oficial do GitHub)",
      "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.2.2/conduit.ipa",
      "size": 45348117,
-     "minOSVersion": "16.0"
+     "sha256": "06fecba278332f59a9e2896f133bb3ec0346bfeb1c30f36efefe3443cc7803ec",
+     "minOSVersion": "16.0",
+     "localizedDescription": "v4.2.2 · release oficial do GitHub (espelho)\n\nWhat's Changed\n• Support Open WebUI 0.12.3 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/850\n• Fix four reported bugs: Direct next to Hermes, MCP tool images, channel thread scrolling, default filters by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/870\n• fix/feat: Improve handling for video files in OpenWebUI/chat by @dalgibbard in https://github.com/cogwheel0/conduit/pull/869\n• Open the Android assistant on a ready new chat, and keep it after a reboot by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/872\n• Mark chats unread from the chat list and show web unread marks in the app by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/874\n• Share screenshots and Files documents to Conduit on iOS with their real contents by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/875\n• Load chat videos on tap, stop resending generated videos, and fix older chats with videos saved as images by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/876\n• Keep server dictation text when stop is tapped while it is transcribing by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/873\n• Make the progressive-replacement cadence test independent of timing by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/877\n• Close the sidebar when a share opens chat on a phone by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/878\n• List a server under its new address once its old one is edited by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/884\n• Offer the reasoning-effort picker to every model, send it on explicit opt-in by @michaw23 in https://github.com/cogwheel0/conduit/pull/871\n• Share an image from Safari's long-press menu to Conduit as the image by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/885\n• Keep long-message context menu actions visible on iOS by @kapily in https://github.com/cogwheel0/conduit/pull/881\n• Share responses from the ellipsis menu by @kapily in https://github.com/cogwheel0/conduit/pull/882\n• Name a server by its new address on Chat data controls and Personal connections by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/887\n• Name a Hermes connection after its new host when its URL is edited by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/889\n• Copy the response version on screen by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/888\n• Remember which folders are open by saving each toggle to Open WebUI by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/886\n• Ask before an Open WebUI function moves the chat to another model by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/890\n• Support Open WebUI 0.12.4 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/891\n• Make the chat export share tests wait for staging instead of timing by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/894\n• Go back to the chat list from a chat, channel or folder on Android by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/892\n• Keep everything said in server dictation, to the last word by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/893\n\nNew Contributors\n• @dalgibbard made their first contribution in https://github.com/cogwheel0/conduit/pull/869\n• @michaw23 made their first contribution in https://github.com/cogwheel0/conduit/pull/871\n• @kapily made their first contribution in https://github.com/cogwheel0/conduit/pull/881\n\nFull Changelog: https://github.com/cogwheel0/conduit/compare/v4.2.1...v4.2.2"
     }
    ],
    "appPermissions": {
     "entitlements": [],
-    "privacy": {}
-   }
+    "privacy": {
+     "NSCameraUsageDescription": "Conduit uses the camera to take photos or videos you choose to share in chats. For example, you can snap a photo of a document and attach it to a message.",
+     "NSLocalNetworkUsageDescription": "Conduit uses your local network to connect to model providers and configured MCP tool servers.",
+     "NSLocationAlwaysAndWhenInUseUsageDescription": "Conduit uses your location to keep location-aware chats and prompts up to date. When enabled, your current location may be sent to and stored with your account on your connected server.",
+     "NSLocationWhenInUseUsageDescription": "Conduit uses your location to keep location-aware chats and prompts up to date. When enabled, your current location may be sent to and stored with your account on your connected server.",
+     "NSMicrophoneUsageDescription": "Conduit uses the microphone for voice messages, voice-to-text, and active voice calls. During a voice call, the microphone may remain active while Conduit waits for or speaks a response; audio is discarded unless Conduit is listening for your speech.",
+     "NSPersonalVoiceUsageDescription": "Conduit can use your Personal Voice for on-device text-to-speech when you choose it in audio settings.",
+     "NSPhotoLibraryUsageDescription": "Conduit needs access to your photo library so you can select existing images or videos to share in chats. For example, you can pick a screenshot to include in a conversation.",
+     "NSSpeechRecognitionUsageDescription": "Conduit uses on-device speech recognition so you can dictate messages hands‑free. Your speech is converted to text on your device when available."
+    }
+   },
+   "releaseChannels": [
+    {
+     "track": "stable",
+     "releases": [
+      {
+       "version": "4.3.1",
+       "buildVersion": "155",
+       "date": "2026-11-11T07:55:42Z",
+       "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.1/conduit.ipa",
+       "size": 48367660,
+       "sha256": "c7ccbcc27dee00e57162ae34326ce5bf4a516260950b3e35d77932268c94ead5",
+       "minOSVersion": "16.0",
+       "localizedDescription": "v4.3.1 · release oficial do GitHub (espelho)\n\nHighlights\n• LibreChat (Beta) becomes Conduit's fourth backend: sign in, chat with its model specs, agents and models, and keep its history in the Chats tab.\n• Hermes 0.23 works over the Desktop Gateway, a gateway's own Webapp listener and the API server, and gets Rooms, chat pinning and hiding, Context & Usage, error cards and background-work controls.\n• Open WebUI 0.13.3 is supported, with its terminals' coding agents offered as models and a full-screen Computer viewer for a terminal's desktop and browser.\n• iOS 26 uses many more of the system's own controls, and voice and read-aloud float on Liquid Glass islands.\n\nLibreChat (Beta)\n• Add a LibreChat server from the backend chooser or the LibreChat tab in the account sheet. Sign in with email and password or LDAP, two-step verification by code or backup code, or the server's single sign-on buttons. (#943, #953)\n• Switch between LibreChat and Open WebUI accounts in Accounts. Open WebUI accounts keep their session and data while LibreChat is in use. (#945–#948)\n• LibreChat chats fill the Chats tab, stay in sync and searchable, and can be read offline. Rename, pin, archive and delete work offline and reach the server later. (#949, #952)\n• The model picker lists the server's model specs, agents and each endpoint's models under foldable sections. Send, stream, stop and regenerate. A reply keeps running while another chat is open. (#950, #954)\n• Attach files, photos and camera shots. Turn on web search, code interpreter, file search and MCP servers. Answer tool approvals and questions, and insert prompts from the LibreChat prompt library with /. (#951, #955)\n• Share links, Branch into new chat, Duplicate Chat, memories in Personalization, and the server's speech engines. (#956)\n• Controls that only feed Open WebUI requests are hidden for LibreChat models.\n\nHermes\n\nHermes 0.23\n• Desktop Gateway: approvals, clarifications, sudo and secret prompts show again on Hermes 0.22 and later. The Toolsets page and MCP reloads work on 0.23. (#959)\n• Webapp listener: chat through a gateway's own Webapp listener: create, send, stop, steer, rename, branch and switch models, plus /model, /branch and /compress. Conduit waits for a gateway that is starting up and lists its installed skills. (#960)\n• API server: approvals can be answered on 0.22.1+, and refusals say what went wrong instead of a bare HTTP error. A chat started in another Hermes app offers Continue in a Copy. Runs interrupted or held by a restart recover, and dropped run streams resume. (#961)\n• Older servers: the reasoning effort you pick now applies to API server chats. PDFs are no longer offered there, since Hermes rejects them. On the Desktop Gateway, a PDF Hermes can't render is sent as a file the agent can read, instead of failing the message. API server scheduled jobs can be edited. Chats that start with the same words keep their own sessions. (#962)\n\nChats\n• Pin, Archive and Hide Hermes chats, with a Hidden Chats page in Hermes settings. Branch from Here and Undo Last Turn. Editing or regenerating a message in a Desktop Gateway chat now continues the same server session, with its context. (#964)\n• All of a turn's questions are answered in one form, also on API server runs. Edited files show as a diff card, with paths relative to the chat's working directory. Paid tools show their price on approvals, and the agent's plan stays above the composer. (#966, #1009)\n…"
+      },
+      {
+       "version": "4.3.0",
+       "buildVersion": "154",
+       "date": "2026-11-07T16:16:13Z",
+       "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.0/conduit.ipa",
+       "size": 45894857,
+       "sha256": "ded8e7e8364dacb8a3941ce27f18912c24ada2762c7b0b3572aa51369f69bdea",
+       "minOSVersion": "16.0",
+       "localizedDescription": "v4.3.0 · release oficial do GitHub (espelho)\n\nWhat's Changed\n• Add a seekable read-aloud player for cloud and device voices by @kapily in https://github.com/cogwheel0/conduit/pull/901\n• Filter playback voices by language by @kapily in https://github.com/cogwheel0/conduit/pull/902\n• Preserve per-chat text and recording drafts across restarts by @kapily in https://github.com/cogwheel0/conduit/pull/903\n• Use native floating context menus on iOS by @kapily in https://github.com/cogwheel0/conduit/pull/904\n• Customize and reorder response actions in Chat settings by @kapily in https://github.com/cogwheel0/conduit/pull/905\n• Add an Appearance option to hide the Notes shortcut by @kapily in https://github.com/cogwheel0/conduit/pull/906\n• Tighten the gap above the chat composer by @kapily in https://github.com/cogwheel0/conduit/pull/907\n• Add haptics when pull-to-refresh triggers by @kapily in https://github.com/cogwheel0/conduit/pull/908\n• Present the iOS browser with a vertical transition by @kapily in https://github.com/cogwheel0/conduit/pull/909\n• Show connection status with details and retry by @kapily in https://github.com/cogwheel0/conduit/pull/910\n• Require share_plus 13.3.1 for the iPhone presentation fix by @kapily in https://github.com/cogwheel0/conduit/pull/911\n• Use native iOS magnifiers and text selection menus by @kapily in https://github.com/cogwheel0/conduit/pull/913\n• Keep long composer text bounded and actions visible by @kapily in https://github.com/cogwheel0/conduit/pull/915\n• Use native iOS glass buttons, menus, and loading controls by @kapily in https://github.com/cogwheel0/conduit/pull/921\n• Use native iOS selection controls in settings by @kapily in https://github.com/cogwheel0/conduit/pull/922\n• Use native iOS confirmation alerts by @kapily in https://github.com/cogwheel0/conduit/pull/923\n• Use native iOS feedback banners by @kapily in https://github.com/cogwheel0/conduit/pull/924\n• Add configurable citation backgrounds and native iOS source menus by @kapily in https://github.com/cogwheel0/conduit/pull/926\n• Fix gaps between selected iOS message lines by @kapily in https://github.com/cogwheel0/conduit/pull/932\n• Keep notes working on Open WebUI 0.12.5 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/927\n• Edit note pages and show attachments as cards on Open WebUI 0.12.5 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/928\n• Support Open WebUI 0.12.5 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/929\n• Follow up on Open WebUI 0.12.5: shared replies, model picks and notes by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/934\n• Modern UI refresh: sliding sidebar navigation by @kapily in https://github.com/cogwheel0/conduit/pull/897\n• Keep temporary chats and webhooks working on Open WebUI 0.13.0 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/936\n• Add Open WebUI 0.13 approvals, title generation, tool switch and knowledge limits by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/937\n• Show MCP Apps in chats on Open WebUI 0.13 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/938\n• Live terminal updates and in-app port previews on Open WebUI 0.13 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/939\n• Polish the sliding sidebar's colours, open chat and haptics by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/957\n• Let iOS terminal previews through a sign-in proxy in front of Open WebUI by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/958\n\n…"
+      },
+      {
+       "version": "4.2.2",
+       "buildVersion": "153",
+       "date": "2026-10-26T17:41:38Z",
+       "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.2.2/conduit.ipa",
+       "size": 45348117,
+       "sha256": "06fecba278332f59a9e2896f133bb3ec0346bfeb1c30f36efefe3443cc7803ec",
+       "minOSVersion": "16.0",
+       "localizedDescription": "v4.2.2 · release oficial do GitHub (espelho)\n\nWhat's Changed\n• Support Open WebUI 0.12.3 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/850\n• Fix four reported bugs: Direct next to Hermes, MCP tool images, channel thread scrolling, default filters by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/870\n• fix/feat: Improve handling for video files in OpenWebUI/chat by @dalgibbard in https://github.com/cogwheel0/conduit/pull/869\n• Open the Android assistant on a ready new chat, and keep it after a reboot by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/872\n• Mark chats unread from the chat list and show web unread marks in the app by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/874\n• Share screenshots and Files documents to Conduit on iOS with their real contents by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/875\n• Load chat videos on tap, stop resending generated videos, and fix older chats with videos saved as images by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/876\n• Keep server dictation text when stop is tapped while it is transcribing by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/873\n• Make the progressive-replacement cadence test independent of timing by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/877\n• Close the sidebar when a share opens chat on a phone by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/878\n• List a server under its new address once its old one is edited by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/884\n• Offer the reasoning-effort picker to every model, send it on explicit opt-in by @michaw23 in https://github.com/cogwheel0/conduit/pull/871\n• Share an image from Safari's long-press menu to Conduit as the image by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/885\n• Keep long-message context menu actions visible on iOS by @kapily in https://github.com/cogwheel0/conduit/pull/881\n• Share responses from the ellipsis menu by @kapily in https://github.com/cogwheel0/conduit/pull/882\n• Name a server by its new address on Chat data controls and Personal connections by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/887\n• Name a Hermes connection after its new host when its URL is edited by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/889\n• Copy the response version on screen by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/888\n• Remember which folders are open by saving each toggle to Open WebUI by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/886\n• Ask before an Open WebUI function moves the chat to another model by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/890\n• Support Open WebUI 0.12.4 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/891\n• Make the chat export share tests wait for staging instead of timing by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/894\n• Go back to the chat list from a chat, channel or folder on Android by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/892\n• Keep everything said in server dictation, to the last word by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/893\n\nNew Contributors\n• @dalgibbard made their first contribution in https://github.com/cogwheel0/conduit/pull/869\n• @michaw23 made their first contribution in https://github.com/cogwheel0/conduit/pull/871\n• @kapily made their first contribution in https://github.com/cogwheel0/conduit/pull/881\n\nFull Changelog: https://github.com/cogwheel0/conduit/compare/v4.2.1...v4.2.2"
+      }
+     ]
+    }
+   ]
   },
   {
    "name": "Nuvio",
    "bundleIdentifier": "com.nuvio.media",
    "developerName": "NuvioMedia · código aberto",
-   "subtitle": "Player de mídia · app oficial da NuvioMedia",
-   "localizedDescription": "Nuvio — player de mídia gratuito e de código aberto.\n\nAUTORIA\nEste app NÃO é do dono desta fonte. É criado e mantido pela equipe NuvioMedia e distribuído sob a licença GPL-3.0.\n• Site oficial: https://nuvio.tv\n• Código-fonte: https://github.com/NuvioMedia/NuvioMobile\nSuporte, sugestões e problemas: abra uma issue no GitHub do projeto.\n\nO QUE ESTA FONTE FAZ\nÉ só um atalho: as versões vêm da fonte oficial do projeto e o download sai direto das Releases oficiais no GitHub. Nada é hospedado, alterado ou recompilado aqui. Só versões estáveis aparecem (as betas ficam de fora).\n\nO QUE É O NUVIO\nOrganiza as suas próprias fontes de mídia numa biblioteca com capas, notas, legendas e o ponto onde você parou salvo em todas as telas. O app não traz conteúdo: você conecta as suas fontes.\n\nEsta fonte não tem nenhuma ligação oficial com a equipe do Nuvio.",
+   "subtitle": "Espelho oficial · player de mídia para a sua biblioteca",
+   "localizedDescription": "Nuvio — ESPELHO do repositório oficial github.com/NuvioMedia/NuvioMobile\n\n\"Official Nuvio Mobile Repository\"\n(descrição do repositório original)\n\nO QUE É\nOrganiza as suas próprias fontes de mídia numa biblioteca com capas, notas, legendas e o ponto onde você parou salvo em todas as telas (celular, computador e TV). Perfis, listas, integração com Trakt/Simkl e players MPV ou nativo.\n• O app não traz conteúdo: você conecta as suas fontes.\n\nVERSÕES DISPONÍVEIS AQUI\n• Estável: 1.0.1 (build 160, 2026-11-21)\n• Beta: 1.1.0-beta.7 (build 165, 2026-12-10)\n  Para receber as betas: Ajustes do SideStore → Beta Testing → ligue \"Beta Updates\" (canal nightly). Desligando, ele volta a oferecer só as estáveis.\n\nAUTORIA E LINKS\nEste app NÃO é do dono desta fonte: é criado e mantido por NuvioMedia, sob a licença GPL-3.0.\n• Código-fonte: https://github.com/NuvioMedia/NuvioMobile\n• Releases oficiais: https://github.com/NuvioMedia/NuvioMobile/releases\n• Site oficial: https://nuvio.tv\n• Não está mais na App Store: a distribuição oficial no iOS é por sideload.\n• ⭐ 5.074 estrelas no GitHub\nSuporte e problemas: https://github.com/NuvioMedia/NuvioMobile/issues\n\nO QUE ESTE ESPELHO FAZ\nAcompanha as Releases oficiais a cada 10 minutos e aponta direto para os IPAs publicados pelos autores. Nada é hospedado, alterado ou recompilado aqui; o SideStore confere o sha256 e o tamanho de cada IPA na instalação. As capturas de tela são as oficiais.\n\nEsta fonte não tem nenhuma ligação oficial com os autores.",
    "iconURL": "https://raw.githubusercontent.com/NuvioMedia/NuvioMobile/0.4.11/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
    "tintColor": "#1E88E5",
    "category": "entertainment",
+   "screenshots": [
+    {
+     "imageURL": "https://nuvio.tv/assets/screens/phone-home-fictional.webp",
+     "width": 852,
+     "height": 1847
+    },
+    {
+     "imageURL": "https://nuvio.tv/assets/screens/phone-library-fictional.webp",
+     "width": 852,
+     "height": 1846
+    }
+   ],
    "versions": [
     {
      "version": "1.0.1",
      "buildVersion": "160",
      "date": "2026-11-21T14:50:47Z",
-     "localizedDescription": "Nuvio 1.0.1 (release oficial do GitHub)\n\n- c31c30e1 fix(player): ignore gesture insets for bottom controls on android @skoruppa  \n- 4baf886e fix(ios): keep downloads out of iCloud and computer backups @claude  \n- f81edc65 fix(debrid): match TorBox alternative-hash cache answers @WhiteGiso  \n- 103c5e07 fix(trakt): prevent unbounded library refresh queue @enricopro",
      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/nuvio-1.0.1-full-release.ipa",
      "size": 69936384,
      "sha256": "3218eb0d6d30729014aba4e4f4db6edef7116504c297bc3533cc775aba06ed90",
-     "minOSVersion": "16.1"
+     "minOSVersion": "16.1",
+     "localizedDescription": "1.0.1 · release oficial do GitHub (espelho)\n\n• c31c30e1 fix(player): ignore gesture insets for bottom controls on android @skoruppa\n• 4baf886e fix(ios): keep downloads out of iCloud and computer backups @claude\n• f81edc65 fix(debrid): match TorBox alternative-hash cache answers @WhiteGiso\n• 103c5e07 fix(trakt): prevent unbounded library refresh queue @enricopro"
     },
     {
      "version": "1.0.0",
      "buildVersion": "157",
      "date": "2026-11-15T18:28:31Z",
-     "localizedDescription": "Nuvio 1.0.0 (release oficial do GitHub)\n\n# Nuvio 1.0.0\n\nThank you to everyone who has contributed to the project, tested the betas, and supported us along the way.\n\n> [!NOTE]\n> On Android, choose **Stable** in **Settings → About → Update channel** for fewer updates and a more stable build. Choose **Beta** for frequent updates, with possible breaking changes. If you were already on a beta build, you stay on **Beta** until you switch.",
      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.0/nuvio-1.0.0-full-release.ipa",
      "size": 69922744,
      "sha256": "d16afb96819d29477cad322c5f04c10769785023222d095fafd95ff8f54146b9",
-     "minOSVersion": "16.1"
+     "minOSVersion": "16.1",
+     "localizedDescription": "1.0.0 · release oficial do GitHub (espelho)\n\nNuvio 1.0.0\n\nThank you to everyone who has contributed to the project, tested the betas, and supported us along the way.\n\nThis is the first stable release. It has the same features and fixes as 0.6.13-beta.\n\nℹ️ On Android, choose Stable in Settings → About → Update channel for fewer updates and a more stable build. Choose Beta for frequent updates, with possible breaking changes. If you were already on a beta build, you stay on Beta until you switch."
     },
     {
      "version": "0.6.13",
      "buildVersion": "156",
      "date": "2026-11-15T09:36:16Z",
-     "localizedDescription": "Nuvio 0.6.13 (release oficial do GitHub)\n\n- [i18n: add French strings and align birth and death wording (#2664)](https://github.com/NuvioMedia/NuvioMobile/pull/2664) @SK-Gits  \n- [i18n(vi): update latest Vietnamese strings (#2622)](https://github.com/NuvioMedia/NuvioMobile/pull/2622) @blueocean2308  \n- [perf: smoother cold start and home on Android (#2652)](https://github.com/NuvioMedia/NuvioMobile/pull/2652) @skoruppa  \n- [fix(home): show hero only after its source catalogs load (#2651)](https://github.com/NuvioMedia/NuvioMobile/pull/2651) @skoruppa  \n- [feat(player): basic keyboard support (#2633)](https://github.com/NuvioMedia/NuvioMobile/pull/2633) @skoruppa  \n- [fix(cw): dismiss a next up show by its content id, as on TV (#2632)](https://github.com/NuvioMedia/NuvioMobile/pull/2632) @skoruppa  \n- [feat(cw): choose what selecting a Continue Watching item opens (#2630)](https://github.com/NuvioMedia/NuvioMobile/pull/2630) @skoruppa  \n- [Translation improvements and adjustments for Slovak language (#2625)](https://github.com/NuvioMedia/NuvioMobile/pull/2625) @mmsw91  \n- [i18n: add French strings for chapter title setting (#2621)](https://github.com/NuvioMedia/NuvioMobile/pull/2621) @SK-Gits  \n- [feat(player): fall back to the next matching source on failure (#2612)](https://github.com/NuvioMedia/NuvioMobile/pull/2612) @skoruppa  \n- [fix(player): show each start-up step on the loading screen, like NuvioTV (#2611)](https://github.com/NuvioMedia/NuvioMobile/pull/2611) @skoruppa",
      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/0.6.13-beta/nuvio-0.6.13-full-release.ipa",
      "size": 69922480,
      "sha256": "e1e5608c40224cb8840b2afa61998d2e6c3b42556c7754138918b22b51bc31fa",
-     "minOSVersion": "16.1"
+     "minOSVersion": "16.1",
+     "localizedDescription": "0.6.13-beta · release oficial do GitHub (espelho)\n\n• i18n: add French strings and align birth and death wording (#2664) @SK-Gits\n• i18n(vi): update latest Vietnamese strings (#2622) @blueocean2308\n• perf: smoother cold start and home on Android (#2652) @skoruppa\n• fix(home): show hero only after its source catalogs load (#2651) @skoruppa\n• feat(player): basic keyboard support (#2633) @skoruppa\n• fix(cw): dismiss a next up show by its content id, as on TV (#2632) @skoruppa\n• feat(cw): choose what selecting a Continue Watching item opens (#2630) @skoruppa\n• Translation improvements and adjustments for Slovak language (#2625) @mmsw91\n• i18n: add French strings for chapter title setting (#2621) @SK-Gits\n• feat(player): fall back to the next matching source on failure (#2612) @skoruppa\n• fix(player): show each start-up step on the loading screen, like NuvioTV (#2611) @skoruppa"
     }
    ],
    "appPermissions": {
@@ -191,7 +283,69 @@
     "privacy": {
      "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
     }
-   }
+   },
+   "releaseChannels": [
+    {
+     "track": "stable",
+     "releases": [
+      {
+       "version": "1.0.1",
+       "buildVersion": "160",
+       "date": "2026-11-21T14:50:47Z",
+       "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/nuvio-1.0.1-full-release.ipa",
+       "size": 69936384,
+       "sha256": "3218eb0d6d30729014aba4e4f4db6edef7116504c297bc3533cc775aba06ed90",
+       "minOSVersion": "16.1",
+       "localizedDescription": "1.0.1 · release oficial do GitHub (espelho)\n\n• c31c30e1 fix(player): ignore gesture insets for bottom controls on android @skoruppa\n• 4baf886e fix(ios): keep downloads out of iCloud and computer backups @claude\n• f81edc65 fix(debrid): match TorBox alternative-hash cache answers @WhiteGiso\n• 103c5e07 fix(trakt): prevent unbounded library refresh queue @enricopro"
+      },
+      {
+       "version": "1.0.0",
+       "buildVersion": "157",
+       "date": "2026-11-15T18:28:31Z",
+       "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.0/nuvio-1.0.0-full-release.ipa",
+       "size": 69922744,
+       "sha256": "d16afb96819d29477cad322c5f04c10769785023222d095fafd95ff8f54146b9",
+       "minOSVersion": "16.1",
+       "localizedDescription": "1.0.0 · release oficial do GitHub (espelho)\n\nNuvio 1.0.0\n\nThank you to everyone who has contributed to the project, tested the betas, and supported us along the way.\n\nThis is the first stable release. It has the same features and fixes as 0.6.13-beta.\n\nℹ️ On Android, choose Stable in Settings → About → Update channel for fewer updates and a more stable build. Choose Beta for frequent updates, with possible breaking changes. If you were already on a beta build, you stay on Beta until you switch."
+      },
+      {
+       "version": "0.6.13",
+       "buildVersion": "156",
+       "date": "2026-11-15T09:36:16Z",
+       "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/0.6.13-beta/nuvio-0.6.13-full-release.ipa",
+       "size": 69922480,
+       "sha256": "e1e5608c40224cb8840b2afa61998d2e6c3b42556c7754138918b22b51bc31fa",
+       "minOSVersion": "16.1",
+       "localizedDescription": "0.6.13-beta · release oficial do GitHub (espelho)\n\n• i18n: add French strings and align birth and death wording (#2664) @SK-Gits\n• i18n(vi): update latest Vietnamese strings (#2622) @blueocean2308\n• perf: smoother cold start and home on Android (#2652) @skoruppa\n• fix(home): show hero only after its source catalogs load (#2651) @skoruppa\n• feat(player): basic keyboard support (#2633) @skoruppa\n• fix(cw): dismiss a next up show by its content id, as on TV (#2632) @skoruppa\n• feat(cw): choose what selecting a Continue Watching item opens (#2630) @skoruppa\n• Translation improvements and adjustments for Slovak language (#2625) @mmsw91\n• i18n: add French strings for chapter title setting (#2621) @SK-Gits\n• feat(player): fall back to the next matching source on failure (#2612) @skoruppa\n• fix(player): show each start-up step on the loading screen, like NuvioTV (#2611) @skoruppa"
+      }
+     ]
+    },
+    {
+     "track": "nightly",
+     "releases": [
+      {
+       "version": "1.1.0-beta.7",
+       "buildVersion": "165",
+       "date": "2026-12-10T16:18:20Z",
+       "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/nuvio-1.1.0-beta.7-full-release.ipa",
+       "size": 90968450,
+       "sha256": "1bd4fd91363c8f890de5e6ad9c651b76f46065ea752372acf79f0507db0ccff4",
+       "minOSVersion": "16.1",
+       "localizedDescription": "BETA 1.1.0-beta.7 · release oficial do GitHub (espelho)\n\n⚠️ Beta builds are for testing purposes and may contain bugs, regressions, or unexpected issues. If you prefer a reliable experience, we recommend staying on the Stable channel.\n• 33564e2a fix(ios): move the floating header library button to the native toolbar @tapframe\n• fix(downloads): download media server streams from the server's original file (#2944) @skoruppa\n• feat(home): mark poster cards that are in the library (#2940) @skoruppa\n• Built-in Usenet on iOS Full (#2872) @kernexshadow"
+      },
+      {
+       "version": "1.1.0-beta.6",
+       "buildVersion": "164",
+       "date": "2026-12-07T21:37:59Z",
+       "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.6/nuvio-1.1.0-beta.6-full-release.ipa",
+       "size": 86012361,
+       "sha256": "54ac878d59c1595fbdcd669de8026a1e3c4ece6b4af0f6b30bcc308e04fec530",
+       "minOSVersion": "16.1",
+       "localizedDescription": "BETA 1.1.0-beta.6 · release oficial do GitHub (espelho)\n\n⚠️ Beta builds are for testing purposes and may contain bugs, regressions, or unexpected issues. If you prefer a reliable experience, we recommend staying on the Stable channel.\n• i18n: add French strings for premieres and trailers (#2938) @SK-Gits\n• 2c7b813d use the compose calendar icons in the ios nav bar @tapframe\n• Update Hungarian translation (calendar, still watching, addon order) (#2910) @emgeje\n• b280b484 fix(ios): keep landscape content clear of the dynamic island @tapframe\n• cf4d2bd4 fix(calendar): move the ios view toggle into the nav bar @tapframe\n• fix(debrid): stop false \"link expired\" on hint miss (#2915) @rjshrjndrn\n• i18n(vi): update latest Vietnamese strings (#2918) @blueocean2308\n• e728f4e9 fix(calendar): keep pinned dates below the ios nav bar @tapframe\n• c6e378b5 feat(calendar): add compact landscape layout for phones @tapframe\n• d5e0e58a feat(calendar): add landscape and tablet layout @tapframe\n• fix(extractor): update media3 extractor for empty out-of-band tx3g cue fix (#2932) @halibiram\n• i18n: align French punctuation and add calendar strings (#2909) @SK-Gits\n• Add missing Slovak translations (#2931) @mmsw91\n• feat(trailers): play addon trailer streams with direct urls (#2771) @skoruppa\n• fix(player): preload next episode sources before the post-credits skip button (#2928) @skoruppa\n• fix(reorder): keep the dragged row in place when rows collapse (#2927) @skoruppa\n• fix(premieres): tighten premiere matching and add a premieres setting (#2926) @skoruppa\n• fix: fall back to lower-priority meta addons when series metadata lacks episodes (#2925) @mvanhorn\n• fix(i18n): add the missing Italian Calendar and settings strings (#2912) @WhiteGiso\n• fix(android): prevent Arabic tab label clipping in the floating navigation bar (#2911) @i7xre\n• fix(usenet): sync result ordering and same-name series checks with NuvioTV (#2916) @kernexshadow\n• Update the Usenet engine to replace NNTP connections a provider cut (#2880) @kernexshadow\n• fix(player): resume MDBList and Simkl movies on the stream's duration (#2902) @kernexshadow\n• fix(addons): send the Nuvio identity on iOS (#2906) @WhiteGiso\n• i18n(tr): complete Turkish translations for all resource files (#2898) @halibiram\n• i18n(el): sync the Greek locale with 1.1.0-beta.5 (Usenet, audio sync, calendar, night mode, still watching) (#2897) @nosvasedis\n• fix(player): resume inline video when the app returns before picture in picture starts (#2895) @ram130\n• fix(player): fill the half-open Duo play tile like the brightness and volume tiles (#2892) @ram130\n• Set brightness on the screen the player window is on (fix for iPhone Duo) (#2890) @ram130"
+      }
+     ]
+    }
+   ]
   }
  ],
  "featuredApps": [
@@ -213,6 +367,15 @@
    "caption": "A fonte reúne os apps que o dono usa: Jarvis Home, Conduit e, agora, o Nuvio.",
    "date": "2026-12-09T12:00:00Z",
    "tintColor": "#3d66ff",
+   "appID": "com.nuvio.media",
+   "notify": false
+  },
+  {
+   "title": "Betas do Nuvio e espelhos completos",
+   "identifier": "betas-espelhos-2026-12-11",
+   "caption": "Conduit e Nuvio agora espelham os repositórios oficiais, com notas, permissões e capturas. Betas: Ajustes → Beta Testing → Beta Updates.",
+   "date": "2026-12-11T15:00:00Z",
+   "tintColor": "#1E88E5",
    "appID": "com.nuvio.media",
    "notify": false
   }
