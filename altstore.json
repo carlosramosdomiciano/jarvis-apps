@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.46",
+     "buildVersion": "46",
+     "date": "2026-12-12T09:07:02-04:00",
+     "localizedDescription": "Resumo: cartão Uso da IA (últimos pedidos de hoje) (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.46/Jarvis-1.0.46.ipa",
+     "size": 3737605,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.45",
      "buildVersion": "45",
      "date": "2026-12-12T09:00:46-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Acesso de fora sem VPN: chave na Secure Enclave, pareamento em Ajustes e Face ID nas ações externas (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.42/Jarvis-1.0.42.ipa",
      "size": 3702694,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.41",
-     "buildVersion": "41",
-     "date": "2026-12-12T03:05:46-04:00",
-     "localizedDescription": "IA: corrige 404 dos pedidos (consulta no caminho), dia vazio com gráfico em branco e calendário (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.41/Jarvis-1.0.41.ipa",
-     "size": 3651502,
      "minOSVersion": "26.0"
     }
    ],
