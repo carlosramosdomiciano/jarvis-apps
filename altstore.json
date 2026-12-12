@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.36",
+     "buildVersion": "36",
+     "date": "2026-12-11T22:22:21-04:00",
+     "localizedDescription": "Corrige seletores de dia/hora (retorno explícito no ViewBuilder) (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.36/Jarvis-1.0.36.ipa",
+     "size": 3525561,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.35",
      "buildVersion": "35",
      "date": "2026-12-11T22:04:32-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Aba Mais do iPhone: painel próprio (no lugar da lista do sistema) (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.32/Jarvis-1.0.32.ipa",
      "size": 3219753,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.31",
-     "buildVersion": "31",
-     "date": "2026-12-11T08:00:11-04:00",
-     "localizedDescription": "Aba IA (Claude | FreeLLM) e ordem padrão: Resumo, Desempenho, IA, Serviços (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.31/Jarvis-1.0.31.ipa",
-     "size": 3181257,
      "minOSVersion": "26.0"
     }
    ],
