@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.34",
+     "buildVersion": "34",
+     "date": "2026-12-11T20:55:28-04:00",
+     "localizedDescription": "IA: abrir() síncrono (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.34/Jarvis-1.0.34.ipa",
+     "size": 3404377,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.33",
      "buildVersion": "33",
      "date": "2026-12-11T17:17:32-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Gráfico detalhado sempre abre em 1 h; escolha vale até o app sair de cena; minigráficos alinhados pelo topo (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.30/Jarvis-1.0.30.ipa",
      "size": 2957945,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.29",
-     "buildVersion": "29",
-     "date": "2026-12-10T08:30:52-04:00",
-     "localizedDescription": "Detalhe: identificação do hardware no topo, barras de composição e blocos de informação (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.29/Jarvis-1.0.29.ipa",
-     "size": 2957928,
      "minOSVersion": "26.0"
     }
    ],
