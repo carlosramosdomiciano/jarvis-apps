@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.43",
+     "buildVersion": "43",
+     "date": "2026-12-12T04:14:18-04:00",
+     "localizedDescription": "Acesso de fora: exceção de ATS para ts.net (a CA própria era recusada) e etapa do erro na tela (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.43/Jarvis-1.0.43.ipa",
+     "size": 3703237,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.42",
      "buildVersion": "42",
      "date": "2026-12-12T04:00:30-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "iPhone: aba Mais vira Ajuste (Serviços, Registro, Acessos dentro); Energia sobe para a barra (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.39/Jarvis-1.0.39.ipa",
      "size": 3634895,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.38",
-     "buildVersion": "38",
-     "date": "2026-12-11T23:17:35-04:00",
-     "localizedDescription": "Ajustes e sobre: versão, conexão (casa/VPN), certificado, fonte do SideStore e checagem de versão (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.38/Jarvis-1.0.38.ipa",
-     "size": 3651309,
      "minOSVersion": "26.0"
     }
    ],
