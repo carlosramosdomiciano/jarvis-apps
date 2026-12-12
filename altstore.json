@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.35",
+     "buildVersion": "35",
+     "date": "2026-12-11T22:04:32-04:00",
+     "localizedDescription": "IA: gráfico dos últimos 100 pedidos com controle deslizante (time-lapse) (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.35/Jarvis-1.0.35.ipa",
+     "size": 3506137,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.34",
      "buildVersion": "34",
      "date": "2026-12-11T20:55:28-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Aba IA (Claude | FreeLLM) e ordem padrão: Resumo, Desempenho, IA, Serviços (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.31/Jarvis-1.0.31.ipa",
      "size": 3181257,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.30",
-     "buildVersion": "30",
-     "date": "2026-12-10T11:52:52-04:00",
-     "localizedDescription": "Gráfico detalhado sempre abre em 1 h; escolha vale até o app sair de cena; minigráficos alinhados pelo topo (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.30/Jarvis-1.0.30.ipa",
-     "size": 2957945,
      "minOSVersion": "26.0"
     }
    ],
