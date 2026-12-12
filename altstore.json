@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.48",
+     "buildVersion": "48",
+     "date": "2026-12-12T13:31:53-04:00",
+     "localizedDescription": "Renomeia a aba \"Ajuste\" para \"Ajustes\" (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.48/Jarvis-1.0.48.ipa",
+     "size": 3756854,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.47",
      "buildVersion": "47",
      "date": "2026-12-12T09:22:22-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa usa a mesma chave do chip seguro; o .p12 vira reserva (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.44/Jarvis-1.0.44.ipa",
      "size": 3703238,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.43",
-     "buildVersion": "43",
-     "date": "2026-12-12T04:14:18-04:00",
-     "localizedDescription": "Acesso de fora: exceção de ATS para ts.net (a CA própria era recusada) e etapa do erro na tela (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.43/Jarvis-1.0.43.ipa",
-     "size": 3703237,
      "minOSVersion": "26.0"
     }
    ],
