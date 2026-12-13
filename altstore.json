@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.52",
+     "buildVersion": "52",
+     "date": "2026-12-13T16:24:42-04:00",
+     "localizedDescription": "feat: ícone do portão + comandos habilitados para testes (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.52/Jarvis-1.0.52.ipa",
+     "size": 2627370,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.51",
      "buildVersion": "51",
      "date": "2026-12-13T15:13:10-04:00",
@@ -78,15 +87,6 @@
      "date": "2026-12-12T13:31:53-04:00",
      "localizedDescription": "Renomeia a aba \"Ajuste\" para \"Ajustes\" (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.48/Jarvis-1.0.48.ipa",
-     "size": 3756854,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.47",
-     "buildVersion": "47",
-     "date": "2026-12-12T09:22:22-04:00",
-     "localizedDescription": "Reconexão intensa quando a conexão cai com o app aberto (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.47/Jarvis-1.0.47.ipa",
      "size": 3756854,
      "minOSVersion": "26.0"
     }
