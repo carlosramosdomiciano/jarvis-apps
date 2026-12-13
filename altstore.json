@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.53",
+     "buildVersion": "53",
+     "date": "2026-12-13T16:31:58-04:00",
+     "localizedDescription": "fix: Portão apenas no iPhone (dentro de Ajustes) (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.53/Jarvis-1.0.53.ipa",
+     "size": 2627369,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.52",
      "buildVersion": "52",
      "date": "2026-12-13T16:24:42-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Roteamento: opção \"Novas sessões\" (sessões abertas dali em diante nascem no modelo escolhido) (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.49/Jarvis-1.0.49.ipa",
      "size": 3773270,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.48",
-     "buildVersion": "48",
-     "date": "2026-12-12T13:31:53-04:00",
-     "localizedDescription": "Renomeia a aba \"Ajuste\" para \"Ajustes\" (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.48/Jarvis-1.0.48.ipa",
-     "size": 3756854,
      "minOSVersion": "26.0"
     }
    ],
