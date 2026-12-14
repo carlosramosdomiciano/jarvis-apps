@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.58",
+     "buildVersion": "58",
+     "date": "2026-12-14T16:14:07-04:00",
+     "localizedDescription": "fix: ajustar abas MainTabView e MaisView para o Portao (sem widget)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.58/Jarvis-1.0.58.ipa",
+     "size": 4289803,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.57",
      "buildVersion": "57",
      "date": "2026-12-14T11:24:55-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "feat: PortaoView nativa Apple com Liquid Glass + Slider estilo Power Off (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.54/Jarvis-1.0.54.ipa",
      "size": 2625962,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.53",
-     "buildVersion": "53",
-     "date": "2026-12-13T16:31:58-04:00",
-     "localizedDescription": "fix: Portão apenas no iPhone (dentro de Ajustes) (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.53/Jarvis-1.0.53.ipa",
-     "size": 2627369,
      "minOSVersion": "26.0"
     }
    ],
