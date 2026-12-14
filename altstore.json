@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.60",
+     "buildVersion": "60",
+     "date": "2026-12-14T19:17:53-04:00",
+     "localizedDescription": "fix: incluir App/UI nos sources do target para IconePortao/IconeMais",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.60/Jarvis-1.0.60.ipa",
+     "size": 4293768,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.59",
      "buildVersion": "59",
      "date": "2026-12-14T19:13:34-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "fix: remove non-ASCII characters from AjustesView (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.56/Jarvis-1.0.56.ipa",
      "size": 4799985,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.55",
-     "buildVersion": "55",
-     "date": "2026-12-13T18:15:57-04:00",
-     "localizedDescription": "fix: permite CarPlay no IPA, bloqueia só widget (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.55/Jarvis-1.0.55.ipa",
-     "size": 3284436,
      "minOSVersion": "26.0"
     }
    ],
