@@ -430,10 +430,7 @@
     }
    ],
    "appPermissions": {
-    "entitlements": [
-     "com.apple.developer.networking.networkextension",
-     "com.apple.developer.networking.vpn.api"
-    ],
+    "entitlements": [],
     "privacy": {}
    },
    "releaseChannels": [
