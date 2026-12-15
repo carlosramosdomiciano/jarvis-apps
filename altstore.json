@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.73",
+     "buildVersion": "73",
+     "date": "2026-12-15T13:47:55-04:00",
+     "localizedDescription": "iOS: Portão sem setas duplicadas na barra; expandir conexões só no card",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.73/Jarvis-1.0.73.ipa",
+     "size": 4310587,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.72",
      "buildVersion": "72",
      "date": "2026-12-15T13:20:22-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Reiniciar servidor: queda de conexão após o comando conta como enviado",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.69/Jarvis-1.0.69.ipa",
      "size": 4344312,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.68",
-     "buildVersion": "68",
-     "date": "2026-12-15T06:34:22-04:00",
-     "localizedDescription": "IA: mover classificação de inteligência para abaixo do gráfico de pedidos",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.68/Jarvis-1.0.68.ipa",
-     "size": 4343753,
      "minOSVersion": "26.0"
     }
    ],
