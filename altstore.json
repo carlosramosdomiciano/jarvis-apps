@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.68",
+     "buildVersion": "68",
+     "date": "2026-12-15T06:34:22-04:00",
+     "localizedDescription": "IA: mover classificação de inteligência para abaixo do gráfico de pedidos",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.68/Jarvis-1.0.68.ipa",
+     "size": 4343753,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.67",
      "buildVersion": "67",
      "date": "2026-12-15T06:18:12-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "iOS: Corrige ícone do Portão na tab bar",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.64/Jarvis-1.0.64.ipa",
      "size": 4343752,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.63",
-     "buildVersion": "63",
-     "date": "2026-12-15T05:38:42-04:00",
-     "localizedDescription": "IA: layout de 1 coluna no iPhone para a classificação de inteligência",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.63/Jarvis-1.0.63.ipa",
-     "size": 4343721,
      "minOSVersion": "26.0"
     }
    ],
