@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.63",
+     "buildVersion": "63",
+     "date": "2026-12-15T05:38:42-04:00",
+     "localizedDescription": "IA: layout de 1 coluna no iPhone para a classificação de inteligência",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.63/Jarvis-1.0.63.ipa",
+     "size": 4343721,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.62",
      "buildVersion": "62",
      "date": "2026-12-15T05:29:46-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "feat: reorganizar abas para Resumo/Desempenho/IA/Portão/Mais (+), novo ícone Portão desenhado e ícone + para Mais; corrigir símbolos SF inválidos (gate/*) em todo o app, CarPlay e LiveActivity",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.59/Jarvis-1.0.59.ipa",
      "size": 4293770,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.58",
-     "buildVersion": "58",
-     "date": "2026-12-14T16:14:07-04:00",
-     "localizedDescription": "fix: ajustar abas MainTabView e MaisView para o Portao (sem widget)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.58/Jarvis-1.0.58.ipa",
-     "size": 4289803,
      "minOSVersion": "26.0"
     }
    ],
