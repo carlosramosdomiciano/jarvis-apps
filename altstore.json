@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.67",
+     "buildVersion": "67",
+     "date": "2026-12-15T06:18:12-04:00",
+     "localizedDescription": "Fix ResumoView private function in wrong scope",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.67/Jarvis-1.0.67.ipa",
+     "size": 4343753,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.66",
      "buildVersion": "66",
      "date": "2026-12-15T06:10:13-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "IA: layout de 1 coluna no iPhone para a classificação de inteligência",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.63/Jarvis-1.0.63.ipa",
      "size": 4343721,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.62",
-     "buildVersion": "62",
-     "date": "2026-12-15T05:29:46-04:00",
-     "localizedDescription": "iOS: Reorganiza tab bar e aba Mais",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.62/Jarvis-1.0.62.ipa",
-     "size": 4326601,
      "minOSVersion": "26.0"
     }
    ],
