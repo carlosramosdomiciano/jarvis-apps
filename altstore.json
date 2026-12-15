@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.70",
+     "buildVersion": "70",
+     "date": "2026-12-15T07:30:11-04:00",
+     "localizedDescription": "IA: classificação unificada Claude+FreeLLM recolhível, nível nos gráficos; Portão sem slider; ícone Mais com 3 pontinhos",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.70/Jarvis-1.0.70.ipa",
+     "size": 4309962,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.69",
      "buildVersion": "69",
      "date": "2026-12-15T07:23:50-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "iOS: Remove cor fixa do stroke dos ícones customizados",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.66/Jarvis-1.0.66.ipa",
      "size": 4343751,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.65",
-     "buildVersion": "65",
-     "date": "2026-12-15T06:07:24-04:00",
-     "localizedDescription": "iOS: Corrige título da tela Ajustes",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.65/Jarvis-1.0.65.ipa",
-     "size": 4343753,
      "minOSVersion": "26.0"
     }
    ],
