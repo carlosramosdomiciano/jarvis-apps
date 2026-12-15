@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.65",
+     "buildVersion": "65",
+     "date": "2026-12-15T06:07:24-04:00",
+     "localizedDescription": "iOS: Corrige título da tela Ajustes",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.65/Jarvis-1.0.65.ipa",
+     "size": 4343753,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.64",
      "buildVersion": "64",
      "date": "2026-12-15T05:51:23-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Add ViewBuilder to seletor and botao",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.61/Jarvis-1.0.61.ipa",
      "size": 4322968,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.60",
-     "buildVersion": "60",
-     "date": "2026-12-14T19:17:53-04:00",
-     "localizedDescription": "fix: incluir App/UI nos sources do target para IconePortao/IconeMais",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.60/Jarvis-1.0.60.ipa",
-     "size": 4293768,
      "minOSVersion": "26.0"
     }
    ],
