@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.69",
+     "buildVersion": "69",
+     "date": "2026-12-15T07:23:50-04:00",
+     "localizedDescription": "Reiniciar servidor: queda de conexão após o comando conta como enviado",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.69/Jarvis-1.0.69.ipa",
+     "size": 4344312,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.68",
      "buildVersion": "68",
      "date": "2026-12-15T06:34:22-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "iOS: Corrige título da tela Ajustes",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.65/Jarvis-1.0.65.ipa",
      "size": 4343753,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.64",
-     "buildVersion": "64",
-     "date": "2026-12-15T05:51:23-04:00",
-     "localizedDescription": "iOS: Corrige ícone do Portão na tab bar",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.64/Jarvis-1.0.64.ipa",
-     "size": 4343752,
      "minOSVersion": "26.0"
     }
    ],
