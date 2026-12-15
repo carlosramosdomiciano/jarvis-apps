@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.74",
+     "buildVersion": "74",
+     "date": "2026-12-15T15:20:55-04:00",
+     "localizedDescription": "iOS: card de Conexão do Portão mostra a rota real, não IP fixo e status repetido",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.74/Jarvis-1.0.74.ipa",
+     "size": 4327002,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.73",
      "buildVersion": "73",
      "date": "2026-12-15T13:47:55-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "IA: classificação unificada Claude+FreeLLM recolhível, nível nos gráficos; Portão sem slider; ícone Mais com 3 pontinhos",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.70/Jarvis-1.0.70.ipa",
      "size": 4309962,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.69",
-     "buildVersion": "69",
-     "date": "2026-12-15T07:23:50-04:00",
-     "localizedDescription": "Reiniciar servidor: queda de conexão após o comando conta como enviado",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.69/Jarvis-1.0.69.ipa",
-     "size": 4344312,
      "minOSVersion": "26.0"
     }
    ],
