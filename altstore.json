@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.75",
+     "buildVersion": "75",
+     "date": "2026-12-15T16:59:48-04:00",
+     "localizedDescription": "Portão: corrije nomes que a compilação do servidor reprovou",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.75/Jarvis-1.0.75.ipa",
+     "size": 4363387,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.74",
      "buildVersion": "74",
      "date": "2026-12-15T15:20:55-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "iOS: ícones Portão e Mais (3 pontinhos) na barra de abas viram imagem template, pois Shape não aparece na UITabBar",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.71/Jarvis-1.0.71.ipa",
      "size": 4310570,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.70",
-     "buildVersion": "70",
-     "date": "2026-12-15T07:30:11-04:00",
-     "localizedDescription": "IA: classificação unificada Claude+FreeLLM recolhível, nível nos gráficos; Portão sem slider; ícone Mais com 3 pontinhos",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.70/Jarvis-1.0.70.ipa",
-     "size": 4309962,
      "minOSVersion": "26.0"
     }
    ],
