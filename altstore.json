@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.77",
+     "buildVersion": "77",
+     "date": "2026-12-15T22:53:57-04:00",
+     "localizedDescription": "Portão: removido ShimmerView, simplificado sliders",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.77/Jarvis-1.0.77.ipa",
+     "size": 4313498,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.76",
      "buildVersion": "76",
      "date": "2026-12-15T18:53:22-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "iOS: Portão sem setas duplicadas na barra; expandir conexões só no card",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.73/Jarvis-1.0.73.ipa",
      "size": 4310587,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.72",
-     "buildVersion": "72",
-     "date": "2026-12-15T13:20:22-04:00",
-     "localizedDescription": "iOS: Portão com \"Ao vivo\" correto e toolbar que não estoura",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.72/Jarvis-1.0.72.ipa",
-     "size": 4327001,
      "minOSVersion": "26.0"
     }
    ],
@@ -230,7 +230,7 @@
    "bundleIdentifier": "com.nuvio.media",
    "developerName": "NuvioMedia · código aberto",
    "subtitle": "Espelho oficial · player de mídia para a sua biblioteca",
-   "localizedDescription": "Nuvio — ESPELHO do repositório oficial github.com/NuvioMedia/NuvioMobile\n\n\"Official Nuvio Mobile Repository\"\n(descrição do repositório original)\n\nO QUE É\nOrganiza as suas próprias fontes de mídia numa biblioteca com capas, notas, legendas e o ponto onde você parou salvo em todas as telas (celular, computador e TV). Perfis, listas, integração com Trakt/Simkl e players MPV ou nativo.\n• O app não traz conteúdo: você conecta as suas fontes.\n\nVERSÕES DISPONÍVEIS AQUI\n• Estável: 1.0.1 (build 160, 2026-11-21)\n• Beta: 1.1.0-beta.8 (build 166, 2026-12-13)\n  Para receber as betas: Ajustes do SideStore → Beta Testing → ligue \"Beta Updates\" (canal nightly). Desligando, ele volta a oferecer só as estáveis.\n\nAUTORIA E LINKS\nEste app NÃO é do dono desta fonte: é criado e mantido por NuvioMedia, sob a licença GPL-3.0.\n• Código-fonte: https://github.com/NuvioMedia/NuvioMobile\n• Releases oficiais: https://github.com/NuvioMedia/NuvioMobile/releases\n• Site oficial: https://nuvio.tv\n• Não está mais na App Store: a distribuição oficial no iOS é por sideload.\n• ⭐ 5.129 estrelas no GitHub\nSuporte e problemas: https://github.com/NuvioMedia/NuvioMobile/issues\n\nO QUE ESTE ESPELHO FAZ\nAcompanha as Releases oficiais a cada 10 minutos e aponta direto para os IPAs publicados pelos autores. Nada é hospedado, alterado ou recompilado aqui; o SideStore confere o sha256 e o tamanho de cada IPA na instalação. As capturas de tela são as oficiais.\n\nEsta fonte não tem nenhuma ligação oficial com os autores.",
+   "localizedDescription": "Nuvio — ESPELHO do repositório oficial github.com/NuvioMedia/NuvioMobile\n\n\"Official Nuvio Mobile Repository\"\n(descrição do repositório original)\n\nO QUE É\nOrganiza as suas próprias fontes de mídia numa biblioteca com capas, notas, legendas e o ponto onde você parou salvo em todas as telas (celular, computador e TV). Perfis, listas, integração com Trakt/Simkl e players MPV ou nativo.\n• O app não traz conteúdo: você conecta as suas fontes.\n\nVERSÕES DISPONÍVEIS AQUI\n• Estável: 1.0.1 (build 160, 2026-11-21)\n• Beta: 1.1.0-beta.8 (build 166, 2026-12-13)\n  Para receber as betas: Ajustes do SideStore → Beta Testing → ligue \"Beta Updates\" (canal nightly). Desligando, ele volta a oferecer só as estáveis.\n\nAUTORIA E LINKS\nEste app NÃO é do dono desta fonte: é criado e mantido por NuvioMedia, sob a licença GPL-3.0.\n• Código-fonte: https://github.com/NuvioMedia/NuvioMobile\n• Releases oficiais: https://github.com/NuvioMedia/NuvioMobile/releases\n• Site oficial: https://nuvio.tv\n• Não está mais na App Store: a distribuição oficial no iOS é por sideload.\n• ⭐ 5.130 estrelas no GitHub\nSuporte e problemas: https://github.com/NuvioMedia/NuvioMobile/issues\n\nO QUE ESTE ESPELHO FAZ\nAcompanha as Releases oficiais a cada 10 minutos e aponta direto para os IPAs publicados pelos autores. Nada é hospedado, alterado ou recompilado aqui; o SideStore confere o sha256 e o tamanho de cada IPA na instalação. As capturas de tela são as oficiais.\n\nEsta fonte não tem nenhuma ligação oficial com os autores.",
    "iconURL": "https://raw.githubusercontent.com/NuvioMedia/NuvioMobile/0.4.11/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
    "tintColor": "#1E88E5",
    "category": "entertainment",
@@ -412,7 +412,7 @@
    "bundleIdentifier": "com.siamsadik.LocalDevVPN",
    "developerName": "Siam Sadik · código aberto",
    "subtitle": "VPN local para SideStore/StikJIT (fix iOS 26.4+ /32 route)",
-   "localizedDescription": "LocalDevVPN — ESPELHO do repositório oficial github.com/SiamSadik/LocalDevVPN\n\n\"LocalDevVPN fork with /32 peer route fix for iOS 26.4+ lockdown subnet check\"\n(descrição do repositório original)\n\nO QUE É\nVPN local para que o SideStore e o StikJIT funcionem no iOS sem precisar de Mac.\nEste fork inclui correção de rota /32 para o bloqueio de sub-rede do iOS 26.4+.\n• Permite instalar/renovar apps pelo SideStore usando a conta Apple gratuita.\n• Funciona junto com o anisette do servidor (jarvis.local:6969 / Tailscale :8449).\n• Não é necessário computador nem cabo USB após a instalação inicial.\n\nVERSÕES DISPONÍVEIS AQUI\n• Estável: 1.1.6 (build 1, 2026-08-15)\n• Beta: nenhuma mais nova que a estável no momento\n\nAUTORIA E LINKS\nEste app NÃO é do dono desta fonte: é criado e mantido por SiamSadik, sob a licença NOASSERTION.\n• Código-fonte: https://github.com/SiamSadik/LocalDevVPN\n• Releases oficiais: https://github.com/SiamSadik/LocalDevVPN/releases\n• GitHub: https://github.com/SiamSadik/LocalDevVPN\n• Original: https://github.com/sidestore/LocalDevVPN\n• ⭐ 19 estrelas no GitHub\nSuporte e problemas: https://github.com/SiamSadik/LocalDevVPN/issues\n\nO QUE ESTE ESPELHO FAZ\nAcompanha as Releases oficiais a cada 10 minutos e aponta direto para os IPAs publicados pelos autores. Nada é hospedado, alterado ou recompilado aqui; o SideStore confere o sha256 e o tamanho de cada IPA na instalação. As capturas de tela são as oficiais.\n\nEsta fonte não tem nenhuma ligação oficial com os autores.",
+   "localizedDescription": "LocalDevVPN — ESPELHO do repositório oficial github.com/SiamSadik/LocalDevVPN\n\n\"LocalDevVPN fork with /32 peer route fix for iOS 26.4+ lockdown subnet check\"\n(descrição do repositório original)\n\nO QUE É\nVPN local para que o SideStore e o StikJIT funcionem no iOS sem precisar de Mac.\nEste fork inclui correção de rota /32 para o bloqueio de sub-rede do iOS 26.4+.\n• Permite instalar/renovar apps pelo SideStore usando a conta Apple gratuita.\n• Funciona junto com o anisette do servidor (jarvis.local:6969 / Tailscale :8449).\n• Não é necessário computador nem cabo USB após a instalação inicial.\n\nVERSÕES DISPONÍVEIS AQUI\n• Estável: 1.1.6 (build 1, 2026-08-15)\n• Beta: nenhuma mais nova que a estável no momento\n\nAUTORIA E LINKS\nEste app NÃO é do dono desta fonte: é criado e mantido por SiamSadik, sob a licença NOASSERTION.\n• Código-fonte: https://github.com/SiamSadik/LocalDevVPN\n• Releases oficiais: https://github.com/SiamSadik/LocalDevVPN/releases\n• GitHub: https://github.com/SiamSadik/LocalDevVPN\n• Original: https://github.com/sidestore/LocalDevVPN\n• ⭐ 20 estrelas no GitHub\nSuporte e problemas: https://github.com/SiamSadik/LocalDevVPN/issues\n\nO QUE ESTE ESPELHO FAZ\nAcompanha as Releases oficiais a cada 10 minutos e aponta direto para os IPAs publicados pelos autores. Nada é hospedado, alterado ou recompilado aqui; o SideStore confere o sha256 e o tamanho de cada IPA na instalação. As capturas de tela são as oficiais.\n\nEsta fonte não tem nenhuma ligação oficial com os autores.",
    "iconURL": "https://raw.githubusercontent.com/SiamSadik/LocalDevVPN/main/Resources/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
    "tintColor": "#007AFF",
    "category": "utilities",
