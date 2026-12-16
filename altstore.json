@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.81",
+     "buildVersion": "81",
+     "date": "2026-12-16T10:39:40-04:00",
+     "localizedDescription": "Portão: remove botão cancelar que não tinha funcionalidade",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.81/Jarvis-1.0.81.ipa",
+     "size": 4314410,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.80",
      "buildVersion": "80",
      "date": "2026-12-16T10:27:27-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Portão: removido ShimmerView, simplificado sliders",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.77/Jarvis-1.0.77.ipa",
      "size": 4313498,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.76",
-     "buildVersion": "76",
-     "date": "2026-12-15T18:53:22-04:00",
-     "localizedDescription": "Portão: try? no Task.sleep do ciclo de atualização",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.76/Jarvis-1.0.76.ipa",
-     "size": 4314855,
      "minOSVersion": "26.0"
     }
    ],
