@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.86",
+     "buildVersion": "86",
+     "date": "2026-12-16T14:10:29-04:00",
+     "localizedDescription": "feat(portao): Liquid Glass real — trilho de vidro transparente + knobs coloridos",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.86/Jarvis-1.0.86.ipa",
+     "size": 4366184,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.85",
      "buildVersion": "85",
      "date": "2026-12-16T13:49:17-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "fix(portao): corrigir @ViewBuilder return type em controlesAcao",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.82/Jarvis-1.0.82.ipa",
      "size": 4381705,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.81",
-     "buildVersion": "81",
-     "date": "2026-12-16T10:39:40-04:00",
-     "localizedDescription": "Portão: remove botão cancelar que não tinha funcionalidade",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.81/Jarvis-1.0.81.ipa",
-     "size": 4314410,
      "minOSVersion": "26.0"
     }
    ],
