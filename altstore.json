@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.85",
+     "buildVersion": "85",
+     "date": "2026-12-16T13:49:17-04:00",
+     "localizedDescription": "fix(ia): legenda adaptativa - 1 coluna em telas compactas, 2 em regulares",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.85/Jarvis-1.0.85.ipa",
+     "size": 4331835,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.84",
      "buildVersion": "84",
      "date": "2026-12-16T13:21:23-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Portão: remove botão cancelar que não tinha funcionalidade",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.81/Jarvis-1.0.81.ipa",
      "size": 4314410,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.80",
-     "buildVersion": "80",
-     "date": "2026-12-16T10:27:27-04:00",
-     "localizedDescription": "iOS: compara versão app_update com versão instalada (só mostra cartão se houver atualização real)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.80/Jarvis-1.0.80.ipa",
-     "size": 4330794,
      "minOSVersion": "26.0"
     }
    ],
