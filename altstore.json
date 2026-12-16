@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.80",
+     "buildVersion": "80",
+     "date": "2026-12-16T10:27:27-04:00",
+     "localizedDescription": "iOS: compara versão app_update com versão instalada (só mostra cartão se houver atualização real)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.80/Jarvis-1.0.80.ipa",
+     "size": 4330794,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.79",
      "buildVersion": "79",
      "date": "2026-12-16T10:07:40-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Portão: try? no Task.sleep do ciclo de atualização",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.76/Jarvis-1.0.76.ipa",
      "size": 4314855,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.75",
-     "buildVersion": "75",
-     "date": "2026-12-15T16:59:48-04:00",
-     "localizedDescription": "Portão: corrije nomes que a compilação do servidor reprovou",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.75/Jarvis-1.0.75.ipa",
-     "size": 4363387,
      "minOSVersion": "26.0"
     }
    ],
