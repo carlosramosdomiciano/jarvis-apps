@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.78",
+     "buildVersion": "78",
+     "date": "2026-12-15T23:13:58-04:00",
+     "localizedDescription": "Portão: altura reduzida dos sliders (52pt), espaçamentos compactados",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.78/Jarvis-1.0.78.ipa",
+     "size": 4313499,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.77",
      "buildVersion": "77",
      "date": "2026-12-15T22:53:57-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "iOS: card de Conexão do Portão mostra a rota real, não IP fixo e status repetido",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.74/Jarvis-1.0.74.ipa",
      "size": 4327002,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.73",
-     "buildVersion": "73",
-     "date": "2026-12-15T13:47:55-04:00",
-     "localizedDescription": "iOS: Portão sem setas duplicadas na barra; expandir conexões só no card",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.73/Jarvis-1.0.73.ipa",
-     "size": 4310587,
      "minOSVersion": "26.0"
     }
    ],
