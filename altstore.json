@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.82",
+     "buildVersion": "82",
+     "date": "2026-12-16T11:24:12-04:00",
+     "localizedDescription": "fix(portao): corrigir @ViewBuilder return type em controlesAcao",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.82/Jarvis-1.0.82.ipa",
+     "size": 4381705,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.81",
      "buildVersion": "81",
      "date": "2026-12-16T10:39:40-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Portão: altura reduzida dos sliders (52pt), espaçamentos compactados",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.78/Jarvis-1.0.78.ipa",
      "size": 4313499,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.77",
-     "buildVersion": "77",
-     "date": "2026-12-15T22:53:57-04:00",
-     "localizedDescription": "Portão: removido ShimmerView, simplificado sliders",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.77/Jarvis-1.0.77.ipa",
-     "size": 4313498,
      "minOSVersion": "26.0"
     }
    ],
