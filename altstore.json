@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.87",
+     "buildVersion": "87",
+     "date": "2026-12-16T14:42:40-04:00",
+     "localizedDescription": "fix(ia): remove pontinhos azuis sobrando - fica só o indicador 'Ao vivo' verde",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.87/Jarvis-1.0.87.ipa",
+     "size": 4349707,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.86",
      "buildVersion": "86",
      "date": "2026-12-16T14:10:29-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "feat(portao): nova UI com pílulas deslizantes (GateSlider) - fix build",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.83/Jarvis-1.0.83.ipa",
      "size": 4315435,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.82",
-     "buildVersion": "82",
-     "date": "2026-12-16T11:24:12-04:00",
-     "localizedDescription": "fix(portao): corrigir @ViewBuilder return type em controlesAcao",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.82/Jarvis-1.0.82.ipa",
-     "size": 4381705,
      "minOSVersion": "26.0"
     }
    ],
