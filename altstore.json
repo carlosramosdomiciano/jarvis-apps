@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.111",
+     "buildVersion": "111",
+     "date": "2026-12-17T07:54:14-04:00",
+     "localizedDescription": "Tira da main a aba Casa incompleta, que entrou sem querer no commit do Portão (segue no ramo nativo-casa)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.111/Jarvis-1.0.111.ipa",
+     "size": 4520570,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.110",
      "buildVersion": "110",
      "date": "2026-12-17T07:16:51-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Portão: histórico com calendário suspenso para ver um dia específico",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.107/Jarvis-1.0.107.ipa",
      "size": 4468620,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.106",
-     "buildVersion": "106",
-     "date": "2026-12-17T04:06:53-04:00",
-     "localizedDescription": "IA: 'Sim, todas' sai do destaque ao escolher sessões",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.106/Jarvis-1.0.106.ipa",
-     "size": 4435804,
      "minOSVersion": "26.0"
     }
    ],
