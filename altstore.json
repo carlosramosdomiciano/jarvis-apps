@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.141",
+     "buildVersion": "141",
+     "date": "2026-12-17T19:44:31-04:00",
+     "localizedDescription": "Casa: tira medida sem uso",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.141/Jarvis-1.0.141.ipa",
+     "size": 5139261,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.140",
      "buildVersion": "140",
      "date": "2026-12-17T18:06:57-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: tela principal volta/avança segundos; anterior e próximo vão para Mais opções",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.137/Jarvis-1.0.137.ipa",
      "size": 5120221,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.136",
-     "buildVersion": "136",
-     "date": "2026-12-17T17:14:28-04:00",
-     "localizedDescription": "Ícone do portão na proporção 20 × 15, preenchendo melhor o círculo",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.136/Jarvis-1.0.136.ipa",
-     "size": 5136653,
      "minOSVersion": "26.0"
     }
    ],
