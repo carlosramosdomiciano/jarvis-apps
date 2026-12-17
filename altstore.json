@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.109",
+     "buildVersion": "109",
+     "date": "2026-12-17T07:05:48-04:00",
+     "localizedDescription": "Portão: Status e conexão em blocos (conexão, saúde, último comando, uso, ajustes e equipamento)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.109/Jarvis-1.0.109.ipa",
+     "size": 4504090,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.108",
      "buildVersion": "108",
      "date": "2026-12-17T06:52:14-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Portão: histórico em cartão expansível (saiu do ícone do topo)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.105/Jarvis-1.0.105.ipa",
      "size": 4435804,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.104",
-     "buildVersion": "104",
-     "date": "2026-12-17T03:48:06-04:00",
-     "localizedDescription": "IA: cor exclusiva por modelo no gráfico de pedidos",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.104/Jarvis-1.0.104.ipa",
-     "size": 4435772,
      "minOSVersion": "26.0"
     }
    ],
