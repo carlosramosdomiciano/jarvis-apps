@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.120",
+     "buildVersion": "120",
+     "date": "2026-12-17T10:16:10-04:00",
+     "localizedDescription": "Casa: tamanho do direcional conforme a altura da tela",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.120/Jarvis-1.0.120.ipa",
+     "size": 5010987,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.119",
      "buildVersion": "119",
      "date": "2026-12-17T09:56:13-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: controle completo da TV (toque ou setas, mídia, volume, teclado, apps)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.116/Jarvis-1.0.116.ipa",
      "size": 4826540,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.115",
-     "buildVersion": "115",
-     "date": "2026-12-17T09:09:38-04:00",
-     "localizedDescription": "Portão: ícone da abertura total com o carro de frente no vão (opção A)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.115/Jarvis-1.0.115.ipa",
-     "size": 4755196,
      "minOSVersion": "26.0"
     }
    ],
