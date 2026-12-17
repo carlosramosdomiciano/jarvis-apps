@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.121",
+     "buildVersion": "121",
+     "date": "2026-12-17T10:29:53-04:00",
+     "localizedDescription": "Casa: corrige o desenho da marca do Jarvis",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.121/Jarvis-1.0.121.ipa",
+     "size": 5028109,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.120",
      "buildVersion": "120",
      "date": "2026-12-17T10:16:10-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Arquivos: aba no Mais para navegar nas pastas do servidor e baixar (só leitura)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.117/Jarvis-1.0.117.ipa",
      "size": 4910540,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.116",
-     "buildVersion": "116",
-     "date": "2026-12-17T09:37:20-04:00",
-     "localizedDescription": "Casa: controle completo da TV (toque ou setas, mídia, volume, teclado, apps)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.116/Jarvis-1.0.116.ipa",
-     "size": 4826540,
      "minOSVersion": "26.0"
     }
    ],
