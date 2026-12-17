@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.129",
+     "buildVersion": "129",
+     "date": "2026-12-17T14:00:31-04:00",
+     "localizedDescription": "Casa: seletor mostra TV · Sala; Mais opções vira controle para voltar; botões de mídia, Home, Gemini e VOLTAR maiores",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.129/Jarvis-1.0.129.ipa",
+     "size": 5119692,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.128",
      "buildVersion": "128",
      "date": "2026-12-17T13:49:11-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: seletor de volume da TV igual ao da Central de Controle",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.125/Jarvis-1.0.125.ipa",
      "size": 5100525,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.124",
-     "buildVersion": "124",
-     "date": "2026-12-17T13:00:05-04:00",
-     "localizedDescription": "Casa: controle da TV com direcional e VOLTAR no jeito da Apple, Google Assistente, volume em cápsula e apps embaixo",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.124/Jarvis-1.0.124.ipa",
-     "size": 5099901,
      "minOSVersion": "26.0"
     }
    ],
