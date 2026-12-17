@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.132",
+     "buildVersion": "132",
+     "date": "2026-12-17T14:42:18-04:00",
+     "localizedDescription": "Casa: ícone do portão é o desenho deslizante da antiga aba",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.132/Jarvis-1.0.132.ipa",
+     "size": 5136237,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.131",
      "buildVersion": "131",
      "date": "2026-12-17T14:37:31-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: controle da TV só com setas (sem gestos); Mais opções no canto",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.128/Jarvis-1.0.128.ipa",
      "size": 5119693,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.127",
-     "buildVersion": "127",
-     "date": "2026-12-17T13:39:29-04:00",
-     "localizedDescription": "Portão: estado ao vivo pela Central e botão de Ação sempre leva ao Portão",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.127/Jarvis-1.0.127.ipa",
-     "size": 5136829,
      "minOSVersion": "26.0"
     }
    ],
