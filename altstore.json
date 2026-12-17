@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.108",
+     "buildVersion": "108",
+     "date": "2026-12-17T06:52:14-04:00",
+     "localizedDescription": "Portão: tela fixa sem rolagem (estado, últimos movimentos, controles maiores, histórico e status no rodapé)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.108/Jarvis-1.0.108.ipa",
+     "size": 4487532,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.107",
      "buildVersion": "107",
      "date": "2026-12-17T04:21:04-04:00",
@@ -78,15 +87,6 @@
      "date": "2026-12-17T03:48:06-04:00",
      "localizedDescription": "IA: cor exclusiva por modelo no gráfico de pedidos",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.104/Jarvis-1.0.104.ipa",
-     "size": 4435772,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.103",
-     "buildVersion": "103",
-     "date": "2026-12-17T03:39:33-04:00",
-     "localizedDescription": "IA: paleta mais distinta e cor fixa por modelo no gráfico de pedidos",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.103/Jarvis-1.0.103.ipa",
      "size": 4435772,
      "minOSVersion": "26.0"
     }
