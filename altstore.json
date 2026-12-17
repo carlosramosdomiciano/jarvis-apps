@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.112",
+     "buildVersion": "112",
+     "date": "2026-12-17T08:01:19-04:00",
+     "localizedDescription": "Casa: junta a nova aba com os aparelhos por cômodo",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.112/Jarvis-1.0.112.ipa",
+     "size": 4705372,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.111",
      "buildVersion": "111",
      "date": "2026-12-17T07:54:14-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Portão: tela fixa sem rolagem (estado, últimos movimentos, controles maiores, histórico e status no rodapé)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.108/Jarvis-1.0.108.ipa",
      "size": 4487532,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.107",
-     "buildVersion": "107",
-     "date": "2026-12-17T04:21:04-04:00",
-     "localizedDescription": "Portão: histórico com calendário suspenso para ver um dia específico",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.107/Jarvis-1.0.107.ipa",
-     "size": 4468620,
      "minOSVersion": "26.0"
     }
    ],
