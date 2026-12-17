@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.102",
+     "buildVersion": "102",
+     "date": "2026-12-17T03:34:33-04:00",
+     "localizedDescription": "IA: eixo do gráfico de pedidos com os tokens reais (maior da janela e 1/4)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.102/Jarvis-1.0.102.ipa",
+     "size": 4435787,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.101",
      "buildVersion": "101",
      "date": "2026-12-17T03:24:20-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "IA: classificação só com os cartões dos modelos (sem cabeçalho de nível)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.98/Jarvis-1.0.98.ipa",
      "size": 4404181,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.97",
-     "buildVersion": "97",
-     "date": "2026-12-16T21:47:17-04:00",
-     "localizedDescription": "IA: classificação com número do nível no cartão e provedor custom mostrado como NVIDIA",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.97/Jarvis-1.0.97.ipa",
-     "size": 4404197,
      "minOSVersion": "26.0"
     }
    ],
