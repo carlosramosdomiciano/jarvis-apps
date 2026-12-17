@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.104",
+     "buildVersion": "104",
+     "date": "2026-12-17T03:48:06-04:00",
+     "localizedDescription": "IA: cor exclusiva por modelo no gráfico de pedidos",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.104/Jarvis-1.0.104.ipa",
+     "size": 4435772,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.103",
      "buildVersion": "103",
      "date": "2026-12-17T03:39:33-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Face ID em toda ação sensível (portão, reinícios, serviços, acessos, roteamento da IA, apagar documento), também em casa",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.100/Jarvis-1.0.100.ipa",
      "size": 4419227,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.99",
-     "buildVersion": "99",
-     "date": "2026-12-17T03:17:13-04:00",
-     "localizedDescription": "IA: legenda e barras do gráfico de pedidos filtram por modelo",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.99/Jarvis-1.0.99.ipa",
-     "size": 4404564,
      "minOSVersion": "26.0"
     }
    ],
