@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.134",
+     "buildVersion": "134",
+     "date": "2026-12-17T16:55:48-04:00",
+     "localizedDescription": "Casa: Gemini, VOLTAR e Início perto dos direcionais; mídia embaixo; Continuar e Pausar em Mais opções",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.134/Jarvis-1.0.134.ipa",
+     "size": 5136541,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.133",
      "buildVersion": "133",
      "date": "2026-12-17T16:48:15-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: espaçamento revisto na TV; Mais opções em seções (mídia, sistema, canais, cores, números)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.130/Jarvis-1.0.130.ipa",
      "size": 5136221,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.129",
-     "buildVersion": "129",
-     "date": "2026-12-17T14:00:31-04:00",
-     "localizedDescription": "Casa: seletor mostra TV · Sala; Mais opções vira controle para voltar; botões de mídia, Home, Gemini e VOLTAR maiores",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.129/Jarvis-1.0.129.ipa",
-     "size": 5119692,
      "minOSVersion": "26.0"
     }
    ],
