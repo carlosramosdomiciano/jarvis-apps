@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.115",
+     "buildVersion": "115",
+     "date": "2026-12-17T09:09:38-04:00",
+     "localizedDescription": "Portão: ícone da abertura total com o carro de frente no vão (opção A)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.115/Jarvis-1.0.115.ipa",
+     "size": 4755196,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.114",
      "buildVersion": "114",
      "date": "2026-12-17T09:07:29-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Tira da main a aba Casa incompleta, que entrou sem querer no commit do Portão (segue no ramo nativo-casa)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.111/Jarvis-1.0.111.ipa",
      "size": 4520570,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.110",
-     "buildVersion": "110",
-     "date": "2026-12-17T07:16:51-04:00",
-     "localizedDescription": "Portão: trilhos centralizados entre os últimos movimentos e o rodapé",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.110/Jarvis-1.0.110.ipa",
-     "size": 4504092,
      "minOSVersion": "26.0"
     }
    ],
