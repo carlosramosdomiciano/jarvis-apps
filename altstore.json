@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.93",
+     "buildVersion": "93",
+     "date": "2026-12-16T20:47:29-04:00",
+     "localizedDescription": "Portão: histórico em tela cheia (aberturas, fechamentos, alertas, conexão)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.93/Jarvis-1.0.93.ipa",
+     "size": 4333364,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.92",
      "buildVersion": "92",
      "date": "2026-12-16T19:09:14-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Atalhos da Siri no IPA do Linux (App Intents) e acabamentos de Portão, IA e Ajustes (sem widget)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.89/Jarvis-1.0.89.ipa",
      "size": 4102242,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.88",
-     "buildVersion": "88",
-     "date": "2026-12-16T16:22:29-04:00",
-     "localizedDescription": "feat(portao): legibilidade e proporções da tela",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.88/Jarvis-1.0.88.ipa",
-     "size": 4349707,
      "minOSVersion": "26.0"
     }
    ],
