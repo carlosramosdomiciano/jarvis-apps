@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.103",
+     "buildVersion": "103",
+     "date": "2026-12-17T03:39:33-04:00",
+     "localizedDescription": "IA: paleta mais distinta e cor fixa por modelo no gráfico de pedidos",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.103/Jarvis-1.0.103.ipa",
+     "size": 4435772,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.102",
      "buildVersion": "102",
      "date": "2026-12-17T03:34:33-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "IA: legenda e barras do gráfico de pedidos filtram por modelo",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.99/Jarvis-1.0.99.ipa",
      "size": 4404564,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.98",
-     "buildVersion": "98",
-     "date": "2026-12-16T22:00:34-04:00",
-     "localizedDescription": "IA: classificação só com os cartões dos modelos (sem cabeçalho de nível)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.98/Jarvis-1.0.98.ipa",
-     "size": 4404181,
      "minOSVersion": "26.0"
     }
    ],
