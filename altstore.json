@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.124",
+     "buildVersion": "124",
+     "date": "2026-12-17T13:00:05-04:00",
+     "localizedDescription": "Casa: controle da TV com direcional e VOLTAR no jeito da Apple, Google Assistente, volume em cápsula e apps embaixo",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.124/Jarvis-1.0.124.ipa",
+     "size": 5099901,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.123",
      "buildVersion": "123",
      "date": "2026-12-17T12:19:40-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: tamanho do direcional conforme a altura da tela",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.120/Jarvis-1.0.120.ipa",
      "size": 5010987,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.119",
-     "buildVersion": "119",
-     "date": "2026-12-17T09:56:13-04:00",
-     "localizedDescription": "Arquivos: entrar nas pastas sem voltar para a tela inicial",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.119/Jarvis-1.0.119.ipa",
-     "size": 4945292,
      "minOSVersion": "26.0"
     }
    ],
