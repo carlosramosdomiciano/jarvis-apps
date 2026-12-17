@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.127",
+     "buildVersion": "127",
+     "date": "2026-12-17T13:39:29-04:00",
+     "localizedDescription": "Portão: estado ao vivo pela Central e botão de Ação sempre leva ao Portão",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.127/Jarvis-1.0.127.ipa",
+     "size": 5136829,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.126",
      "buildVersion": "126",
      "date": "2026-12-17T13:25:25-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: volume deslizante, botões laterais do iPhone na TV, Início com casa, Entrada/Menu/canais no controle e HDMI",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.123/Jarvis-1.0.123.ipa",
      "size": 5082250,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.122",
-     "buildVersion": "122",
-     "date": "2026-12-17T11:04:30-04:00",
-     "localizedDescription": "Casa: atalhos da TV com o mesmo fundo e logotipos na mesma proporção",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.122/Jarvis-1.0.122.ipa",
-     "size": 5028108,
      "minOSVersion": "26.0"
     }
    ],
