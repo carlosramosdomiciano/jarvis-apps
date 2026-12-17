@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.138",
+     "buildVersion": "138",
+     "date": "2026-12-17T17:45:50-04:00",
+     "localizedDescription": "Casa: setas, OK e VOLTAR dão um pulso ao toque (só o desenho), com vibração mais forte",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.138/Jarvis-1.0.138.ipa",
+     "size": 5139245,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.137",
      "buildVersion": "137",
      "date": "2026-12-17T17:37:06-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: Gemini, VOLTAR e Início perto dos direcionais; mídia embaixo; Continuar e Pausar em Mais opções",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.134/Jarvis-1.0.134.ipa",
      "size": 5136541,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.133",
-     "buildVersion": "133",
-     "date": "2026-12-17T16:48:15-04:00",
-     "localizedDescription": "Ícone do portão: retângulo horizontal com grade (proporção do portão de correr)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.133/Jarvis-1.0.133.ipa",
-     "size": 5136525,
      "minOSVersion": "26.0"
     }
    ],
