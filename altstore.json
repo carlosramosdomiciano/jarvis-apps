@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.110",
+     "buildVersion": "110",
+     "date": "2026-12-17T07:16:51-04:00",
+     "localizedDescription": "Portão: trilhos centralizados entre os últimos movimentos e o rodapé",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.110/Jarvis-1.0.110.ipa",
+     "size": 4504092,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.109",
      "buildVersion": "109",
      "date": "2026-12-17T07:05:48-04:00",
@@ -78,15 +87,6 @@
      "date": "2026-12-17T04:06:53-04:00",
      "localizedDescription": "IA: 'Sim, todas' sai do destaque ao escolher sessões",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.106/Jarvis-1.0.106.ipa",
-     "size": 4435804,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.105",
-     "buildVersion": "105",
-     "date": "2026-12-17T04:06:16-04:00",
-     "localizedDescription": "Portão: histórico em cartão expansível (saiu do ícone do topo)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.105/Jarvis-1.0.105.ipa",
      "size": 4435804,
      "minOSVersion": "26.0"
     }
