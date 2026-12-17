@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.98",
+     "buildVersion": "98",
+     "date": "2026-12-16T22:00:34-04:00",
+     "localizedDescription": "IA: classificação só com os cartões dos modelos (sem cabeçalho de nível)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.98/Jarvis-1.0.98.ipa",
+     "size": 4404181,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.97",
      "buildVersion": "97",
      "date": "2026-12-16T21:47:17-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "IA: classificação com um cartão por modelo e os provedores como etiquetas",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.94/Jarvis-1.0.94.ipa",
      "size": 4333397,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.93",
-     "buildVersion": "93",
-     "date": "2026-12-16T20:47:29-04:00",
-     "localizedDescription": "Portão: histórico em tela cheia (aberturas, fechamentos, alertas, conexão)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.93/Jarvis-1.0.93.ipa",
-     "size": 4333364,
      "minOSVersion": "26.0"
     }
    ],
