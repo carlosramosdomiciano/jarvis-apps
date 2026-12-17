@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.131",
+     "buildVersion": "131",
+     "date": "2026-12-17T14:37:31-04:00",
+     "localizedDescription": "Portão sai da barra e abre em tela cheia pela Casa",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.131/Jarvis-1.0.131.ipa",
+     "size": 5136157,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.130",
      "buildVersion": "130",
      "date": "2026-12-17T14:08:04-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Portão: estado ao vivo pela Central e botão de Ação sempre leva ao Portão",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.127/Jarvis-1.0.127.ipa",
      "size": 5136829,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.126",
-     "buildVersion": "126",
-     "date": "2026-12-17T13:25:25-04:00",
-     "localizedDescription": "Casa: controle da TV com logo do Gemini, mudo ao lado do volume, VOLTAR no centro, brilho ao tocar, cartão menor e teclado no topo",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.126/Jarvis-1.0.126.ipa",
-     "size": 5117709,
      "minOSVersion": "26.0"
     }
    ],
