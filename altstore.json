@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.101",
+     "buildVersion": "101",
+     "date": "2026-12-17T03:24:20-04:00",
+     "localizedDescription": "Desempenho: legenda e barra de composição filtram a parte tocada",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.101/Jarvis-1.0.101.ipa",
+     "size": 4435788,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.100",
      "buildVersion": "100",
      "date": "2026-12-17T03:21:34-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "IA: classificação com número do nível no cartão e provedor custom mostrado como NVIDIA",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.97/Jarvis-1.0.97.ipa",
      "size": 4404197,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.96",
-     "buildVersion": "96",
-     "date": "2026-12-16T21:26:57-04:00",
-     "localizedDescription": "IA: classificação mais limpa, etiquetas de provedor verdes ou vermelhas e contexto em texto",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.96/Jarvis-1.0.96.ipa",
-     "size": 4404179,
      "minOSVersion": "26.0"
     }
    ],
