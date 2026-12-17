@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.99",
+     "buildVersion": "99",
+     "date": "2026-12-17T03:17:13-04:00",
+     "localizedDescription": "IA: legenda e barras do gráfico de pedidos filtram por modelo",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.99/Jarvis-1.0.99.ipa",
+     "size": 4404564,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.98",
      "buildVersion": "98",
      "date": "2026-12-16T22:00:34-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Aparelhos sem VPN: corrige o bloqueio do cartão de roteamento",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.95/Jarvis-1.0.95.ipa",
      "size": 4400516,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.94",
-     "buildVersion": "94",
-     "date": "2026-12-16T21:11:12-04:00",
-     "localizedDescription": "IA: classificação com um cartão por modelo e os provedores como etiquetas",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.94/Jarvis-1.0.94.ipa",
-     "size": 4333397,
      "minOSVersion": "26.0"
     }
    ],
