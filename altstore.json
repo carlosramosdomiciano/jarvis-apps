@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.97",
+     "buildVersion": "97",
+     "date": "2026-12-16T21:47:17-04:00",
+     "localizedDescription": "IA: classificação com número do nível no cartão e provedor custom mostrado como NVIDIA",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.97/Jarvis-1.0.97.ipa",
+     "size": 4404197,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.96",
      "buildVersion": "96",
      "date": "2026-12-16T21:26:57-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Portão: histórico em tela cheia (aberturas, fechamentos, alertas, conexão)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.93/Jarvis-1.0.93.ipa",
      "size": 4333364,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.92",
-     "buildVersion": "92",
-     "date": "2026-12-16T19:09:14-04:00",
-     "localizedDescription": "Portão: tratamento de erros, mesma regra do HA e cartões de aviso",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.92/Jarvis-1.0.92.ipa",
-     "size": 4283572,
      "minOSVersion": "26.0"
     }
    ],
