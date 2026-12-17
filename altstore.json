@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.140",
+     "buildVersion": "140",
+     "date": "2026-12-17T18:06:57-04:00",
+     "localizedDescription": "Casa: tira coluna sem uso",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.140/Jarvis-1.0.140.ipa",
+     "size": 5139229,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.139",
      "buildVersion": "139",
      "date": "2026-12-17T17:51:11-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Ícone do portão na proporção 20 × 15, preenchendo melhor o círculo",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.136/Jarvis-1.0.136.ipa",
      "size": 5136653,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.135",
-     "buildVersion": "135",
-     "date": "2026-12-17T17:07:15-04:00",
-     "localizedDescription": "Casa: Mais opções usa o mesmo botão de tocar/pausar da tela principal",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.135/Jarvis-1.0.135.ipa",
-     "size": 5136525,
      "minOSVersion": "26.0"
     }
    ],
