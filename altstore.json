@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.116",
+     "buildVersion": "116",
+     "date": "2026-12-17T09:37:20-04:00",
+     "localizedDescription": "Casa: controle completo da TV (toque ou setas, mídia, volume, teclado, apps)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.116/Jarvis-1.0.116.ipa",
+     "size": 4826540,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.115",
      "buildVersion": "115",
      "date": "2026-12-17T09:09:38-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: junta a nova aba com os aparelhos por cômodo",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.112/Jarvis-1.0.112.ipa",
      "size": 4705372,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.111",
-     "buildVersion": "111",
-     "date": "2026-12-17T07:54:14-04:00",
-     "localizedDescription": "Tira da main a aba Casa incompleta, que entrou sem querer no commit do Portão (segue no ramo nativo-casa)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.111/Jarvis-1.0.111.ipa",
-     "size": 4520570,
      "minOSVersion": "26.0"
     }
    ],
