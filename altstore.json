@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.125",
+     "buildVersion": "125",
+     "date": "2026-12-17T13:05:04-04:00",
+     "localizedDescription": "Casa: seletor de volume da TV igual ao da Central de Controle",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.125/Jarvis-1.0.125.ipa",
+     "size": 5100525,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.124",
      "buildVersion": "124",
      "date": "2026-12-17T13:00:05-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: corrige o desenho da marca do Jarvis",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.121/Jarvis-1.0.121.ipa",
      "size": 5028109,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.120",
-     "buildVersion": "120",
-     "date": "2026-12-17T10:16:10-04:00",
-     "localizedDescription": "Casa: tamanho do direcional conforme a altura da tela",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.120/Jarvis-1.0.120.ipa",
-     "size": 5010987,
      "minOSVersion": "26.0"
     }
    ],
