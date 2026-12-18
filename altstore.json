@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.164",
+     "buildVersion": "164",
+     "date": "2026-12-18T18:07:24-04:00",
+     "localizedDescription": "Casa: botão pequeno Controles no topo abre a tela de controles; sai o cartão grande",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.164/Jarvis-1.0.164.ipa",
+     "size": 5408305,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.163",
      "buildVersion": "163",
      "date": "2026-12-18T17:43:38-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Metadados dos atalhos: sai o atalho do ar-condicionado, aba testes vira beta",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.160/Jarvis-1.0.160.ipa",
      "size": 5358466,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.159",
-     "buildVersion": "159",
-     "date": "2026-12-18T13:32:50-04:00",
-     "localizedDescription": "IA: provedor visível só com modelo ligado, igual à web e ao Linux",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.159/Jarvis-1.0.159.ipa",
-     "size": 5425567,
      "minOSVersion": "26.0"
     }
    ],
