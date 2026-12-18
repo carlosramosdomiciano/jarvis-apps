@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.146",
+     "buildVersion": "146",
+     "date": "2026-12-17T20:21:48-04:00",
+     "localizedDescription": "IA: nível com zero à esquerda e janela de contexto na legenda",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.146/Jarvis-1.0.146.ipa",
+     "size": 5155869,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.145",
      "buildVersion": "145",
      "date": "2026-12-17T20:13:58-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: volume da TV em número discreto no cartão; riscos cinza quando ajustado pelo celular",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.142/Jarvis-1.0.142.ipa",
      "size": 5155789,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.141",
-     "buildVersion": "141",
-     "date": "2026-12-17T19:44:31-04:00",
-     "localizedDescription": "Casa: tira medida sem uso",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.141/Jarvis-1.0.141.ipa",
-     "size": 5139261,
      "minOSVersion": "26.0"
     }
    ],
