@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.154",
+     "buildVersion": "154",
+     "date": "2026-12-17T22:26:33-04:00",
+     "localizedDescription": "IA: FreeLLM mostra um cartão NVIDIA só, somando o NIM e o endpoint custom",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.154/Jarvis-1.0.154.ipa",
+     "size": 5172311,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.153",
      "buildVersion": "153",
      "date": "2026-12-17T22:10:24-04:00",
@@ -78,15 +87,6 @@
      "date": "2026-12-17T20:49:44-04:00",
      "localizedDescription": "Casa: logo do Spotify com arcos para cima e tamanho igual aos demais",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.150/Jarvis-1.0.150.ipa",
-     "size": 5155741,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.149",
-     "buildVersion": "149",
-     "date": "2026-12-17T20:36:29-04:00",
-     "localizedDescription": "IA: contexto, capacidades e limites em cada modelo da classificação",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.149/Jarvis-1.0.149.ipa",
      "size": 5155741,
      "minOSVersion": "26.0"
     }
