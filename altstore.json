@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.151",
+     "buildVersion": "151",
+     "date": "2026-12-17T21:22:08-04:00",
+     "localizedDescription": "IA: FreeLLM separa o endpoint custom (NVIDIA e DeepSeek), esconde provedor sem modelo e tira o Gerenciar chaves duplicado",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.151/Jarvis-1.0.151.ipa",
+     "size": 5155917,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.150",
      "buildVersion": "150",
      "date": "2026-12-17T20:49:44-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: volume com curva (0 a 25% ocupa 30% da barra) e sem os riscos do celular",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.147/Jarvis-1.0.147.ipa",
      "size": 5155725,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.146",
-     "buildVersion": "146",
-     "date": "2026-12-17T20:21:48-04:00",
-     "localizedDescription": "IA: nível com zero à esquerda e janela de contexto na legenda",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.146/Jarvis-1.0.146.ipa",
-     "size": 5155869,
      "minOSVersion": "26.0"
     }
    ],
