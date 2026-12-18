@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.142",
+     "buildVersion": "142",
+     "date": "2026-12-17T19:56:22-04:00",
+     "localizedDescription": "Casa: volume da TV em número discreto no cartão; riscos cinza quando ajustado pelo celular",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.142/Jarvis-1.0.142.ipa",
+     "size": 5155789,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.141",
      "buildVersion": "141",
      "date": "2026-12-17T19:44:31-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: setas, OK e VOLTAR dão um pulso ao toque (só o desenho), com vibração mais forte",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.138/Jarvis-1.0.138.ipa",
      "size": 5139245,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.137",
-     "buildVersion": "137",
-     "date": "2026-12-17T17:37:06-04:00",
-     "localizedDescription": "Casa: tela principal volta/avança segundos; anterior e próximo vão para Mais opções",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.137/Jarvis-1.0.137.ipa",
-     "size": 5120221,
      "minOSVersion": "26.0"
     }
    ],
