@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.152",
+     "buildVersion": "152",
+     "date": "2026-12-17T21:24:34-04:00",
+     "localizedDescription": "Controles: tira os controles diretos de portão (total, parcial, fechar); o portão fica só na tela do app",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.152/Jarvis-1.0.152.ipa",
+     "size": 5156077,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.151",
      "buildVersion": "151",
      "date": "2026-12-17T21:22:08-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: logo do Spotify no atalho de app da TV",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.148/Jarvis-1.0.148.ipa",
      "size": 5155741,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.147",
-     "buildVersion": "147",
-     "date": "2026-12-17T20:29:13-04:00",
-     "localizedDescription": "Casa: volume com curva (0 a 25% ocupa 30% da barra) e sem os riscos do celular",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.147/Jarvis-1.0.147.ipa",
-     "size": 5155725,
      "minOSVersion": "26.0"
     }
    ],
