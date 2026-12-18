@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.169",
+     "buildVersion": "169",
+     "date": "2026-12-18T19:26:06-04:00",
+     "localizedDescription": "Ar: velocidade do vento, oscilação e luz do painel na tela cheia",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.169/Jarvis-1.0.169.ipa",
+     "size": 5476082,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.168",
      "buildVersion": "168",
      "date": "2026-12-18T19:07:31-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: cartão Controles volta no topo; ao rolar encolhe no ícone flutuante à direita",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.165/Jarvis-1.0.165.ipa",
      "size": 5426274,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.164",
-     "buildVersion": "164",
-     "date": "2026-12-18T18:07:24-04:00",
-     "localizedDescription": "Casa: botão pequeno Controles no topo abre a tela de controles; sai o cartão grande",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.164/Jarvis-1.0.164.ipa",
-     "size": 5408305,
      "minOSVersion": "26.0"
     }
    ],
