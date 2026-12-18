@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.165",
+     "buildVersion": "165",
+     "date": "2026-12-18T18:14:29-04:00",
+     "localizedDescription": "Casa: cartão Controles volta no topo; ao rolar encolhe no ícone flutuante à direita",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.165/Jarvis-1.0.165.ipa",
+     "size": 5426274,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.164",
      "buildVersion": "164",
      "date": "2026-12-18T18:07:24-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "App: atalho da Casa trata a aba antes do switch (corrige a compilação)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.161/Jarvis-1.0.161.ipa",
      "size": 5391554,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.160",
-     "buildVersion": "160",
-     "date": "2026-12-18T14:45:41-04:00",
-     "localizedDescription": "Metadados dos atalhos: sai o atalho do ar-condicionado, aba testes vira beta",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.160/Jarvis-1.0.160.ipa",
-     "size": 5358466,
      "minOSVersion": "26.0"
     }
    ],
