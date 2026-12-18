@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.143",
+     "buildVersion": "143",
+     "date": "2026-12-17T20:04:27-04:00",
+     "localizedDescription": "Casa: com o Spotify aberto, a linha de mídia pula e volta música",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.143/Jarvis-1.0.143.ipa",
+     "size": 5155805,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.142",
      "buildVersion": "142",
      "date": "2026-12-17T19:56:22-04:00",
@@ -78,15 +87,6 @@
      "date": "2026-12-17T17:51:11-04:00",
      "localizedDescription": "Portão ao vivo: ler os eventos sem depender da linha em branco",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.139/Jarvis-1.0.139.ipa",
-     "size": 5139245,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.138",
-     "buildVersion": "138",
-     "date": "2026-12-17T17:45:50-04:00",
-     "localizedDescription": "Casa: setas, OK e VOLTAR dão um pulso ao toque (só o desenho), com vibração mais forte",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.138/Jarvis-1.0.138.ipa",
      "size": 5139245,
      "minOSVersion": "26.0"
     }
