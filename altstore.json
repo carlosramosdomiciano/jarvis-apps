@@ -468,9 +468,19 @@
    "subtitle": "Player de vídeos da Alice, offline e sem conta",
    "localizedDescription": "Um player de vídeo para a Alice, feito pela família: só toca os arquivos que estão no próprio aparelho.\n\nCOMO FUNCIONA\n• Os vídeos entram pelo app Arquivos: cada pasta dentro de \"Vídeos\" é um canal e o nome do arquivo vira o título.\n• A tela inicial mostra os canais; dentro de cada um, uma grade de miniaturas grandes.\n• O player é em tela cheia, com botões grandes de vidro, e volta do ponto onde parou.\n\nMODO CRIANÇA\nLigado por padrão: a Alice vê só Início e Recentes. A aba Configurações aparece, mas pede uma conta do dia antes de abrir os ajustes.\n\nPRIVACIDADE\nNada sai do aparelho: sem conta, sem internet, sem analytics. O app só lê os arquivos de vídeo que estão no iPhone ou no iPad.\n\nRequer iOS 26 ou iPadOS 26.",
    "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icone-youtube-da-alice.png",
-   "tintColor": "#f58aa8",
+   "tintColor": "#fa6ea0",
    "category": "entertainment",
    "versions": [
+    {
+     "version": "1.0.5",
+     "buildVersion": "5",
+     "date": "2026-12-18T17:39:41-04:00",
+     "localizedDescription": "Paleta do app: rosas da logo como referência de cor",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.5/YouTube-da-Alice-1.0.5.ipa",
+     "size": 502581,
+     "sha256": "38475d11511b2665f8cc5f13bc2ab3c2ace4919edca0d78ad74bb814790afcbc",
+     "minOSVersion": "26.0"
+    },
     {
      "version": "1.0.4",
      "buildVersion": "4",
@@ -489,16 +499,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.3/YouTube-da-Alice-1.0.3.ipa",
      "size": 500003,
      "sha256": "20ec55fed191a91546937559172435283bb0e104f79d9a6077d00daf3bd47ea2",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.2",
-     "buildVersion": "2",
-     "date": "2026-12-18T15:28:54-04:00",
-     "localizedDescription": "Corrige a copia local do IPA no publicador",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.2/YouTube-da-Alice-1.0.2.ipa",
-     "size": 479564,
-     "sha256": "64c55c806c79b672d117201c8cd4371c4e69ad7361178fa3b0d66a863ace5870",
      "minOSVersion": "26.0"
     }
    ],
