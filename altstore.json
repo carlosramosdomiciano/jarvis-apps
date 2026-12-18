@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.166",
+     "buildVersion": "166",
+     "date": "2026-12-18T18:22:48-04:00",
+     "localizedDescription": "Casa: condição de trovoada aparece como Tempestade no cartão de clima",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.166/Jarvis-1.0.166.ipa",
+     "size": 5426272,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.165",
      "buildVersion": "165",
      "date": "2026-12-18T18:14:29-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "IA (iPhone): Google em pedidos por dia",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.162/Jarvis-1.0.162.ipa",
      "size": 5408066,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.161",
-     "buildVersion": "161",
-     "date": "2026-12-18T17:21:39-04:00",
-     "localizedDescription": "App: atalho da Casa trata a aba antes do switch (corrige a compilação)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.161/Jarvis-1.0.161.ipa",
-     "size": 5391554,
      "minOSVersion": "26.0"
     }
    ],
