@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.144",
+     "buildVersion": "144",
+     "date": "2026-12-17T20:09:21-04:00",
+     "localizedDescription": "Casa: ícone do volume sempre azul; número do volume acompanha o dedo na hora",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.144/Jarvis-1.0.144.ipa",
+     "size": 5155821,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.143",
      "buildVersion": "143",
      "date": "2026-12-17T20:04:27-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: tira coluna sem uso",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.140/Jarvis-1.0.140.ipa",
      "size": 5139229,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.139",
-     "buildVersion": "139",
-     "date": "2026-12-17T17:51:11-04:00",
-     "localizedDescription": "Portão ao vivo: ler os eventos sem depender da linha em branco",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.139/Jarvis-1.0.139.ipa",
-     "size": 5139245,
      "minOSVersion": "26.0"
     }
    ],
