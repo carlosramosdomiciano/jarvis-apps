@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.149",
+     "buildVersion": "149",
+     "date": "2026-12-17T20:36:29-04:00",
+     "localizedDescription": "IA: contexto, capacidades e limites em cada modelo da classificação",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.149/Jarvis-1.0.149.ipa",
+     "size": 5155741,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.148",
      "buildVersion": "148",
      "date": "2026-12-17T20:33:51-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: YouTube com anterior e próximo vídeo, como o Spotify; riscos do volume na vertical, na borda esquerda",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.145/Jarvis-1.0.145.ipa",
      "size": 5155820,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.144",
-     "buildVersion": "144",
-     "date": "2026-12-17T20:09:21-04:00",
-     "localizedDescription": "Casa: ícone do volume sempre azul; número do volume acompanha o dedo na hora",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.144/Jarvis-1.0.144.ipa",
-     "size": 5155821,
      "minOSVersion": "26.0"
     }
    ],
