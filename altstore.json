@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.148",
+     "buildVersion": "148",
+     "date": "2026-12-17T20:33:51-04:00",
+     "localizedDescription": "Casa: logo do Spotify no atalho de app da TV",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.148/Jarvis-1.0.148.ipa",
+     "size": 5155741,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.147",
      "buildVersion": "147",
      "date": "2026-12-17T20:29:13-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: ícone do volume sempre azul; número do volume acompanha o dedo na hora",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.144/Jarvis-1.0.144.ipa",
      "size": 5155821,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.143",
-     "buildVersion": "143",
-     "date": "2026-12-17T20:04:27-04:00",
-     "localizedDescription": "Casa: com o Spotify aberto, a linha de mídia pula e volta música",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.143/Jarvis-1.0.143.ipa",
-     "size": 5155805,
      "minOSVersion": "26.0"
     }
    ],
