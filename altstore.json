@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.172",
+     "buildVersion": "172",
+     "date": "2026-12-19T14:09:40-04:00",
+     "localizedDescription": "Controles: botões do Ar-condicionado e da tela Controles na Central",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.172/Jarvis-1.0.172.ipa",
+     "size": 5664910,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.171",
      "buildVersion": "171",
      "date": "2026-12-19T11:35:43-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Casa: ar-condicionado aberto pelos cômodos abre a mesma tela cheia dos Controles",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.168/Jarvis-1.0.168.ipa",
      "size": 5459618,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.167",
-     "buildVersion": "167",
-     "date": "2026-12-18T18:47:33-04:00",
-     "localizedDescription": "Casa: Controles em tela cheia com Portão, TV e ar empilhados por cima (X, sem seta); seletor do ar como o da TV; ícone de Controles no topo; faixa de estados acima do clima",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.167/Jarvis-1.0.167.ipa",
-     "size": 5425010,
      "minOSVersion": "26.0"
     }
    ],
