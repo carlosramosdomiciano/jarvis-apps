@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.179",
+     "buildVersion": "179",
+     "date": "2026-12-19T23:22:42-04:00",
+     "localizedDescription": "Beta: conversas do OpenCode no app do iPhone",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.179/Jarvis-1.0.179.ipa",
+     "size": 5876322,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.178",
      "buildVersion": "178",
      "date": "2026-12-19T20:10:19-04:00",
@@ -78,15 +87,6 @@
      "date": "2026-12-19T15:40:15-04:00",
      "localizedDescription": "Atalhos: todo atalho fecha as telas de cima antes de ir ao destino",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.175/Jarvis-1.0.175.ipa",
-     "size": 5664925,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.174",
-     "buildVersion": "174",
-     "date": "2026-12-19T14:34:41-04:00",
-     "localizedDescription": "Controles: ícones iguais aos da Casa; controle universal com ícone próprio",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.174/Jarvis-1.0.174.ipa",
      "size": 5664925,
      "minOSVersion": "26.0"
     }
@@ -460,52 +460,6 @@
      ]
     }
    ]
-  },
-  {
-   "name": "YouTube da Alice",
-   "bundleIdentifier": "app.alice.videos",
-   "developerName": "Jarvis · app da Alice",
-   "subtitle": "Player de vídeos da Alice, offline e sem conta",
-   "localizedDescription": "Um player de vídeo para a Alice, feito pela família: só toca os arquivos que estão no próprio aparelho.\n\nCOMO FUNCIONA\n• Os vídeos entram pelo app Arquivos: cada pasta dentro de \"Vídeos\" é um canal e o nome do arquivo vira o título.\n• A tela inicial mostra os canais; dentro de cada um, uma grade de miniaturas grandes.\n• O player é em tela cheia, com botões grandes de vidro, e volta do ponto onde parou.\n\nMODO CRIANÇA\nLigado por padrão: a Alice vê só Início e Recentes. A aba Configurações aparece, mas pede uma conta do dia antes de abrir os ajustes.\n\nPRIVACIDADE\nNada sai do aparelho: sem conta, sem internet, sem analytics. O app só lê os arquivos de vídeo que estão no iPhone ou no iPad.\n\nRequer iOS 26 ou iPadOS 26.",
-   "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icone-youtube-da-alice.png",
-   "tintColor": "#fa6ea0",
-   "category": "entertainment",
-   "versions": [
-    {
-     "version": "1.0.6",
-     "buildVersion": "6",
-     "date": "2026-12-19T23:23:29-04:00",
-     "localizedDescription": "Publicador: a fonte do SideStore vai por tarefa (worktree + entregar), nunca direto no main",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.6/YouTube-da-Alice-1.0.6.ipa",
-     "size": 710320,
-     "sha256": "9cbd7dfd77903ef36eaccb5a0abf9cafe14fd42821bb7ad6cb51715e766b3649",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.5",
-     "buildVersion": "5",
-     "date": "2026-12-18T17:39:41-04:00",
-     "localizedDescription": "Paleta do app: rosas da logo como referência de cor",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.5/YouTube-da-Alice-1.0.5.ipa",
-     "size": 502581,
-     "sha256": "38475d11511b2665f8cc5f13bc2ab3c2ace4919edca0d78ad74bb814790afcbc",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.4",
-     "buildVersion": "4",
-     "date": "2026-12-18T17:35:57-04:00",
-     "localizedDescription": "Ícone: variação 3 (magenta), a partir da referência",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.4/YouTube-da-Alice-1.0.4.ipa",
-     "size": 502758,
-     "sha256": "aa4137e0a522f8c52638f6ba85a712b0a1d1d283010bf483717879b17c2b3ce2",
-     "minOSVersion": "26.0"
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   }
   }
  ],
  "featuredApps": [
