@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.188",
+     "buildVersion": "188",
+     "date": "2026-12-20T06:41:41-04:00",
+     "localizedDescription": "iPhone: Open WebUI com botão e todos os programas em Programas (inclui Node, FreeLLMAPI e builds próprios como informação)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.188/Jarvis-1.0.188.ipa",
+     "size": 6189175,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.187",
      "buildVersion": "187",
      "date": "2026-12-20T06:27:42-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "OpenCode: editar e reenviar, tentar de novo, copiar código, ações rápidas e compartilhar conversa",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.184/Jarvis-1.0.184.ipa",
      "size": 6123527,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.183",
-     "buildVersion": "183",
-     "date": "2026-12-20T04:24:35-04:00",
-     "localizedDescription": "OpenCode: sessão Hashable para a navegação da conversa nova",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.183/Jarvis-1.0.183.ipa",
-     "size": 6089576,
      "minOSVersion": "26.0"
     }
    ],
