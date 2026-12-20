@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.191",
+     "buildVersion": "191",
+     "date": "2026-12-20T09:03:02-04:00",
+     "localizedDescription": "Avisos: lê o feed de notificações da Central em segundo plano e mostra um aviso por item novo",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.191/Jarvis-1.0.191.ipa",
+     "size": 6408272,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.190",
      "buildVersion": "190",
      "date": "2026-12-20T08:26:24-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "iPhone: Programas e atualizações nos Serviços (OpenCode, OpenChamber, Claude Code, Ollama, Home Assistant)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.187/Jarvis-1.0.187.ipa",
      "size": 6189159,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.186",
-     "buildVersion": "186",
-     "date": "2026-12-20T06:12:00-04:00",
-     "localizedDescription": "OpenCode: a lista fecha o teclado ao rolar (como nas conversas)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.186/Jarvis-1.0.186.ipa",
-     "size": 6122168,
      "minOSVersion": "26.0"
     }
    ],
