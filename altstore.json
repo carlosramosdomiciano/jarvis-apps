@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.182",
+     "buildVersion": "182",
+     "date": "2026-12-20T01:46:09-04:00",
+     "localizedDescription": "OpenCode: sem Face ID em nenhuma ação (criar, enviar, interromper, arquivar, apagar)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.182/Jarvis-1.0.182.ipa",
+     "size": 5930001,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.181",
      "buildVersion": "181",
      "date": "2026-12-20T00:05:17-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Clima: usa a localização do aparelho para o tempo mostrado (com permissão, em uso)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.178/Jarvis-1.0.178.ipa",
      "size": 5756146,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.177",
-     "buildVersion": "177",
-     "date": "2026-12-19T19:39:04-04:00",
-     "localizedDescription": "Ar: botão Jato no controle (mínimo de temperatura e máximo de ventilação, volta ao estado anterior)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.177/Jarvis-1.0.177.ipa",
-     "size": 5704779,
      "minOSVersion": "26.0"
     }
    ],
