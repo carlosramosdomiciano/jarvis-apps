@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.201",
+     "buildVersion": "201",
+     "date": "2026-12-20T18:07:51-04:00",
+     "localizedDescription": "OpenCode: indicador da conversa na lista (girando = respondendo; verde = resposta nova; branco = já aberta), guardado no aparelho",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.201/Jarvis-1.0.201.ipa",
+     "size": 6525128,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.200",
      "buildVersion": "200",
      "date": "2026-12-20T17:45:13-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Ditado: guarda cada trecho fechado pelo iOS e espera o resultado final ao parar (a fala inteira vai para a caixa)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.197/Jarvis-1.0.197.ipa",
      "size": 6474944,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.196",
-     "buildVersion": "196",
-     "date": "2026-12-20T13:27:18-04:00",
-     "localizedDescription": "IA: OpenCode e Claude em botões separados (espaçador fixo entre eles)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.196/Jarvis-1.0.196.ipa",
-     "size": 6458496,
      "minOSVersion": "26.0"
     }
    ],
