@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.187",
+     "buildVersion": "187",
+     "date": "2026-12-20T06:27:42-04:00",
+     "localizedDescription": "iPhone: Programas e atualizações nos Serviços (OpenCode, OpenChamber, Claude Code, Ollama, Home Assistant)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.187/Jarvis-1.0.187.ipa",
+     "size": 6189159,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.186",
      "buildVersion": "186",
      "date": "2026-12-20T06:12:00-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "OpenCode: sessão Hashable para a navegação da conversa nova",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.183/Jarvis-1.0.183.ipa",
      "size": 6089576,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.182",
-     "buildVersion": "182",
-     "date": "2026-12-20T01:46:09-04:00",
-     "localizedDescription": "OpenCode: sem Face ID em nenhuma ação (criar, enviar, interromper, arquivar, apagar)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.182/Jarvis-1.0.182.ipa",
-     "size": 5930001,
      "minOSVersion": "26.0"
     }
    ],
