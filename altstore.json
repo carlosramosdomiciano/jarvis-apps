@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.186",
+     "buildVersion": "186",
+     "date": "2026-12-20T06:12:00-04:00",
+     "localizedDescription": "OpenCode: a lista fecha o teclado ao rolar (como nas conversas)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.186/Jarvis-1.0.186.ipa",
+     "size": 6122168,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.185",
      "buildVersion": "185",
      "date": "2026-12-20T05:47:13-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "OpenCode: sem Face ID em nenhuma ação (criar, enviar, interromper, arquivar, apagar)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.182/Jarvis-1.0.182.ipa",
      "size": 5930001,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.181",
-     "buildVersion": "181",
-     "date": "2026-12-20T00:05:17-04:00",
-     "localizedDescription": "Clima: próximos dias mostra 7 e 'Mostrar mais dias' revela até 14",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.181/Jarvis-1.0.181.ipa",
-     "size": 5946386,
      "minOSVersion": "26.0"
     }
    ],
