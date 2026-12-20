@@ -460,52 +460,6 @@
      ]
     }
    ]
-  },
-  {
-   "name": "YouTube da Alice",
-   "bundleIdentifier": "app.alice.videos",
-   "developerName": "Jarvis · app da Alice",
-   "subtitle": "Player de vídeos da Alice, offline e sem conta",
-   "localizedDescription": "Um player de vídeo para a Alice, feito pela família: só toca os arquivos que estão no próprio aparelho.\n\nCOMO FUNCIONA\n• Os vídeos entram pelo app Arquivos: cada pasta dentro de \"Vídeos\" é um canal e o nome do arquivo vira o título.\n• A tela inicial mostra os canais; dentro de cada um, uma grade de miniaturas grandes.\n• O player é em tela cheia, com botões grandes de vidro, e volta do ponto onde parou.\n\nMODO CRIANÇA\nLigado por padrão: a Alice vê só Início e Recentes. A aba Configurações aparece, mas pede uma conta do dia antes de abrir os ajustes.\n\nPRIVACIDADE\nNada sai do aparelho: sem conta, sem internet, sem analytics. O app só lê os arquivos de vídeo que estão no iPhone ou no iPad.\n\nRequer iOS 26 ou iPadOS 26.",
-   "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icone-youtube-da-alice.png",
-   "tintColor": "#fa6ea0",
-   "category": "entertainment",
-   "versions": [
-    {
-     "version": "1.0.7",
-     "buildVersion": "7",
-     "date": "2026-12-19T23:39:24-04:00",
-     "localizedDescription": "Importar .p12: seletor lista todos os arquivos; erro mostra o código do sistema",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.7/YouTube-da-Alice-1.0.7.ipa",
-     "size": 710257,
-     "sha256": "c93f86aa26b02442b38cfefc29ca71bc721a06edb047560072456882b0479cb9",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.6",
-     "buildVersion": "6",
-     "date": "2026-12-19T23:23:29-04:00",
-     "localizedDescription": "Publicador: a fonte do SideStore vai por tarefa (worktree + entregar), nunca direto no main",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.6/YouTube-da-Alice-1.0.6.ipa",
-     "size": 710320,
-     "sha256": "9cbd7dfd77903ef36eaccb5a0abf9cafe14fd42821bb7ad6cb51715e766b3649",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.5",
-     "buildVersion": "5",
-     "date": "2026-12-18T17:39:41-04:00",
-     "localizedDescription": "Paleta do app: rosas da logo como referência de cor",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.5/YouTube-da-Alice-1.0.5.ipa",
-     "size": 502581,
-     "sha256": "38475d11511b2665f8cc5f13bc2ab3c2ace4919edca0d78ad74bb814790afcbc",
-     "minOSVersion": "26.0"
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   }
   }
  ],
  "featuredApps": [
