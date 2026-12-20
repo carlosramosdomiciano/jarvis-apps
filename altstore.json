@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.204",
+     "buildVersion": "204",
+     "date": "2026-12-20T19:12:59-04:00",
+     "localizedDescription": "OpenCode: o ouvir lê a resposta inteira (une as mensagens entre duas perguntas), não só a mensagem do botão",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.204/Jarvis-1.0.204.ipa",
+     "size": 6541721,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.203",
      "buildVersion": "203",
      "date": "2026-12-20T19:03:17-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Leitura: sintetizador novo por leitura (não fica presa na primeira mensagem), melhor voz pt-BR instalada, velocidade normal e avançar 15 s",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.200/Jarvis-1.0.200.ipa",
      "size": 6508681,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.199",
-     "buildVersion": "199",
-     "date": "2026-12-20T17:28:09-04:00",
-     "localizedDescription": "Central de Controle: switch cobre o caso OpenCode",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.199/Jarvis-1.0.199.ipa",
-     "size": 6507881,
      "minOSVersion": "26.0"
     }
    ],
