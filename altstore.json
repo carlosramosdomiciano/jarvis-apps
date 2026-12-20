@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.181",
+     "buildVersion": "181",
+     "date": "2026-12-20T00:05:17-04:00",
+     "localizedDescription": "Clima: próximos dias mostra 7 e 'Mostrar mais dias' revela até 14",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.181/Jarvis-1.0.181.ipa",
+     "size": 5946386,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.180",
      "buildVersion": "180",
      "date": "2026-12-19T23:57:16-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Ar: botão Jato no controle (mínimo de temperatura e máximo de ventilação, volta ao estado anterior)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.177/Jarvis-1.0.177.ipa",
      "size": 5704779,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.176",
-     "buildVersion": "176",
-     "date": "2026-12-19T15:44:55-04:00",
-     "localizedDescription": "Widget da tela inicial: bloco de atalhos com 8 botões redondos",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.176/Jarvis-1.0.176.ipa",
-     "size": 5671724,
      "minOSVersion": "26.0"
     }
    ],
