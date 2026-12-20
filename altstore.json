@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.189",
+     "buildVersion": "189",
+     "date": "2026-12-20T08:20:04-04:00",
+     "localizedDescription": "OpenCode: corrige leitura de booleano no diff",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.189/Jarvis-1.0.189.ipa",
+     "size": 6357368,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.188",
      "buildVersion": "188",
      "date": "2026-12-20T06:41:41-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "OpenCode: texto do usuário lido do campo certo, markdown por blocos e ditado na lista",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.185/Jarvis-1.0.185.ipa",
      "size": 6122168,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.184",
-     "buildVersion": "184",
-     "date": "2026-12-20T05:33:25-04:00",
-     "localizedDescription": "OpenCode: editar e reenviar, tentar de novo, copiar código, ações rápidas e compartilhar conversa",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.184/Jarvis-1.0.184.ipa",
-     "size": 6123527,
      "minOSVersion": "26.0"
     }
    ],
