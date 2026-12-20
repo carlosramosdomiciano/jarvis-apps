@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.192",
+     "buildVersion": "192",
+     "date": "2026-12-20T09:26:47-04:00",
+     "localizedDescription": "IA: logo oficial do OpenCode no botão (desenhado em SwiftUI a partir do SVG de opencode.ai/brand)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.192/Jarvis-1.0.192.ipa",
+     "size": 6409712,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.191",
      "buildVersion": "191",
      "date": "2026-12-20T09:03:02-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "iPhone: Open WebUI com botão e todos os programas em Programas (inclui Node, FreeLLMAPI e builds próprios como informação)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.188/Jarvis-1.0.188.ipa",
      "size": 6189175,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.187",
-     "buildVersion": "187",
-     "date": "2026-12-20T06:27:42-04:00",
-     "localizedDescription": "iPhone: Programas e atualizações nos Serviços (OpenCode, OpenChamber, Claude Code, Ollama, Home Assistant)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.187/Jarvis-1.0.187.ipa",
-     "size": 6189159,
      "minOSVersion": "26.0"
     }
    ],
