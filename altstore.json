@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.198",
+     "buildVersion": "198",
+     "date": "2026-12-20T17:19:43-04:00",
+     "localizedDescription": "OpenCode: arquivar a conversa pelo menu e voltar para a lista ao apagar ou arquivar",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.198/Jarvis-1.0.198.ipa",
+     "size": 6491360,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.197",
      "buildVersion": "197",
      "date": "2026-12-20T16:52:43-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "IA: botões OpenCode e Claude separados do Ao vivo (espaçador fixo, como na Casa)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.194/Jarvis-1.0.194.ipa",
      "size": 6409328,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.193",
-     "buildVersion": "193",
-     "date": "2026-12-20T09:31:22-04:00",
-     "localizedDescription": "Clima: próximos dias mostram a data (20/12 – Hoje, 21/12 – Segunda…)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.193/Jarvis-1.0.193.ipa",
-     "size": 6409712,
      "minOSVersion": "26.0"
     }
    ],
