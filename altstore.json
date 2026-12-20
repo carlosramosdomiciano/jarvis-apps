@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.184",
+     "buildVersion": "184",
+     "date": "2026-12-20T05:33:25-04:00",
+     "localizedDescription": "OpenCode: editar e reenviar, tentar de novo, copiar código, ações rápidas e compartilhar conversa",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.184/Jarvis-1.0.184.ipa",
+     "size": 6123527,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.183",
      "buildVersion": "183",
      "date": "2026-12-20T04:24:35-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "OpenCode no app: conversa no estilo do Claude, anexos e envio na hora",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.180/Jarvis-1.0.180.ipa",
      "size": 5929985,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.179",
-     "buildVersion": "179",
-     "date": "2026-12-19T23:22:42-04:00",
-     "localizedDescription": "Beta: conversas do OpenCode no app do iPhone",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.179/Jarvis-1.0.179.ipa",
-     "size": 5876322,
      "minOSVersion": "26.0"
     }
    ],
