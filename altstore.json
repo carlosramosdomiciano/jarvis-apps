@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.193",
+     "buildVersion": "193",
+     "date": "2026-12-20T09:31:22-04:00",
+     "localizedDescription": "Clima: próximos dias mostram a data (20/12 – Hoje, 21/12 – Segunda…)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.193/Jarvis-1.0.193.ipa",
+     "size": 6409712,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.192",
      "buildVersion": "192",
      "date": "2026-12-20T09:26:47-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "OpenCode: corrige leitura de booleano no diff",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.189/Jarvis-1.0.189.ipa",
      "size": 6357368,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.188",
-     "buildVersion": "188",
-     "date": "2026-12-20T06:41:41-04:00",
-     "localizedDescription": "iPhone: Open WebUI com botão e todos os programas em Programas (inclui Node, FreeLLMAPI e builds próprios como informação)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.188/Jarvis-1.0.188.ipa",
-     "size": 6189175,
      "minOSVersion": "26.0"
     }
    ],
