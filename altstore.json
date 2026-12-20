@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.178",
+     "buildVersion": "178",
+     "date": "2026-12-19T20:10:19-04:00",
+     "localizedDescription": "Clima: usa a localização do aparelho para o tempo mostrado (com permissão, em uso)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.178/Jarvis-1.0.178.ipa",
+     "size": 5756146,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.177",
      "buildVersion": "177",
      "date": "2026-12-19T19:39:04-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Controles: ícones iguais aos da Casa; controle universal com ícone próprio",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.174/Jarvis-1.0.174.ipa",
      "size": 5664925,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.173",
-     "buildVersion": "173",
-     "date": "2026-12-19T14:18:35-04:00",
-     "localizedDescription": "Controles: botão Casa abre a aba Casa; botão Controles abre a tela Controles",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.173/Jarvis-1.0.173.ipa",
-     "size": 5664910,
      "minOSVersion": "26.0"
     }
    ],
