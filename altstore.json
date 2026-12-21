@@ -482,7 +482,7 @@
    "bundleIdentifier": "app.alice.videos",
    "developerName": "Jarvis · app da Alice",
    "subtitle": "Player de vídeos da Alice, offline e sem conta",
-   "localizedDescription": "Um player de vídeo para a Alice, feito pela família: só toca os arquivos que estão no próprio aparelho.\n\nCOMO FUNCIONA\n• Os vídeos entram pelo app Arquivos: cada pasta dentro de \"Vídeos\" é um canal e o nome do arquivo vira o título.\n• A tela inicial mostra os vídeos em cartões grandes, com botões no alto para escolher o canal.\n• O player é em tela cheia; um toque mostra os controles e outros vídeos, outro toque volta. Retoma do ponto onde parou.\n\nMODO CRIANÇA\nLigado por padrão: a Alice vê só Início e Recentes. A aba Configurações aparece, mas pede uma conta do dia antes de abrir os ajustes.\n\nPRIVACIDADE\nNada sai do aparelho: sem conta, sem internet, sem analytics. O app só lê os arquivos de vídeo que estão no iPhone ou no iPad.\n\nRequer iOS 26 ou iPadOS 26.",
+   "localizedDescription": "Um player de vídeo para a Alice, feito pela família: só toca os arquivos que estão no próprio aparelho.\n\nCOMO FUNCIONA\n• Os vídeos entram pelo app Arquivos: cada pasta dentro de \"Vídeos\" é um canal e o nome do arquivo vira o título.\n• A tela inicial mostra os vídeos em cartões grandes, com botões no alto para escolher o canal, e tem busca por nome.\n• O player é em tela cheia; um toque mostra os controles e outros vídeos, outro toque volta. Retoma do ponto onde parou.\n\nMODO CRIANÇA\nLigado por padrão: a Alice vê só Início e Recentes. A aba Configurações aparece, mas pede uma conta do dia antes de abrir os ajustes.\n\nPRIVACIDADE\nNada sai do aparelho: sem conta, sem internet, sem analytics. O app só lê os arquivos de vídeo que estão no iPhone ou no iPad.\n\nRequer iOS 26 ou iPadOS 26.",
    "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icone-youtube-da-alice-512.png",
    "screenshots": [
     {
@@ -494,6 +494,16 @@
    "tintColor": "#fa6ea0",
    "category": "entertainment",
    "versions": [
+    {
+     "version": "1.0.24",
+     "buildVersion": "24",
+     "date": "2026-12-21T16:06:32-04:00",
+     "localizedDescription": "Busca na biblioteca, filtro Tudo sempre visível, desbloqueio com teclado próprio e saída para o Início, barra igual à do Jarvis Home",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.24/YouTube-da-Alice-1.0.24.ipa",
+     "size": 1027010,
+     "sha256": "7d86d2fcae43f529f22fbc920746832868365a19cddca8137db925075e2a7eca",
+     "minOSVersion": "26.0"
+    },
     {
      "version": "1.0.23",
      "buildVersion": "23",
@@ -512,16 +522,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.22/YouTube-da-Alice-1.0.22.ipa",
      "size": 968241,
      "sha256": "79dbb712ef209e4387ff2bb328059e4f17e079bbf5232e4221e44eba2770bf07",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.21",
-     "buildVersion": "21",
-     "date": "2026-12-21T15:16:13-04:00",
-     "localizedDescription": "Telas vazias: sem botões de procurar ou abrir Arquivos; orienta a ir em Ajustes > Servidor de vídeos",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.21/YouTube-da-Alice-1.0.21.ipa",
-     "size": 968241,
-     "sha256": "65bf772dc86010fd1067d7542bdf047037791f1cdb4aa9cc15eaa70d987db807",
      "minOSVersion": "26.0"
     }
    ],
