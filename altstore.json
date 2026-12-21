@@ -495,6 +495,16 @@
    "category": "entertainment",
    "versions": [
     {
+     "version": "1.0.14",
+     "buildVersion": "14",
+     "date": "2026-12-21T13:55:35-04:00",
+     "localizedDescription": "App da Alice: tela em duas partes (Servidor e Este aparelho), varredura semanal/forçada e quantidade de 5 em 5 até 50",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.14/YouTube-da-Alice-1.0.14.ipa",
+     "size": 897666,
+     "sha256": "560ca0d2a12598126ef24008ef4022530a6531340c0a43ff0952a4b5d66be8ad",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.13",
      "buildVersion": "13",
      "date": "2026-12-21T13:37:30-04:00",
@@ -512,16 +522,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.12/YouTube-da-Alice-1.0.12.ipa",
      "size": 776993,
      "sha256": "fc7472705c7984022ff372c2384ed41c88cc74b78c278951d96375f0c493944b",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.11",
-     "buildVersion": "11",
-     "date": "2026-12-21T12:29:56-04:00",
-     "localizedDescription": "Entrada só com ID e senha: o servidor do convite vai no app (casa primeiro, Tailscale depois)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.11/YouTube-da-Alice-1.0.11.ipa",
-     "size": 760593,
-     "sha256": "be35b9373deecd27d220cb17e29ce42b37286b45f9fc89b74ed3fa7fa0916988",
      "minOSVersion": "26.0"
     }
    ],
