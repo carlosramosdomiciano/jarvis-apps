@@ -495,6 +495,16 @@
    "category": "entertainment",
    "versions": [
     {
+     "version": "1.0.27",
+     "buildVersion": "27",
+     "date": "2026-12-21T16:23:16-04:00",
+     "localizedDescription": "Início começa nos canais (sem título, sem botão de atualizar, sem ícone por canal); sincroniza sozinho com o app aberto no Wi-Fi; corrige o microfone da busca",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.27/YouTube-da-Alice-1.0.27.ipa",
+     "size": 1046254,
+     "sha256": "307da41087ecd9dc0eb0f585b4c6097a602ce553f7bb8a6d84625b5da11697bf",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.26",
      "buildVersion": "26",
      "date": "2026-12-21T16:14:55-04:00",
@@ -512,16 +522,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.25/YouTube-da-Alice-1.0.25.ipa",
      "size": 1028369,
      "sha256": "9a2981cdc88479282f9fe02a05bb24e6c646c1ddf46c1fc6b98f41c72762c9a0",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.24",
-     "buildVersion": "24",
-     "date": "2026-12-21T16:06:32-04:00",
-     "localizedDescription": "Busca na biblioteca, filtro Tudo sempre visível, desbloqueio com teclado próprio e saída para o Início, barra igual à do Jarvis Home",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.24/YouTube-da-Alice-1.0.24.ipa",
-     "size": 1027010,
-     "sha256": "7d86d2fcae43f529f22fbc920746832868365a19cddca8137db925075e2a7eca",
      "minOSVersion": "26.0"
     }
    ],
