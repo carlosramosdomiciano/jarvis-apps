@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.217",
+     "buildVersion": "217",
+     "date": "2026-12-21T10:00:48-04:00",
+     "localizedDescription": "iPhone: barra de abas fica fixa (sem tabBarMinimizeBehavior)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.217/Jarvis-1.0.217.ipa",
+     "size": 6715413,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.216",
      "buildVersion": "216",
      "date": "2026-12-21T09:57:17-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Acessos: sem Conduit; registro de chave (acesso em casa e fora de casa) também na aba",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.213/Jarvis-1.0.213.ipa",
      "size": 6649140,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.212",
-     "buildVersion": "212",
-     "date": "2026-12-21T07:00:42-04:00",
-     "localizedDescription": "Portão: arrastar para fechar vai direto (só Face ID), sem tela de confirmação",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.212/Jarvis-1.0.212.ipa",
-     "size": 6649161,
      "minOSVersion": "26.0"
     }
    ],
