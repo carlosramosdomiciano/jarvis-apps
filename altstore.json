@@ -495,6 +495,16 @@
    "category": "entertainment",
    "versions": [
     {
+     "version": "1.0.12",
+     "buildVersion": "12",
+     "date": "2026-12-21T12:43:08-04:00",
+     "localizedDescription": "Em casa o app fala com o servidor pela rede local (porta 8099); fora de casa usa o nome externo",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.12/YouTube-da-Alice-1.0.12.ipa",
+     "size": 776993,
+     "sha256": "fc7472705c7984022ff372c2384ed41c88cc74b78c278951d96375f0c493944b",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.11",
      "buildVersion": "11",
      "date": "2026-12-21T12:29:56-04:00",
@@ -512,16 +522,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.10/YouTube-da-Alice-1.0.10.ipa",
      "size": 744913,
      "sha256": "c201cca6972434162ab4c393a5d40cd1e6c41af13870beb9c0cfac181825ea49",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.9",
-     "buildVersion": "9",
-     "date": "2026-12-19T23:50:08-04:00",
-     "localizedDescription": "Certificado: dá para colar o conteúdo em base64 além de escolher o arquivo",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.9/YouTube-da-Alice-1.0.9.ipa",
-     "size": 727824,
-     "sha256": "56ff48b607f4b514769945d85a4d91fc313cf5bfdeec2a7a44070123fe51ab4d",
      "minOSVersion": "26.0"
     }
    ],
