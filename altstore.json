@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.222",
+     "buildVersion": "222",
+     "date": "2026-12-21T13:57:01-04:00",
+     "localizedDescription": "Acessos: lista separada por app (Jarvis Home / YouTube da Alice), renomear aparelho e escolha do app no convite",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.222/Jarvis-1.0.222.ipa",
+     "size": 6884196,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.221",
      "buildVersion": "221",
      "date": "2026-12-21T11:58:09-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "OpenCode: conversa abre no fim e 'Trabalhando' segue a lista",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.218/Jarvis-1.0.218.ipa",
      "size": 6715748,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.217",
-     "buildVersion": "217",
-     "date": "2026-12-21T10:00:48-04:00",
-     "localizedDescription": "iPhone: barra de abas fica fixa (sem tabBarMinimizeBehavior)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.217/Jarvis-1.0.217.ipa",
-     "size": 6715413,
      "minOSVersion": "26.0"
     }
    ],
