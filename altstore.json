@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.210",
+     "buildVersion": "210",
+     "date": "2026-12-20T20:49:52-04:00",
+     "localizedDescription": "Setinhas: a pergunta do topo é medida na tela, não pela posição da rolagem",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.210/Jarvis-1.0.210.ipa",
+     "size": 6596712,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.209",
      "buildVersion": "209",
      "date": "2026-12-20T20:34:24-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Leitor da resposta em vidro (Liquid Glass): título, tempo, progresso e controles",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.206/Jarvis-1.0.206.ipa",
      "size": 6560264,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.205",
-     "buildVersion": "205",
-     "date": "2026-12-20T19:29:00-04:00",
-     "localizedDescription": "Leitura: gera por trechos até o fim de cada um (não corta em 15 s); resposta termina na mensagem idle",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.205/Jarvis-1.0.205.ipa",
-     "size": 6542329,
      "minOSVersion": "26.0"
     }
    ],
