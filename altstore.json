@@ -495,6 +495,16 @@
    "category": "entertainment",
    "versions": [
     {
+     "version": "1.0.13",
+     "buildVersion": "13",
+     "date": "2026-12-21T13:37:30-04:00",
+     "localizedDescription": "Tela Sincronizando: andamento do servidor e do aparelho por canal e por vídeo (%, velocidade, tempo restante)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.13/YouTube-da-Alice-1.0.13.ipa",
+     "size": 846418,
+     "sha256": "4d43dff047768185b0d7570963b92810c94f164e5e9aecb36d3ba30f7cb25cb8",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.12",
      "buildVersion": "12",
      "date": "2026-12-21T12:43:08-04:00",
@@ -512,16 +522,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.11/YouTube-da-Alice-1.0.11.ipa",
      "size": 760593,
      "sha256": "be35b9373deecd27d220cb17e29ce42b37286b45f9fc89b74ed3fa7fa0916988",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.10",
-     "buildVersion": "10",
-     "date": "2026-12-21T11:40:17-04:00",
-     "localizedDescription": "Entrar por código: o app recebe um token do Jarvis Home, sem copiar certificado",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.10/YouTube-da-Alice-1.0.10.ipa",
-     "size": 744913,
-     "sha256": "c201cca6972434162ab4c393a5d40cd1e6c41af13870beb9c0cfac181825ea49",
      "minOSVersion": "26.0"
     }
    ],
