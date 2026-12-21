@@ -495,6 +495,16 @@
    "category": "entertainment",
    "versions": [
     {
+     "version": "1.0.18",
+     "buildVersion": "18",
+     "date": "2026-12-21T14:22:01-04:00",
+     "localizedDescription": "Sincronização continua em segundo plano (tarefa de processamento contínuo do iOS 26) com andamento para o dono",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.18/YouTube-da-Alice-1.0.18.ipa",
+     "size": 949441,
+     "sha256": "f782ffc4f001252263de13b298a8c04ae0eddc2881cfc9fe6561347f46022093",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.17",
      "buildVersion": "17",
      "date": "2026-12-21T14:16:50-04:00",
@@ -512,16 +522,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.16/YouTube-da-Alice-1.0.16.ipa",
      "size": 932577,
      "sha256": "4f829463040db46121eacd3bb3eb5ca7ef1a7d32fab0a13b9fc26ac62394ff26",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.15",
-     "buildVersion": "15",
-     "date": "2026-12-21T14:07:55-04:00",
-     "localizedDescription": "Desligar canal neste aparelho pede confirmação e apaga os vídeos daqui; servidor e outros aparelhos não mudam",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.15/YouTube-da-Alice-1.0.15.ipa",
-     "size": 914433,
-     "sha256": "2c0ba535959fb05516a82f2af9fa30eff3ab94fbfc56bb58f58de9ea30fa9423",
      "minOSVersion": "26.0"
     }
    ],
