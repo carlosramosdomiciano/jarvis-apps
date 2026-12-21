@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.227",
+     "buildVersion": "227",
+     "date": "2026-12-21T17:13:29-04:00",
+     "localizedDescription": "OpenCode: a conversa acompanha a resposta enquanto ela chega",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.227/Jarvis-1.0.227.ipa",
+     "size": 7220468,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.226",
      "buildVersion": "226",
      "date": "2026-12-21T16:58:36-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "OpenCode: horário em cada mensagem e ferramenta; divisor de dia na conversa",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.223/Jarvis-1.0.223.ipa",
      "size": 6902308,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.222",
-     "buildVersion": "222",
-     "date": "2026-12-21T13:57:01-04:00",
-     "localizedDescription": "Acessos: lista separada por app (Jarvis Home / YouTube da Alice), renomear aparelho e escolha do app no convite",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.222/Jarvis-1.0.222.ipa",
-     "size": 6884196,
      "minOSVersion": "26.0"
     }
    ],
