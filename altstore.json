@@ -495,6 +495,16 @@
    "category": "entertainment",
    "versions": [
     {
+     "version": "1.0.20",
+     "buildVersion": "20",
+     "date": "2026-12-21T14:53:32-04:00",
+     "localizedDescription": "Cancelar downloads (aparelho e servidor), cancelar procura no canal e círculo girando nos comandos enviados ao servidor",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.20/YouTube-da-Alice-1.0.20.ipa",
+     "size": 984737,
+     "sha256": "dfbedb93690f1bdd03077a2f21f66d6d0e897e427e5c6f140caeb5472d639b4a",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.19",
      "buildVersion": "19",
      "date": "2026-12-21T14:33:00-04:00",
@@ -512,16 +522,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.18/YouTube-da-Alice-1.0.18.ipa",
      "size": 949441,
      "sha256": "f782ffc4f001252263de13b298a8c04ae0eddc2881cfc9fe6561347f46022093",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.17",
-     "buildVersion": "17",
-     "date": "2026-12-21T14:16:50-04:00",
-     "localizedDescription": "Cartão do canal no servidor: quantidade, procurar novos e editar no topo, vídeos logo abaixo",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.17/YouTube-da-Alice-1.0.17.ipa",
-     "size": 932578,
-     "sha256": "f45761eb739b272f6bc2b75529333b40778a4101dd1c7f37a68f4116073c8211",
      "minOSVersion": "26.0"
     }
    ],
