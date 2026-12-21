@@ -495,6 +495,16 @@
    "category": "entertainment",
    "versions": [
     {
+     "version": "1.0.32",
+     "buildVersion": "32",
+     "date": "2026-12-21T17:21:22-04:00",
+     "localizedDescription": "Ícone do YouTube da Alice maior: play, coração e brilhos com mais presença",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.32/YouTube-da-Alice-1.0.32.ipa",
+     "size": 1051806,
+     "sha256": "3e905e0bf3d2c4ec426b331fbeb15c1db4b63faad1e8fe6a6ca4dea3db76b343",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.31",
      "buildVersion": "31",
      "date": "2026-12-21T17:08:51-04:00",
@@ -512,16 +522,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.30/YouTube-da-Alice-1.0.30.ipa",
      "size": 1029677,
      "sha256": "2f03d9080747a5953e551ec1152a332c95c97c9dcd642ee0e4ff8e274f51388e",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.29",
-     "buildVersion": "29",
-     "date": "2026-12-21T16:46:15-04:00",
-     "localizedDescription": "Player: toca o próximo da fila ao terminar; botões de anterior e próximo nas laterais",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.29/YouTube-da-Alice-1.0.29.ipa",
-     "size": 1029678,
-     "sha256": "9bd9e2929363ccbb2027fe1ae289a7a74f39e73707d1e17bd16a8e9db7bf20cf",
      "minOSVersion": "26.0"
     }
    ],
