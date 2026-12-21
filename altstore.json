@@ -495,6 +495,16 @@
    "category": "entertainment",
    "versions": [
     {
+     "version": "1.0.22",
+     "buildVersion": "22",
+     "date": "2026-12-21T15:49:36-04:00",
+     "localizedDescription": "Downloads: cancelamento do sistema conta como falha e mostra o motivo; o cancelamento do dono continua silencioso",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.22/YouTube-da-Alice-1.0.22.ipa",
+     "size": 968241,
+     "sha256": "79dbb712ef209e4387ff2bb328059e4f17e079bbf5232e4221e44eba2770bf07",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.21",
      "buildVersion": "21",
      "date": "2026-12-21T15:16:13-04:00",
@@ -512,16 +522,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.20/YouTube-da-Alice-1.0.20.ipa",
      "size": 984737,
      "sha256": "dfbedb93690f1bdd03077a2f21f66d6d0e897e427e5c6f140caeb5472d639b4a",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.19",
-     "buildVersion": "19",
-     "date": "2026-12-21T14:33:00-04:00",
-     "localizedDescription": "Downloads em sessão de fundo do iOS (URLSession background): continuam com o app fechado; sai a tarefa de processamento contínuo",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.19/YouTube-da-Alice-1.0.19.ipa",
-     "size": 967985,
-     "sha256": "ad8e32965d2a70f0725b2e03410b70b3f887ccb6a9770835dac5f06cd842262d",
      "minOSVersion": "26.0"
     }
    ],
