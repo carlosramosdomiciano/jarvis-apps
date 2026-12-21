@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.215",
+     "buildVersion": "215",
+     "date": "2026-12-21T07:59:23-04:00",
+     "localizedDescription": "OpenCode: voltar de tela não mostra 'cancelado'",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.215/Jarvis-1.0.215.ipa",
+     "size": 6665572,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.214",
      "buildVersion": "214",
      "date": "2026-12-21T07:12:01-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Internet: velocidade com a hora da medida e histórico com período e toque",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.211/Jarvis-1.0.211.ipa",
      "size": 6649176,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.210",
-     "buildVersion": "210",
-     "date": "2026-12-20T20:49:52-04:00",
-     "localizedDescription": "Setinhas: a pergunta do topo é medida na tela, não pela posição da rolagem",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.210/Jarvis-1.0.210.ipa",
-     "size": 6596712,
      "minOSVersion": "26.0"
     }
    ],
