@@ -495,6 +495,16 @@
    "category": "entertainment",
    "versions": [
     {
+     "version": "1.0.30",
+     "buildVersion": "30",
+     "date": "2026-12-21T16:52:23-04:00",
+     "localizedDescription": "Cadastro de canal: explica a regra de duração",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.30/YouTube-da-Alice-1.0.30.ipa",
+     "size": 1029677,
+     "sha256": "2f03d9080747a5953e551ec1152a332c95c97c9dcd642ee0e4ff8e274f51388e",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.29",
      "buildVersion": "29",
      "date": "2026-12-21T16:46:15-04:00",
@@ -512,16 +522,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.28/YouTube-da-Alice-1.0.28.ipa",
      "size": 1029678,
      "sha256": "0f5e874a909c6f29272c003655b48329cda0b80808ea5a8318f5cfebfe736c47",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.27",
-     "buildVersion": "27",
-     "date": "2026-12-21T16:23:16-04:00",
-     "localizedDescription": "Início começa nos canais (sem título, sem botão de atualizar, sem ícone por canal); sincroniza sozinho com o app aberto no Wi-Fi; corrige o microfone da busca",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.27/YouTube-da-Alice-1.0.27.ipa",
-     "size": 1046254,
-     "sha256": "307da41087ecd9dc0eb0f585b4c6097a602ce553f7bb8a6d84625b5da11697bf",
      "minOSVersion": "26.0"
     }
    ],
