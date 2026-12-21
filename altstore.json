@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.208",
+     "buildVersion": "208",
+     "date": "2026-12-20T20:09:41-04:00",
+     "localizedDescription": "Conversa: setinhas para subir e descer entre as perguntas, só quando há o que rolar",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.208/Jarvis-1.0.208.ipa",
+     "size": 6595545,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.207",
      "buildVersion": "207",
      "date": "2026-12-20T20:05:08-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "OpenCode: o ouvir lê a resposta inteira (une as mensagens entre duas perguntas), não só a mensagem do botão",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.204/Jarvis-1.0.204.ipa",
      "size": 6541721,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.203",
-     "buildVersion": "203",
-     "date": "2026-12-20T19:03:17-04:00",
-     "localizedDescription": "Leitura: não lê as linhas de status do Jarvis (ficam na tela, fora da fala)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.203/Jarvis-1.0.203.ipa",
-     "size": 6525321,
      "minOSVersion": "26.0"
     }
    ],
