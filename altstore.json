@@ -495,6 +495,16 @@
    "category": "entertainment",
    "versions": [
     {
+     "version": "1.0.17",
+     "buildVersion": "17",
+     "date": "2026-12-21T14:16:50-04:00",
+     "localizedDescription": "Cartão do canal no servidor: quantidade, procurar novos e editar no topo, vídeos logo abaixo",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.17/YouTube-da-Alice-1.0.17.ipa",
+     "size": 932578,
+     "sha256": "f45761eb739b272f6bc2b75529333b40778a4101dd1c7f37a68f4116073c8211",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.16",
      "buildVersion": "16",
      "date": "2026-12-21T14:12:50-04:00",
@@ -512,16 +522,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.15/YouTube-da-Alice-1.0.15.ipa",
      "size": 914433,
      "sha256": "2c0ba535959fb05516a82f2af9fa30eff3ab94fbfc56bb58f58de9ea30fa9423",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.14",
-     "buildVersion": "14",
-     "date": "2026-12-21T13:55:35-04:00",
-     "localizedDescription": "App da Alice: tela em duas partes (Servidor e Este aparelho), varredura semanal/forçada e quantidade de 5 em 5 até 50",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.14/YouTube-da-Alice-1.0.14.ipa",
-     "size": 897666,
-     "sha256": "560ca0d2a12598126ef24008ef4022530a6531340c0a43ff0952a4b5d66be8ad",
      "minOSVersion": "26.0"
     }
    ],
