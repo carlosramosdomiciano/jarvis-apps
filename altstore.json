@@ -495,6 +495,16 @@
    "category": "entertainment",
    "versions": [
     {
+     "version": "1.0.19",
+     "buildVersion": "19",
+     "date": "2026-12-21T14:33:00-04:00",
+     "localizedDescription": "Downloads em sessão de fundo do iOS (URLSession background): continuam com o app fechado; sai a tarefa de processamento contínuo",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.19/YouTube-da-Alice-1.0.19.ipa",
+     "size": 967985,
+     "sha256": "ad8e32965d2a70f0725b2e03410b70b3f887ccb6a9770835dac5f06cd842262d",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.18",
      "buildVersion": "18",
      "date": "2026-12-21T14:22:01-04:00",
@@ -512,16 +522,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.17/YouTube-da-Alice-1.0.17.ipa",
      "size": 932578,
      "sha256": "f45761eb739b272f6bc2b75529333b40778a4101dd1c7f37a68f4116073c8211",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.16",
-     "buildVersion": "16",
-     "date": "2026-12-21T14:12:50-04:00",
-     "localizedDescription": "Editar canal: corrige nome e quantidade de vídeos; nome novo chega aos aparelhos na sincronização",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.16/YouTube-da-Alice-1.0.16.ipa",
-     "size": 932577,
-     "sha256": "4f829463040db46121eacd3bb3eb5ca7ef1a7d32fab0a13b9fc26ac62394ff26",
      "minOSVersion": "26.0"
     }
    ],
