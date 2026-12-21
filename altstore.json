@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.221",
+     "buildVersion": "221",
+     "date": "2026-12-21T11:58:09-04:00",
+     "localizedDescription": "Acessos: convite com ID e senha de uso único (criar com Face ID) e entrada do aparelho novo pelo convite",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.221/Jarvis-1.0.221.ipa",
+     "size": 6851364,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.220",
      "buildVersion": "220",
      "date": "2026-12-21T11:41:31-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "iPhone: barra de abas fica fixa (sem tabBarMinimizeBehavior)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.217/Jarvis-1.0.217.ipa",
      "size": 6715413,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.216",
-     "buildVersion": "216",
-     "date": "2026-12-21T09:57:17-04:00",
-     "localizedDescription": "Beta: seção Anisette (SideStore) com servidores, disponibilidade e teste do Jarvis",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.216/Jarvis-1.0.216.ipa",
-     "size": 6715972,
      "minOSVersion": "26.0"
     }
    ],
