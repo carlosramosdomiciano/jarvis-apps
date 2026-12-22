@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.236",
+     "buildVersion": "236",
+     "date": "2026-12-21T21:14:05-04:00",
+     "localizedDescription": "OpenCode: setas de rolagem ao centro, em vidro transparente, e obedecendo ao toque",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.236/Jarvis-1.0.236.ipa",
+     "size": 7358996,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.235",
      "buildVersion": "235",
      "date": "2026-12-21T20:53:54-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "OpenCode: o nome da conversa é o que o OpenCode gera pela primeira mensagem, não os 40 primeiros caracteres",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.232/Jarvis-1.0.232.ipa",
      "size": 7273042,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.231",
-     "buildVersion": "231",
-     "date": "2026-12-21T19:38:40-04:00",
-     "localizedDescription": "OpenCode: copiar no fim de cada mensagem e seleção de trecho no texto e no código",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.231/Jarvis-1.0.231.ipa",
-     "size": 7256644,
      "minOSVersion": "26.0"
     }
    ],
