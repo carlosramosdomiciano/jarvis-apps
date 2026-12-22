@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.254",
+     "buildVersion": "254",
+     "date": "2026-12-22T16:45:13-04:00",
+     "localizedDescription": "OpenCode: cartão de tarefas em vidro tingido, sem misturar com o fundo",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.254/Jarvis-1.0.254.ipa",
+     "size": 7759668,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.253",
      "buildVersion": "253",
      "date": "2026-12-22T12:24:43-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "IA: texto de exemplo do endereço sem link (o publicador bloqueava o endereço de exemplo)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.250/Jarvis-1.0.250.ipa",
      "size": 7759891,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.249",
-     "buildVersion": "249",
-     "date": "2026-12-22T11:25:08-04:00",
-     "localizedDescription": "OpenCode: pop-up com os modelos que cada modo aciona (ícone ⓘ no seletor)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.249/Jarvis-1.0.249.ipa",
-     "size": 7608756,
      "minOSVersion": "26.0"
     }
    ],
