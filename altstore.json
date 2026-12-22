@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.250",
+     "buildVersion": "250",
+     "date": "2026-12-22T11:49:00-04:00",
+     "localizedDescription": "IA: texto de exemplo do endereço sem link (o publicador bloqueava o endereço de exemplo)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.250/Jarvis-1.0.250.ipa",
+     "size": 7759891,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.249",
      "buildVersion": "249",
      "date": "2026-12-22T11:25:08-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Internet sai da Beta para o Mais, com quedas, situação por cor e histórico no período escolhido; Beta vazia sai do app",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.246/Jarvis-1.0.246.ipa",
      "size": 7574724,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.245",
-     "buildVersion": "245",
-     "date": "2026-12-22T09:51:54-04:00",
-     "localizedDescription": "Anisette sai da Beta para o Mais: recomendados com endereço e Copiar; aviso de anisette abre a tela dele",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.245/Jarvis-1.0.245.ipa",
-     "size": 7574772,
      "minOSVersion": "26.0"
     }
    ],
@@ -230,7 +230,7 @@
    "bundleIdentifier": "com.nuvio.media",
    "developerName": "NuvioMedia · código aberto",
    "subtitle": "Espelho oficial · player de mídia para a sua biblioteca",
-   "localizedDescription": "Nuvio — ESPELHO do repositório oficial github.com/NuvioMedia/NuvioMobile\n\n\"Official Nuvio Mobile Repository\"\n(descrição do repositório original)\n\nO QUE É\nOrganiza as suas próprias fontes de mídia numa biblioteca com capas, avaliações, legendas e o ponto onde você parou salvo em todas as telas (celular, computador e TV).\n• O app não traz conteúdo: você conecta as suas fontes.\n\nVERSÕES DISPONÍVEIS AQUI\n• Estável: 1.0.1 (build 160, 2026-11-21)\n• Beta: 1.1.0-beta.10 (build 168, 2026-12-21)\n  Para receber as betas: Ajustes do SideStore → Beta Testing → ligue \"Beta Updates\" (canal nightly). Desligando, ele volta a oferecer só as estáveis.\n\nAUTORIA E LINKS\nEste app NÃO é do dono desta fonte: é criado e mantido por NuvioMedia, sob a licença GPL-3.0.\n• Código-fonte: https://github.com/NuvioMedia/NuvioMobile\n• Releases oficiais: https://github.com/NuvioMedia/NuvioMobile/releases\n• Site oficial: https://nuvio.tv\n• Não está mais na App Store: a distribuição oficial no iOS é por sideload.\n• ⭐ 5.201 estrelas no GitHub\nSuporte e problemas: https://github.com/NuvioMedia/NuvioMobile/issues\n\nO QUE ESTE ESPELHO FAZ\nAcompanha as Releases oficiais a cada 10 minutos e aponta direto para os IPAs publicados pelos autores. Nada é hospedado, alterado ou recompilado aqui; o SideStore confere o sha256 e o tamanho de cada IPA na instalação. As capturas de tela são as oficiais.\n\nEsta fonte não tem nenhuma ligação oficial com os autores.",
+   "localizedDescription": "Nuvio — ESPELHO do repositório oficial github.com/NuvioMedia/NuvioMobile\n\n\"Official Nuvio Mobile Repository\"\n(descrição do repositório original)\n\nO QUE É\nOrganiza as suas próprias fontes de mídia numa biblioteca com capas, avaliações, legendas e o ponto onde você parou salvo em todas as telas (celular, computador e TV).\n• O app não traz conteúdo: você conecta as suas fontes.\n\nVERSÕES DISPONÍVEIS AQUI\n• Estável: 1.0.1 (build 160, 2026-11-21)\n• Beta: 1.1.0-beta.10 (build 168, 2026-12-21)\n  Para receber as betas: Ajustes do SideStore → Beta Testing → ligue \"Beta Updates\" (canal nightly). Desligando, ele volta a oferecer só as estáveis.\n\nAUTORIA E LINKS\nEste app NÃO é do dono desta fonte: é criado e mantido por NuvioMedia, sob a licença GPL-3.0.\n• Código-fonte: https://github.com/NuvioMedia/NuvioMobile\n• Releases oficiais: https://github.com/NuvioMedia/NuvioMobile/releases\n• Site oficial: https://nuvio.tv\n• Não está mais na App Store: a distribuição oficial no iOS é por sideload.\n• ⭐ 5.202 estrelas no GitHub\nSuporte e problemas: https://github.com/NuvioMedia/NuvioMobile/issues\n\nO QUE ESTE ESPELHO FAZ\nAcompanha as Releases oficiais a cada 10 minutos e aponta direto para os IPAs publicados pelos autores. Nada é hospedado, alterado ou recompilado aqui; o SideStore confere o sha256 e o tamanho de cada IPA na instalação. As capturas de tela são as oficiais.\n\nEsta fonte não tem nenhuma ligação oficial com os autores.",
    "iconURL": "https://raw.githubusercontent.com/NuvioMedia/NuvioMobile/0.4.11/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
    "tintColor": "#1E88E5",
    "category": "entertainment",
