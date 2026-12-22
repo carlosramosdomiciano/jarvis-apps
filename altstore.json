@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.244",
+     "buildVersion": "244",
+     "date": "2026-12-22T09:44:34-04:00",
+     "localizedDescription": "OpenCode: lista de modelos com a classificação C1, C2, C3 (sem o Claude) e ponto verde/vermelho do funcionamento",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.244/Jarvis-1.0.244.ipa",
+     "size": 7558277,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.243",
      "buildVersion": "243",
      "date": "2026-12-22T09:27:37-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "OpenCode: balão de Foto/Arquivo abre em cima do +",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.240/Jarvis-1.0.240.ipa",
      "size": 7391876,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.239",
-     "buildVersion": "239",
-     "date": "2026-12-21T22:14:33-04:00",
-     "localizedDescription": "OpenCode: balão de anexar aponta para o +; resultado em segundo plano vira linha discreta",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.239/Jarvis-1.0.239.ipa",
-     "size": 7375203,
      "minOSVersion": "26.0"
     }
    ],
