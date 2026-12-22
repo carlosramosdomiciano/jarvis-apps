@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.246",
+     "buildVersion": "246",
+     "date": "2026-12-22T10:00:54-04:00",
+     "localizedDescription": "Internet sai da Beta para o Mais, com quedas, situação por cor e histórico no período escolhido; Beta vazia sai do app",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.246/Jarvis-1.0.246.ipa",
+     "size": 7574724,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.245",
      "buildVersion": "245",
      "date": "2026-12-22T09:51:54-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "OpenCode: caixa de digitação em vidro (modelo, microfone e enviar), modelo já na nova conversa e contexto no topo",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.242/Jarvis-1.0.242.ipa",
      "size": 7508836,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.241",
-     "buildVersion": "241",
-     "date": "2026-12-22T08:21:21-04:00",
-     "localizedDescription": "OpenCode: seletor de modelo por conversa, marca de pago, medidor de contexto, comandos e erro com Continuar",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.241/Jarvis-1.0.241.ipa",
-     "size": 7525221,
      "minOSVersion": "26.0"
     }
    ],
