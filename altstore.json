@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.239",
+     "buildVersion": "239",
+     "date": "2026-12-21T22:14:33-04:00",
+     "localizedDescription": "OpenCode: balão de anexar aponta para o +; resultado em segundo plano vira linha discreta",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.239/Jarvis-1.0.239.ipa",
+     "size": 7375203,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.238",
      "buildVersion": "238",
      "date": "2026-12-21T21:45:54-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "OpenCode: envio repete pelo Tailscale quando o endereço direto não resolve; chip de plano só para o agente plan",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.235/Jarvis-1.0.235.ipa",
      "size": 7322901,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.234",
-     "buildVersion": "234",
-     "date": "2026-12-21T20:20:29-04:00",
-     "localizedDescription": "OpenCode: passos e tarefas sem depender de id único",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.234/Jarvis-1.0.234.ipa",
-     "size": 7356834,
      "minOSVersion": "26.0"
     }
    ],
