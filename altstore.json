@@ -2,7 +2,7 @@
  "name": "Jarvis",
  "identifier": "app.jarvis.central.source",
  "subtitle": "Central de aplicativos do ecossistema Jarvis",
- "description": "Central de aplicativos do ecossistema Jarvis: os apps que o dono deste servidor doméstico usa no iPhone e no iPad, reunidos numa fonte só para instalar, renovar e atualizar tudo pelo SideStore.\n\nO Jarvis é um servidor de casa com automação (Home Assistant), IA local (os modelos rodam no próprio servidor) e monitoramento completo da máquina.\n\nAPPS DESTA FONTE\n• Jarvis Home: app próprio, a central de controle da casa e do servidor. Só funciona dentro da VPN privada (Tailscale) do dono.\n• Conduit, Nuvio e LocalDevVPN: apps de código aberto de outros autores. A fonte só aponta para os IPAs publicados por eles no GitHub: nada é hospedado, alterado ou recompilado aqui.\n• YouTube da Alice: player de vídeos da família, offline e sem conta.\n\nESPELHOS COM ESTÁVEL E BETA\nConduit, Nuvio e LocalDevVPN são espelhos dos repositórios originais: versões, notas e permissões vêm das Releases e, quando há, as capturas vêm dos sites oficiais. As versões estáveis aparecem para todos; as betas ficam no canal de testes, que aparece ligando Ajustes do SideStore → Beta Testing → Beta Updates.\n\nATUALIZAÇÕES\nCada versão nova aparece aqui sozinha: o Jarvis Home em até 10 minutos depois de compilado, e os de terceiros em até 10 minutos depois que os autores publicam.\n\nCOM O LIVECONTAINER\nNa conta Apple gratuita cabem só 3 apps. Apps simples (como o Nuvio e o Conduit) podem rodar dentro do LiveContainer sem ocupar lugar; o Jarvis Home fica melhor instalado normalmente, para os avisos de falha em segundo plano funcionarem.\n\nO código-fonte do Jarvis é privado e cada IPA dele é verificado antes de publicar: nenhuma senha, chave ou endereço interno vai junto.",
+ "description": "Central de aplicativos do ecossistema Jarvis: os apps que o dono deste servidor doméstico usa no iPhone e no iPad, reunidos numa fonte só para instalar, renovar e atualizar tudo pelo SideStore.\n\nO Jarvis é um servidor de casa com automação (Home Assistant), IA (Claude Code e modelos gratuitos na nuvem) e monitoramento completo da máquina.\n\nAPPS DESTA FONTE\n• Jarvis Home: app próprio, a central de controle da casa e do servidor. Só funciona dentro da VPN privada (Tailscale) do dono.\n• Nuvio e LocalDevVPN: apps de código aberto de outros autores. A fonte só aponta para os IPAs publicados por eles no GitHub: nada é hospedado, alterado ou recompilado aqui.\n• YouTube da Alice: player de vídeos da família, offline e sem conta.\n\nESPELHOS COM ESTÁVEL E BETA\nNuvio e LocalDevVPN são espelhos dos repositórios originais: versões, notas e permissões vêm das Releases e, quando há, as capturas vêm dos sites oficiais. As versões estáveis aparecem para todos; as betas ficam no canal de testes, que aparece ligando Ajustes do SideStore → Beta Testing → Beta Updates.\n\nATUALIZAÇÕES\nCada versão nova aparece aqui sozinha: o Jarvis Home em até 10 minutos depois de compilado, e os de terceiros em até 10 minutos depois que os autores publicam.\n\nCOM O LIVECONTAINER\nNa conta Apple gratuita cabem só 3 apps. Apps simples (como o Nuvio) podem rodar dentro do LiveContainer sem ocupar lugar; o Jarvis Home fica melhor instalado normalmente, para os avisos de falha em segundo plano funcionarem.\n\nO código-fonte do Jarvis é privado e cada IPA dele é verificado antes de publicar: nenhuma senha, chave ou endereço interno vai junto.",
  "website": "https://github.com/carlosramosdomiciano/jarvis-apps",
  "sourceURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/altstore.json",
  "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icon.png",
@@ -13,7 +13,7 @@
    "bundleIdentifier": "app.jarvis.central",
    "developerName": "Jarvis · servidor de casa",
    "subtitle": "Central de controle da casa e do servidor",
-   "localizedDescription": "O Jarvis Home é a central de controle do servidor de casa no iPhone e no iPad: tudo o que acontece na casa e na máquina, num só lugar.\n\nO QUE ELE MOSTRA\n• Estado: diagnóstico completo com dezenas de checagens (serviços, containers, acessos, segurança, Home Assistant, IA) e avisos com a sugestão de correção.\n• Desempenho: CPU, memória, GPU, temperatura, disco, rede e mais, com histórico de até 24 horas.\n• Registro: o que mudou nos últimos 14 dias (reinícios, quedas, correções automáticas) e os programas que mais consomem agora.\n• Acessos: atalhos para o Home Assistant, o chat da IA (Conduit), o agente de programação (OpenCode), o painel da IA na nuvem, o terminal SSH (Termius) e a VPN (Tailscale). Cada atalho abre direto o app certo.\n• Ações: reiniciar a IA, o chat ou o Home Assistant com um toque.\n\nCONTROLES\nPortão total, parcial e fechar na Central de Controle e no botão de Ação, sempre com Face ID. Usam um App ID a mais: ao instalar, escolha manter as extensões.\n\nSEGURANÇA\n• Sem senha e sem chave dentro do app: o servidor reconhece o aparelho pela identidade da VPN.\n• Só funciona com o Tailscale ligado. Sem a VPN, aparece uma tela com \"Tentar de novo\" e \"Abrir Tailscale\".\n• Nada é exposto na internet: o app fala só com o servidor, pela rede privada.\n\nRequer iOS 26 ou mais novo e acesso autorizado à VPN do servidor.\n\nAs capturas de tela usam dados fictícios de demonstração.",
+   "localizedDescription": "O Jarvis Home é a central de controle do servidor de casa no iPhone e no iPad: tudo o que acontece na casa e na máquina, num só lugar.\n\nO QUE ELE MOSTRA\n• Estado: diagnóstico completo com dezenas de checagens (serviços, containers, acessos, segurança, Home Assistant, IA) e avisos com a sugestão de correção.\n• Desempenho: CPU, memória, temperatura, disco, rede e mais, com histórico de até 24 horas.\n• Registro: o que mudou nos últimos 14 dias (reinícios, quedas, correções automáticas) e os programas que mais consomem agora.\n• Acessos: atalhos para o Home Assistant, o agente de programação (OpenCode), o painel da IA na nuvem, o terminal SSH (Termius) e a VPN (Tailscale). Cada atalho abre direto o app certo.\n• Ações: reiniciar os serviços ou o Home Assistant com um toque.\n\nCONTROLES\nPortão total, parcial e fechar na Central de Controle e no botão de Ação, sempre com Face ID. Usam um App ID a mais: ao instalar, escolha manter as extensões.\n\nSEGURANÇA\n• Sem senha e sem chave dentro do app: o servidor reconhece o aparelho pela identidade da VPN.\n• Só funciona com o Tailscale ligado. Sem a VPN, aparece uma tela com \"Tentar de novo\" e \"Abrir Tailscale\".\n• Nada é exposto na internet: o app fala só com o servidor, pela rede privada.\n\nRequer iOS 26 ou mais novo e acesso autorizado à VPN do servidor.\n\nAs capturas de tela usam dados fictícios de demonstração.",
    "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icon.png",
    "tintColor": "#3d66ff",
    "category": "utilities",
@@ -45,6 +45,15 @@
     }
    ],
    "versions": [
+    {
+     "version": "1.0.251",
+     "buildVersion": "251",
+     "date": "2026-12-22T12:06:07-04:00",
+     "localizedDescription": "Retira o modelo local: cartões, textos, GPU e reserva local saem do app",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.251/Jarvis-1.0.251.ipa",
+     "size": 7743508,
+     "minOSVersion": "26.0"
+    },
     {
      "version": "1.0.250",
      "buildVersion": "250",
@@ -80,150 +89,12 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.247/Jarvis-1.0.247.ipa",
      "size": 7591220,
      "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.246",
-     "buildVersion": "246",
-     "date": "2026-12-22T10:00:54-04:00",
-     "localizedDescription": "Internet sai da Beta para o Mais, com quedas, situação por cor e histórico no período escolhido; Beta vazia sai do app",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.246/Jarvis-1.0.246.ipa",
-     "size": 7574724,
-     "minOSVersion": "26.0"
     }
    ],
    "appPermissions": {
     "entitlements": [],
     "privacy": {}
    }
-  },
-  {
-   "name": "Conduit",
-   "bundleIdentifier": "app.cogwheel.conduit",
-   "developerName": "cogwheel (cogwheel0) · código aberto",
-   "subtitle": "Espelho oficial · cliente do Open WebUI e de IAs compatíveis",
-   "localizedDescription": "Conduit — ESPELHO do repositório oficial github.com/cogwheel0/conduit\n\n\"Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.\"\n(descrição do repositório original)\n\nO QUE É\nUm app para conversar com a IA do seu próprio servidor: Open WebUI, LibreChat, Ollama ou qualquer API compatível com a OpenAI, além de agentes Hermes.\n• Respostas em tempo real e todo o histórico de conversas do servidor.\n• Voz: ditado e modo de chamada por voz com a IA.\n• Imagens e arquivos nas conversas, notas, pastas, escolha de modelo e respostas formatadas.\n• Precisa de um servidor seu (ou API compatível): o app sozinho não traz IA.\n\nVERSÕES DISPONÍVEIS AQUI\n• Estável: 4.3.5 (build 160, 2026-12-21)\n• Beta: nenhuma mais nova que a estável no momento\n\nAUTORIA E LINKS\nEste app NÃO é do dono desta fonte: é criado e mantido por cogwheel0, sob a licença GPL-3.0.\n• Código-fonte: https://github.com/cogwheel0/conduit\n• Releases oficiais: https://github.com/cogwheel0/conduit/releases\n• Site oficial: https://conduit.mobile\n• App Store (versão oficial): https://apps.apple.com/app/id6749840287\n• Google Play: https://play.google.com/store/apps/details?id=app.cogwheel.conduit\n• ⭐ 2.666 estrelas no GitHub\nSuporte e problemas: https://github.com/cogwheel0/conduit/issues\n\nO QUE ESTE ESPELHO FAZ\nAcompanha as Releases oficiais a cada 10 minutos e aponta direto para os IPAs publicados pelos autores. Nada é hospedado, alterado ou recompilado aqui; o SideStore confere o sha256 e o tamanho de cada IPA na instalação. As capturas de tela são as oficiais.\n\nEsta fonte não tem nenhuma ligação oficial com os autores.",
-   "iconURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/assets/icons/app_icon_square.png",
-   "tintColor": "#3d66ff",
-   "category": "utilities",
-   "screenshots": [
-    {
-     "imageURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/chat-list.webp",
-     "width": 804,
-     "height": 1748
-    },
-    {
-     "imageURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/chat-reply.webp",
-     "width": 804,
-     "height": 1748
-    },
-    {
-     "imageURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/connect.webp",
-     "width": 804,
-     "height": 1748
-    },
-    {
-     "imageURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/ask-photo.webp",
-     "width": 804,
-     "height": 1748
-    },
-    {
-     "imageURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/voice-settings.webp",
-     "width": 804,
-     "height": 1748
-    },
-    {
-     "imageURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/notes.webp",
-     "width": 804,
-     "height": 1748
-    },
-    {
-     "imageURL": "https://raw.githubusercontent.com/cogwheel0/conduit/main/docs/screenshots/hermes-tab.webp",
-     "width": 804,
-     "height": 1748
-    }
-   ],
-   "versions": [
-    {
-     "version": "4.3.5",
-     "buildVersion": "160",
-     "date": "2026-12-21T18:14:59Z",
-     "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.5/conduit.ipa",
-     "size": 59348952,
-     "sha256": "a8572c3d2156abeb2b69ec6bb3ebd277d23bb68080a2f5c9cc8d428f968b4a58",
-     "minOSVersion": "16.0",
-     "localizedDescription": "v4.3.5 · release oficial do GitHub (espelho)\n\nHighlights\n• Inbuilt Tailscale. Conduit can run its own Tailscale node, so servers on your tailnet are reachable without the Tailscale app and without taking the phone's one VPN slot. It's off until you turn it on in Settings › Tailscale.\n• Open WebUI 0.14.1, 0.14.2 and 0.14.3 are supported. On 0.14.2 and later, a password or LDAP sign-in no longer ends after 15 minutes, and single sign-on, trusted-header and sign-in-proxy sign-ins work again through the server's own sign-in page.\n• Waiting for You. A chat stopped on an approval, a question or a form alerts you after ten seconds, on every backend that can stop for you. Hermes pushes it while Conduit is closed.\n• More from Open WebUI's push: scheduled tasks that finish or fail, calendar events while the app is closed, and replies and mentions in channel threads. These need Conduit Push 1.5.1.\n• The chat list is grouped by date, and a run of thinking, searches and tool calls folds into one group, as in Open WebUI 0.14. Charts from Open WebUI's visualization tool are drawn in the answer.\n\nInbuilt Tailscale\n• Settings › Tailscale on iOS and Android turns on an embedded tsnet node. Sign in through the browser or with an auth key, or set a Headscale server in Control server URL. The server forms gain Pick from Tailscale. (#1485)\n• Each Open WebUI server, Direct connection and Hermes connection has a Tailscale routing choice: Automatic (*.ts.net, 100.64.0.0/10 and tailnet devices go through Tailscale), Always, or Direct only. LibreChat follows Automatic. Apple's models make no connection of their own, so there is nothing to route. (#1485)\n• A server set to Always is never contacted over the ordinary network. While Tailscale isn't connected, a request to it is refused before any connection opens or its name is looked up; at launch, a request waits up to ten seconds for Tailscale first. An address saved both as Always and as Direct only counts as Always, and a host matches however it is written (short IPv4 such as 10.1, IPv6 forms, punycode). (#1862, #1887, #1888, #1891)\n• Each refusal says why: \"This server is set to always use Tailscale, and Tailscale isn't connected.\" That covers replies on every backend, sign-in, the add-server checks, and queued answers, which no longer say they're waiting for the server to be reachable. (#1874, #1875, #1910, #1914)\n• Messages and edits held for Tailscale go out when it connects, including for an account that wasn't open at the time. A read refused for Tailscale is tried again as soon as the server's setting lets it through. (#1893, #1899)\n• Sign-in pages (single sign-on, sign-in proxy, LibreChat single sign-on, the Hermes dashboard) and terminal port previews go through the node too, and wait for the Always rule at start-up and while a server is being added. (#1485, #1905)\n• Privacy. When on, the node talks only to the coordination server (Tailscale's, or your Headscale), your tailnet's devices and the relays that server lists. It is built with Tailscale's log uploads compiled out and keeps its keys in platform secure storage. The privacy policy says the same. (#1485)\n• Tailscale opened from a server address screen is the same page as in Settings. A sign-out that can't finish leaves Tailscale off, with Sign out still offered. A build made without Go still builds, and Settings › Tailscale says inbuilt Tailscale isn't included. (#1485, #1507, #1602)\n\nOpen WebUI 0.14.1 to 0.14.3\n…"
-    },
-    {
-     "version": "4.3.1",
-     "buildVersion": "155",
-     "date": "2026-11-11T07:55:42Z",
-     "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.1/conduit.ipa",
-     "size": 48367660,
-     "sha256": "c7ccbcc27dee00e57162ae34326ce5bf4a516260950b3e35d77932268c94ead5",
-     "minOSVersion": "16.0",
-     "localizedDescription": "v4.3.1 · release oficial do GitHub (espelho)\n\nHighlights\n• LibreChat (Beta) becomes Conduit's fourth backend: sign in, chat with its model specs, agents and models, and keep its history in the Chats tab.\n• Hermes 0.23 works over the Desktop Gateway, a gateway's own Webapp listener and the API server, and gets Rooms, chat pinning and hiding, Context & Usage, error cards and background-work controls.\n• Open WebUI 0.13.3 is supported, with its terminals' coding agents offered as models and a full-screen Computer viewer for a terminal's desktop and browser.\n• iOS 26 uses many more of the system's own controls, and voice and read-aloud float on Liquid Glass islands.\n\nLibreChat (Beta)\n• Add a LibreChat server from the backend chooser or the LibreChat tab in the account sheet. Sign in with email and password or LDAP, two-step verification by code or backup code, or the server's single sign-on buttons. (#943, #953)\n• Switch between LibreChat and Open WebUI accounts in Accounts. Open WebUI accounts keep their session and data while LibreChat is in use. (#945–#948)\n• LibreChat chats fill the Chats tab, stay in sync and searchable, and can be read offline. Rename, pin, archive and delete work offline and reach the server later. (#949, #952)\n• The model picker lists the server's model specs, agents and each endpoint's models under foldable sections. Send, stream, stop and regenerate. A reply keeps running while another chat is open. (#950, #954)\n• Attach files, photos and camera shots. Turn on web search, code interpreter, file search and MCP servers. Answer tool approvals and questions, and insert prompts from the LibreChat prompt library with /. (#951, #955)\n• Share links, Branch into new chat, Duplicate Chat, memories in Personalization, and the server's speech engines. (#956)\n• Controls that only feed Open WebUI requests are hidden for LibreChat models.\n\nHermes\n\nHermes 0.23\n• Desktop Gateway: approvals, clarifications, sudo and secret prompts show again on Hermes 0.22 and later. The Toolsets page and MCP reloads work on 0.23. (#959)\n• Webapp listener: chat through a gateway's own Webapp listener: create, send, stop, steer, rename, branch and switch models, plus /model, /branch and /compress. Conduit waits for a gateway that is starting up and lists its installed skills. (#960)\n• API server: approvals can be answered on 0.22.1+, and refusals say what went wrong instead of a bare HTTP error. A chat started in another Hermes app offers Continue in a Copy. Runs interrupted or held by a restart recover, and dropped run streams resume. (#961)\n• Older servers: the reasoning effort you pick now applies to API server chats. PDFs are no longer offered there, since Hermes rejects them. On the Desktop Gateway, a PDF Hermes can't render is sent as a file the agent can read, instead of failing the message. API server scheduled jobs can be edited. Chats that start with the same words keep their own sessions. (#962)\n\nChats\n• Pin, Archive and Hide Hermes chats, with a Hidden Chats page in Hermes settings. Branch from Here and Undo Last Turn. Editing or regenerating a message in a Desktop Gateway chat now continues the same server session, with its context. (#964)\n• All of a turn's questions are answered in one form, also on API server runs. Edited files show as a diff card, with paths relative to the chat's working directory. Paid tools show their price on approvals, and the agent's plan stays above the composer. (#966, #1009)\n…"
-    },
-    {
-     "version": "4.3.0",
-     "buildVersion": "154",
-     "date": "2026-11-07T16:16:13Z",
-     "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.0/conduit.ipa",
-     "size": 45894857,
-     "sha256": "ded8e7e8364dacb8a3941ce27f18912c24ada2762c7b0b3572aa51369f69bdea",
-     "minOSVersion": "16.0",
-     "localizedDescription": "v4.3.0 · release oficial do GitHub (espelho)\n\nWhat's Changed\n• Add a seekable read-aloud player for cloud and device voices by @kapily in https://github.com/cogwheel0/conduit/pull/901\n• Filter playback voices by language by @kapily in https://github.com/cogwheel0/conduit/pull/902\n• Preserve per-chat text and recording drafts across restarts by @kapily in https://github.com/cogwheel0/conduit/pull/903\n• Use native floating context menus on iOS by @kapily in https://github.com/cogwheel0/conduit/pull/904\n• Customize and reorder response actions in Chat settings by @kapily in https://github.com/cogwheel0/conduit/pull/905\n• Add an Appearance option to hide the Notes shortcut by @kapily in https://github.com/cogwheel0/conduit/pull/906\n• Tighten the gap above the chat composer by @kapily in https://github.com/cogwheel0/conduit/pull/907\n• Add haptics when pull-to-refresh triggers by @kapily in https://github.com/cogwheel0/conduit/pull/908\n• Present the iOS browser with a vertical transition by @kapily in https://github.com/cogwheel0/conduit/pull/909\n• Show connection status with details and retry by @kapily in https://github.com/cogwheel0/conduit/pull/910\n• Require share_plus 13.3.1 for the iPhone presentation fix by @kapily in https://github.com/cogwheel0/conduit/pull/911\n• Use native iOS magnifiers and text selection menus by @kapily in https://github.com/cogwheel0/conduit/pull/913\n• Keep long composer text bounded and actions visible by @kapily in https://github.com/cogwheel0/conduit/pull/915\n• Use native iOS glass buttons, menus, and loading controls by @kapily in https://github.com/cogwheel0/conduit/pull/921\n• Use native iOS selection controls in settings by @kapily in https://github.com/cogwheel0/conduit/pull/922\n• Use native iOS confirmation alerts by @kapily in https://github.com/cogwheel0/conduit/pull/923\n• Use native iOS feedback banners by @kapily in https://github.com/cogwheel0/conduit/pull/924\n• Add configurable citation backgrounds and native iOS source menus by @kapily in https://github.com/cogwheel0/conduit/pull/926\n• Fix gaps between selected iOS message lines by @kapily in https://github.com/cogwheel0/conduit/pull/932\n• Keep notes working on Open WebUI 0.12.5 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/927\n• Edit note pages and show attachments as cards on Open WebUI 0.12.5 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/928\n• Support Open WebUI 0.12.5 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/929\n• Follow up on Open WebUI 0.12.5: shared replies, model picks and notes by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/934\n• Modern UI refresh: sliding sidebar navigation by @kapily in https://github.com/cogwheel0/conduit/pull/897\n• Keep temporary chats and webhooks working on Open WebUI 0.13.0 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/936\n• Add Open WebUI 0.13 approvals, title generation, tool switch and knowledge limits by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/937\n• Show MCP Apps in chats on Open WebUI 0.13 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/938\n• Live terminal updates and in-app port previews on Open WebUI 0.13 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/939\n• Polish the sliding sidebar's colours, open chat and haptics by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/957\n• Let iOS terminal previews through a sign-in proxy in front of Open WebUI by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/958\n\n…"
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {
-     "NSCameraUsageDescription": "Conduit uses the camera to take photos or videos you choose to share in chats. For example, you can snap a photo of a document and attach it to a message.",
-     "NSLocalNetworkUsageDescription": "Conduit uses your local network to connect to model providers and configured MCP tool servers.",
-     "NSLocationAlwaysAndWhenInUseUsageDescription": "Conduit uses your location to keep location-aware chats and prompts up to date. When enabled, your current location may be sent to and stored with your account on your connected server.",
-     "NSLocationWhenInUseUsageDescription": "Conduit uses your location to keep location-aware chats and prompts up to date. When enabled, your current location may be sent to and stored with your account on your connected server.",
-     "NSMicrophoneUsageDescription": "Conduit uses the microphone for voice messages, voice-to-text, and active voice calls. During a voice call, the microphone may remain active while Conduit waits for or speaks a response; audio is discarded unless Conduit is listening for your speech.",
-     "NSPersonalVoiceUsageDescription": "Conduit can use your Personal Voice for on-device text-to-speech when you choose it in audio settings.",
-     "NSPhotoLibraryUsageDescription": "Conduit needs access to your photo library so you can select existing images or videos to share in chats. For example, you can pick a screenshot to include in a conversation.",
-     "NSSpeechRecognitionUsageDescription": "Conduit uses on-device speech recognition so you can dictate messages hands‑free. Your speech is converted to text on your device when available."
-    }
-   },
-   "releaseChannels": [
-    {
-     "track": "stable",
-     "releases": [
-      {
-       "version": "4.3.5",
-       "buildVersion": "160",
-       "date": "2026-12-21T18:14:59Z",
-       "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.5/conduit.ipa",
-       "size": 59348952,
-       "sha256": "a8572c3d2156abeb2b69ec6bb3ebd277d23bb68080a2f5c9cc8d428f968b4a58",
-       "minOSVersion": "16.0",
-       "localizedDescription": "v4.3.5 · release oficial do GitHub (espelho)\n\nHighlights\n• Inbuilt Tailscale. Conduit can run its own Tailscale node, so servers on your tailnet are reachable without the Tailscale app and without taking the phone's one VPN slot. It's off until you turn it on in Settings › Tailscale.\n• Open WebUI 0.14.1, 0.14.2 and 0.14.3 are supported. On 0.14.2 and later, a password or LDAP sign-in no longer ends after 15 minutes, and single sign-on, trusted-header and sign-in-proxy sign-ins work again through the server's own sign-in page.\n• Waiting for You. A chat stopped on an approval, a question or a form alerts you after ten seconds, on every backend that can stop for you. Hermes pushes it while Conduit is closed.\n• More from Open WebUI's push: scheduled tasks that finish or fail, calendar events while the app is closed, and replies and mentions in channel threads. These need Conduit Push 1.5.1.\n• The chat list is grouped by date, and a run of thinking, searches and tool calls folds into one group, as in Open WebUI 0.14. Charts from Open WebUI's visualization tool are drawn in the answer.\n\nInbuilt Tailscale\n• Settings › Tailscale on iOS and Android turns on an embedded tsnet node. Sign in through the browser or with an auth key, or set a Headscale server in Control server URL. The server forms gain Pick from Tailscale. (#1485)\n• Each Open WebUI server, Direct connection and Hermes connection has a Tailscale routing choice: Automatic (*.ts.net, 100.64.0.0/10 and tailnet devices go through Tailscale), Always, or Direct only. LibreChat follows Automatic. Apple's models make no connection of their own, so there is nothing to route. (#1485)\n• A server set to Always is never contacted over the ordinary network. While Tailscale isn't connected, a request to it is refused before any connection opens or its name is looked up; at launch, a request waits up to ten seconds for Tailscale first. An address saved both as Always and as Direct only counts as Always, and a host matches however it is written (short IPv4 such as 10.1, IPv6 forms, punycode). (#1862, #1887, #1888, #1891)\n• Each refusal says why: \"This server is set to always use Tailscale, and Tailscale isn't connected.\" That covers replies on every backend, sign-in, the add-server checks, and queued answers, which no longer say they're waiting for the server to be reachable. (#1874, #1875, #1910, #1914)\n• Messages and edits held for Tailscale go out when it connects, including for an account that wasn't open at the time. A read refused for Tailscale is tried again as soon as the server's setting lets it through. (#1893, #1899)\n• Sign-in pages (single sign-on, sign-in proxy, LibreChat single sign-on, the Hermes dashboard) and terminal port previews go through the node too, and wait for the Always rule at start-up and while a server is being added. (#1485, #1905)\n• Privacy. When on, the node talks only to the coordination server (Tailscale's, or your Headscale), your tailnet's devices and the relays that server lists. It is built with Tailscale's log uploads compiled out and keeps its keys in platform secure storage. The privacy policy says the same. (#1485)\n• Tailscale opened from a server address screen is the same page as in Settings. A sign-out that can't finish leaves Tailscale off, with Sign out still offered. A build made without Go still builds, and Settings › Tailscale says inbuilt Tailscale isn't included. (#1485, #1507, #1602)\n\nOpen WebUI 0.14.1 to 0.14.3\n…"
-      },
-      {
-       "version": "4.3.1",
-       "buildVersion": "155",
-       "date": "2026-11-11T07:55:42Z",
-       "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.1/conduit.ipa",
-       "size": 48367660,
-       "sha256": "c7ccbcc27dee00e57162ae34326ce5bf4a516260950b3e35d77932268c94ead5",
-       "minOSVersion": "16.0",
-       "localizedDescription": "v4.3.1 · release oficial do GitHub (espelho)\n\nHighlights\n• LibreChat (Beta) becomes Conduit's fourth backend: sign in, chat with its model specs, agents and models, and keep its history in the Chats tab.\n• Hermes 0.23 works over the Desktop Gateway, a gateway's own Webapp listener and the API server, and gets Rooms, chat pinning and hiding, Context & Usage, error cards and background-work controls.\n• Open WebUI 0.13.3 is supported, with its terminals' coding agents offered as models and a full-screen Computer viewer for a terminal's desktop and browser.\n• iOS 26 uses many more of the system's own controls, and voice and read-aloud float on Liquid Glass islands.\n\nLibreChat (Beta)\n• Add a LibreChat server from the backend chooser or the LibreChat tab in the account sheet. Sign in with email and password or LDAP, two-step verification by code or backup code, or the server's single sign-on buttons. (#943, #953)\n• Switch between LibreChat and Open WebUI accounts in Accounts. Open WebUI accounts keep their session and data while LibreChat is in use. (#945–#948)\n• LibreChat chats fill the Chats tab, stay in sync and searchable, and can be read offline. Rename, pin, archive and delete work offline and reach the server later. (#949, #952)\n• The model picker lists the server's model specs, agents and each endpoint's models under foldable sections. Send, stream, stop and regenerate. A reply keeps running while another chat is open. (#950, #954)\n• Attach files, photos and camera shots. Turn on web search, code interpreter, file search and MCP servers. Answer tool approvals and questions, and insert prompts from the LibreChat prompt library with /. (#951, #955)\n• Share links, Branch into new chat, Duplicate Chat, memories in Personalization, and the server's speech engines. (#956)\n• Controls that only feed Open WebUI requests are hidden for LibreChat models.\n\nHermes\n\nHermes 0.23\n• Desktop Gateway: approvals, clarifications, sudo and secret prompts show again on Hermes 0.22 and later. The Toolsets page and MCP reloads work on 0.23. (#959)\n• Webapp listener: chat through a gateway's own Webapp listener: create, send, stop, steer, rename, branch and switch models, plus /model, /branch and /compress. Conduit waits for a gateway that is starting up and lists its installed skills. (#960)\n• API server: approvals can be answered on 0.22.1+, and refusals say what went wrong instead of a bare HTTP error. A chat started in another Hermes app offers Continue in a Copy. Runs interrupted or held by a restart recover, and dropped run streams resume. (#961)\n• Older servers: the reasoning effort you pick now applies to API server chats. PDFs are no longer offered there, since Hermes rejects them. On the Desktop Gateway, a PDF Hermes can't render is sent as a file the agent can read, instead of failing the message. API server scheduled jobs can be edited. Chats that start with the same words keep their own sessions. (#962)\n\nChats\n• Pin, Archive and Hide Hermes chats, with a Hidden Chats page in Hermes settings. Branch from Here and Undo Last Turn. Editing or regenerating a message in a Desktop Gateway chat now continues the same server session, with its context. (#964)\n• All of a turn's questions are answered in one form, also on API server runs. Edited files show as a diff card, with paths relative to the chat's working directory. Paid tools show their price on approvals, and the agent's plan stays above the composer. (#966, #1009)\n…"
-      },
-      {
-       "version": "4.3.0",
-       "buildVersion": "154",
-       "date": "2026-11-07T16:16:13Z",
-       "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.0/conduit.ipa",
-       "size": 45894857,
-       "sha256": "ded8e7e8364dacb8a3941ce27f18912c24ada2762c7b0b3572aa51369f69bdea",
-       "minOSVersion": "16.0",
-       "localizedDescription": "v4.3.0 · release oficial do GitHub (espelho)\n\nWhat's Changed\n• Add a seekable read-aloud player for cloud and device voices by @kapily in https://github.com/cogwheel0/conduit/pull/901\n• Filter playback voices by language by @kapily in https://github.com/cogwheel0/conduit/pull/902\n• Preserve per-chat text and recording drafts across restarts by @kapily in https://github.com/cogwheel0/conduit/pull/903\n• Use native floating context menus on iOS by @kapily in https://github.com/cogwheel0/conduit/pull/904\n• Customize and reorder response actions in Chat settings by @kapily in https://github.com/cogwheel0/conduit/pull/905\n• Add an Appearance option to hide the Notes shortcut by @kapily in https://github.com/cogwheel0/conduit/pull/906\n• Tighten the gap above the chat composer by @kapily in https://github.com/cogwheel0/conduit/pull/907\n• Add haptics when pull-to-refresh triggers by @kapily in https://github.com/cogwheel0/conduit/pull/908\n• Present the iOS browser with a vertical transition by @kapily in https://github.com/cogwheel0/conduit/pull/909\n• Show connection status with details and retry by @kapily in https://github.com/cogwheel0/conduit/pull/910\n• Require share_plus 13.3.1 for the iPhone presentation fix by @kapily in https://github.com/cogwheel0/conduit/pull/911\n• Use native iOS magnifiers and text selection menus by @kapily in https://github.com/cogwheel0/conduit/pull/913\n• Keep long composer text bounded and actions visible by @kapily in https://github.com/cogwheel0/conduit/pull/915\n• Use native iOS glass buttons, menus, and loading controls by @kapily in https://github.com/cogwheel0/conduit/pull/921\n• Use native iOS selection controls in settings by @kapily in https://github.com/cogwheel0/conduit/pull/922\n• Use native iOS confirmation alerts by @kapily in https://github.com/cogwheel0/conduit/pull/923\n• Use native iOS feedback banners by @kapily in https://github.com/cogwheel0/conduit/pull/924\n• Add configurable citation backgrounds and native iOS source menus by @kapily in https://github.com/cogwheel0/conduit/pull/926\n• Fix gaps between selected iOS message lines by @kapily in https://github.com/cogwheel0/conduit/pull/932\n• Keep notes working on Open WebUI 0.12.5 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/927\n• Edit note pages and show attachments as cards on Open WebUI 0.12.5 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/928\n• Support Open WebUI 0.12.5 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/929\n• Follow up on Open WebUI 0.12.5: shared replies, model picks and notes by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/934\n• Modern UI refresh: sliding sidebar navigation by @kapily in https://github.com/cogwheel0/conduit/pull/897\n• Keep temporary chats and webhooks working on Open WebUI 0.13.0 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/936\n• Add Open WebUI 0.13 approvals, title generation, tool switch and knowledge limits by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/937\n• Show MCP Apps in chats on Open WebUI 0.13 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/938\n• Live terminal updates and in-app port previews on Open WebUI 0.13 by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/939\n• Polish the sliding sidebar's colours, open chat and haptics by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/957\n• Let iOS terminal previews through a sign-in proxy in front of Open WebUI by @cogwheel0 in https://github.com/cogwheel0/conduit/pull/958\n\n…"
-      }
-     ]
-    }
-   ]
   },
   {
    "name": "Nuvio",
@@ -541,7 +412,7 @@
   {
    "title": "Fonte do Jarvis renovada",
    "identifier": "fonte-renovada-2026-12-07",
-   "caption": "Descrições completas do Jarvis Home e do Conduit: o que cada app faz e segurança.",
+   "caption": "Descrições completas do Jarvis Home: o que o app faz e a segurança.",
    "date": "2026-12-07T23:30:00Z",
    "tintColor": "#3d66ff",
    "appID": "app.jarvis.central",
@@ -550,7 +421,7 @@
   {
    "title": "Agora é a central de apps do Jarvis",
    "identifier": "central-de-apps-2026-12-09",
-   "caption": "A fonte reúne os apps que o dono usa: Jarvis Home, Conduit e, agora, o Nuvio.",
+   "caption": "A fonte reúne os apps que o dono usa: Jarvis Home e, agora, o Nuvio.",
    "date": "2026-12-09T12:00:00Z",
    "tintColor": "#3d66ff",
    "appID": "com.nuvio.media",
@@ -559,7 +430,7 @@
   {
    "title": "Betas do Nuvio e espelhos completos",
    "identifier": "betas-espelhos-2026-12-11",
-   "caption": "Conduit e Nuvio agora espelham os repositórios oficiais, com notas, permissões e capturas. Betas: Ajustes → Beta Testing → Beta Updates.",
+   "caption": "O Nuvio agora espelha o repositório oficial, com notas, permissões e capturas. Betas: Ajustes → Beta Testing → Beta Updates.",
    "date": "2026-12-11T15:00:00Z",
    "tintColor": "#1E88E5",
    "appID": "com.nuvio.media",
