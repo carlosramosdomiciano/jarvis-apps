@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.242",
+     "buildVersion": "242",
+     "date": "2026-12-22T09:21:54-04:00",
+     "localizedDescription": "OpenCode: caixa de digitação em vidro (modelo, microfone e enviar), modelo já na nova conversa e contexto no topo",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.242/Jarvis-1.0.242.ipa",
+     "size": 7508836,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.241",
      "buildVersion": "241",
      "date": "2026-12-22T08:21:21-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "OpenCode: mesma busca (lupa) na lista e na conversa; setas de volta ao canto direito",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.238/Jarvis-1.0.238.ipa",
      "size": 7375140,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.237",
-     "buildVersion": "237",
-     "date": "2026-12-21T21:20:58-04:00",
-     "localizedDescription": "OpenCode: título no centro e lupa ao lado do menu na lista de conversas",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.237/Jarvis-1.0.237.ipa",
-     "size": 7358996,
      "minOSVersion": "26.0"
     }
    ],
