@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.20",
+     "buildVersion": "284",
+     "date": "2026-12-23T19:05:20-04:00",
+     "localizedDescription": "Selo do alto por tela: Offline quando o serviço que a tela mostra está fora, mesmo com a Central no ar",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.20/Jarvis-1.1.20.ipa",
+     "size": 8113588,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.19",
      "buildVersion": "283",
      "date": "2026-12-23T18:53:05-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Títulos: o grande encolhe com a rolagem até o lugar do pequeno, em todas as telas",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.16/Jarvis-1.1.16.ipa",
      "size": 7262260,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.15",
-     "buildVersion": "279",
-     "date": "2026-12-23T18:18:36-04:00",
-     "localizedDescription": "Acessos: a FreeLLM abre direto nas chaves dentro do app; sai o OpenChamber",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.15/Jarvis-1.1.15.ipa",
-     "size": 7210932,
      "minOSVersion": "26.0"
     }
    ],
