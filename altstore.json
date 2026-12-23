@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.10",
+     "buildVersion": "274",
+     "date": "2026-12-23T16:11:11-04:00",
+     "localizedDescription": "Arquivos: segurar uma pasta fixa na tela inicial, em Fixados",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.10/Jarvis-1.1.10.ipa",
+     "size": 7062772,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.9",
      "buildVersion": "273",
      "date": "2026-12-23T16:00:11-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Clima: lua no lugar do sol nas horas e no cartão quando é noite",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.6/Jarvis-1.1.6.ipa",
      "size": 6894803,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.5",
-     "buildVersion": "269",
-     "date": "2026-12-23T10:32:03-04:00",
-     "localizedDescription": "Puxar para atualizar com indicador próprio: sem o vão preto que ficava no topo",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.5/Jarvis-1.1.5.ipa",
-     "size": 6894786,
      "minOSVersion": "26.0"
     }
    ],
