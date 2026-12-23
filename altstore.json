@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.18",
+     "buildVersion": "282",
+     "date": "2026-12-23T18:46:38-04:00",
+     "localizedDescription": "Energia: abre na Usina Solar, cartão da usina com clima do sítio e animação, gráfico de gasto e consumo das faturas, PDF pelo + da barra e unidades ativas e encerradas",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.18/Jarvis-1.1.18.ipa",
+     "size": 7846645,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.17",
      "buildVersion": "281",
      "date": "2026-12-23T18:35:24-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Controles da TV e do ar: toque de vidro em todos os botões, arrastar o nome troca de aparelho, altura da aleta, teclado só com campo aberto e sugestões",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.14/Jarvis-1.1.14.ipa",
      "size": 7193155,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.13",
-     "buildVersion": "277",
-     "date": "2026-12-23T17:32:47-04:00",
-     "localizedDescription": "Internet: ícone e texto seguem a ligação do servidor (cabo ou Wi-Fi), com aviso de cabo lento",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.13/Jarvis-1.1.13.ipa",
-     "size": 7113301,
      "minOSVersion": "26.0"
     }
    ],
