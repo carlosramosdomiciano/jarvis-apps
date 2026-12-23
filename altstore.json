@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.16",
+     "buildVersion": "280",
+     "date": "2026-12-23T18:29:28-04:00",
+     "localizedDescription": "Títulos: o grande encolhe com a rolagem até o lugar do pequeno, em todas as telas",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.16/Jarvis-1.1.16.ipa",
+     "size": 7262260,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.15",
      "buildVersion": "279",
      "date": "2026-12-23T18:18:36-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Portão: Ao vivo só quando a leitura chega até o motor; diz qual trecho caiu",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.12/Jarvis-1.1.12.ipa",
      "size": 7096866,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.11",
-     "buildVersion": "275",
-     "date": "2026-12-23T17:04:24-04:00",
-     "localizedDescription": "Atualização do app: aviso de versão nova e toque que abre a SideStore no LiveContainer",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.11/Jarvis-1.1.11.ipa",
-     "size": 7080388,
      "minOSVersion": "26.0"
     }
    ],
