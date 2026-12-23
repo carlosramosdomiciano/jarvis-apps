@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.2",
+     "buildVersion": "266",
+     "date": "2026-12-23T09:13:53-04:00",
+     "localizedDescription": "Histórico completo: Registro e Portão buscam no banco da Central e modelos usados em cada dia",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.2/Jarvis-1.1.2.ipa",
+     "size": 6809154,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.1",
      "buildVersion": "265",
      "date": "2026-12-23T07:57:11-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Usina Solar: gráfico começa no primeiro dado do histórico; falha de leitura continua visível, em cinza",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.262/Jarvis-1.0.262.ipa",
      "size": 8082643,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.261",
-     "buildVersion": "261",
-     "date": "2026-12-22T23:14:06-04:00",
-     "localizedDescription": "OpenCode: caixa com 2 a 10 linhas, pasta na linha dos botões e editor em tela cheia",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.261/Jarvis-1.0.261.ipa",
-     "size": 8082644,
      "minOSVersion": "26.0"
     }
    ],
