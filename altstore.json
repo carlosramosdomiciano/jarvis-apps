@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.263",
+     "buildVersion": "263",
+     "date": "2026-12-23T07:00:46-04:00",
+     "localizedDescription": "Visual Preto: paleta única, telas padronizadas, gráficos no modelo da Usina Solar e regra do visual",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.263/Jarvis-1.0.263.ipa",
+     "size": 8111060,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.262",
      "buildVersion": "262",
      "date": "2026-12-22T23:57:04-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Energia: Eletricidade junta na Usina Solar (energia por hora e pico); escala vertical sempre na beirada",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.259/Jarvis-1.0.259.ipa",
      "size": 8065779,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.258",
-     "buildVersion": "258",
-     "date": "2026-12-22T22:52:58-04:00",
-     "localizedDescription": "OpenCode: tela presa ao fim acompanha a resposta, setas lado a lado e caixa junto ao rodapé",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.258/Jarvis-1.0.258.ipa",
-     "size": 8099444,
      "minOSVersion": "26.0"
     }
    ],
