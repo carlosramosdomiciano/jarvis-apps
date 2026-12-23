@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.262",
+     "buildVersion": "262",
+     "date": "2026-12-22T23:57:04-04:00",
+     "localizedDescription": "Usina Solar: gráfico começa no primeiro dado do histórico; falha de leitura continua visível, em cinza",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.262/Jarvis-1.0.262.ipa",
+     "size": 8082643,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.261",
      "buildVersion": "261",
      "date": "2026-12-22T23:14:06-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "OpenCode: tela presa ao fim acompanha a resposta, setas lado a lado e caixa junto ao rodapé",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.258/Jarvis-1.0.258.ipa",
      "size": 8099444,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.257",
-     "buildVersion": "257",
-     "date": "2026-12-22T22:34:44-04:00",
-     "localizedDescription": "Energia solar: calendário, marca no gráfico e escalas; Serviços: descartar alertas; ícone do Claude no Resumo",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.257/Jarvis-1.0.257.ipa",
-     "size": 8082660,
      "minOSVersion": "26.0"
     }
    ],
