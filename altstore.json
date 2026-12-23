@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.257",
+     "buildVersion": "257",
+     "date": "2026-12-22T22:34:44-04:00",
+     "localizedDescription": "Energia solar: calendário, marca no gráfico e escalas; Serviços: descartar alertas; ícone do Claude no Resumo",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.257/Jarvis-1.0.257.ipa",
+     "size": 8082660,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.256",
      "buildVersion": "256",
      "date": "2026-12-22T21:53:01-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "OpenCode: pop-up dos modos com ponto verde, vermelho ou cinza em cada modelo",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.253/Jarvis-1.0.253.ipa",
      "size": 7742213,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.252",
-     "buildVersion": "252",
-     "date": "2026-12-22T12:11:15-04:00",
-     "localizedDescription": "IA: seletor OpenCode | Claude Code com os ícones do alto; FreeLLM só nas chaves",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.252/Jarvis-1.0.252.ipa",
-     "size": 7743716,
      "minOSVersion": "26.0"
     }
    ],
