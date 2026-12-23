@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.17",
+     "buildVersion": "281",
+     "date": "2026-12-23T18:35:24-04:00",
+     "localizedDescription": "Clima no desenho do app Tempo, com segunda tela por cartão; Mídia diz quais TVs estão ligadas",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.17/Jarvis-1.1.17.ipa",
+     "size": 7563220,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.16",
      "buildVersion": "280",
      "date": "2026-12-23T18:29:28-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Internet: ícone e texto seguem a ligação do servidor (cabo ou Wi-Fi), com aviso de cabo lento",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.13/Jarvis-1.1.13.ipa",
      "size": 7113301,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.12",
-     "buildVersion": "276",
-     "date": "2026-12-23T17:17:51-04:00",
-     "localizedDescription": "Portão: Ao vivo só quando a leitura chega até o motor; diz qual trecho caiu",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.12/Jarvis-1.1.12.ipa",
-     "size": 7096866,
      "minOSVersion": "26.0"
     }
    ],
