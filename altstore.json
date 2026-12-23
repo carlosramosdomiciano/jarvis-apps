@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.12",
+     "buildVersion": "276",
+     "date": "2026-12-23T17:17:51-04:00",
+     "localizedDescription": "Portão: Ao vivo só quando a leitura chega até o motor; diz qual trecho caiu",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.12/Jarvis-1.1.12.ipa",
+     "size": 7096866,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.11",
      "buildVersion": "275",
      "date": "2026-12-23T17:04:24-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "TV e ar: Ligado/Desligado por escrito, botão de energia de uma cor só e andamento até o aparelho confirmar",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.8/Jarvis-1.1.8.ipa",
      "size": 7028403,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.7",
-     "buildVersion": "271",
-     "date": "2026-12-23T11:56:52-04:00",
-     "localizedDescription": "Ar-condicionado no jeito do controle da TV; gráfico de uso de IA sem o texto de ajuda",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.7/Jarvis-1.1.7.ipa",
-     "size": 7011716,
      "minOSVersion": "26.0"
     }
    ],
