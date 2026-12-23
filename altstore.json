@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.9",
+     "buildVersion": "273",
+     "date": "2026-12-23T16:00:11-04:00",
+     "localizedDescription": "OpenCode: tela cheia com os mesmos botões da caixa (modelo, pasta, plano, enviar ou parar)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.9/Jarvis-1.1.9.ipa",
+     "size": 7028419,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.8",
      "buildVersion": "272",
      "date": "2026-12-23T12:14:42-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Puxar para atualizar com indicador próprio: sem o vão preto que ficava no topo",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.5/Jarvis-1.1.5.ipa",
      "size": 6894786,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.4",
-     "buildVersion": "268",
-     "date": "2026-12-23T10:15:38-04:00",
-     "localizedDescription": "Puxar para atualizar: a tela só recolhe depois que o dedo solta",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.4/Jarvis-1.1.4.ipa",
-     "size": 6893874,
      "minOSVersion": "26.0"
     }
    ],
