@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.8",
+     "buildVersion": "272",
+     "date": "2026-12-23T12:14:42-04:00",
+     "localizedDescription": "TV e ar: Ligado/Desligado por escrito, botão de energia de uma cor só e andamento até o aparelho confirmar",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.8/Jarvis-1.1.8.ipa",
+     "size": 7028403,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.7",
      "buildVersion": "271",
      "date": "2026-12-23T11:56:52-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Puxar para atualizar: a tela só recolhe depois que o dedo solta",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.4/Jarvis-1.1.4.ipa",
      "size": 6893874,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.3",
-     "buildVersion": "267",
-     "date": "2026-12-23T09:20:19-04:00",
-     "localizedDescription": "Tela de Backup: leitura da data do dia",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.3/Jarvis-1.1.3.ipa",
-     "size": 6876931,
      "minOSVersion": "26.0"
     }
    ],
