@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.19",
+     "buildVersion": "283",
+     "date": "2026-12-23T18:53:05-04:00",
+     "localizedDescription": "IA: tela única Provedores, com portal de cada um; Modelos do dia e Classificação em telas próprias, com gráficos",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.19/Jarvis-1.1.19.ipa",
+     "size": 8097013,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.18",
      "buildVersion": "282",
      "date": "2026-12-23T18:46:38-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Acessos: a FreeLLM abre direto nas chaves dentro do app; sai o OpenChamber",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.15/Jarvis-1.1.15.ipa",
      "size": 7210932,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.14",
-     "buildVersion": "278",
-     "date": "2026-12-23T17:57:00-04:00",
-     "localizedDescription": "Controles da TV e do ar: toque de vidro em todos os botões, arrastar o nome troca de aparelho, altura da aleta, teclado só com campo aberto e sugestões",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.14/Jarvis-1.1.14.ipa",
-     "size": 7193155,
      "minOSVersion": "26.0"
     }
    ],
