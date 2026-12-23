@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.13",
+     "buildVersion": "277",
+     "date": "2026-12-23T17:32:47-04:00",
+     "localizedDescription": "Internet: ícone e texto seguem a ligação do servidor (cabo ou Wi-Fi), com aviso de cabo lento",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.13/Jarvis-1.1.13.ipa",
+     "size": 7113301,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.12",
      "buildVersion": "276",
      "date": "2026-12-23T17:17:51-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "OpenCode: tela cheia com os mesmos botões da caixa (modelo, pasta, plano, enviar ou parar)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.9/Jarvis-1.1.9.ipa",
      "size": 7028419,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.8",
-     "buildVersion": "272",
-     "date": "2026-12-23T12:14:42-04:00",
-     "localizedDescription": "TV e ar: Ligado/Desligado por escrito, botão de energia de uma cor só e andamento até o aparelho confirmar",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.8/Jarvis-1.1.8.ipa",
-     "size": 7028403,
      "minOSVersion": "26.0"
     }
    ],
