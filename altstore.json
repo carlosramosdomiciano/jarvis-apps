@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.259",
+     "buildVersion": "259",
+     "date": "2026-12-22T22:59:31-04:00",
+     "localizedDescription": "Energia: Eletricidade junta na Usina Solar (energia por hora e pico); escala vertical sempre na beirada",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.259/Jarvis-1.0.259.ipa",
+     "size": 8065779,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.258",
      "buildVersion": "258",
      "date": "2026-12-22T22:52:58-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Correções da auditoria de 22/12: usina solar, portão, OpenCode, avisos de leitura e limpeza",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.255/Jarvis-1.0.255.ipa",
      "size": 7860916,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.254",
-     "buildVersion": "254",
-     "date": "2026-12-22T16:45:13-04:00",
-     "localizedDescription": "OpenCode: cartão de tarefas em vidro tingido, sem misturar com o fundo",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.254/Jarvis-1.0.254.ipa",
-     "size": 7759668,
      "minOSVersion": "26.0"
     }
    ],
