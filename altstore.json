@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.0",
+     "buildVersion": "264",
+     "date": "2026-12-23T07:21:30-04:00",
+     "localizedDescription": "ipa.yml: comentário da versão",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.0/Jarvis-1.1.0.ipa",
+     "size": 6643619,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.263",
      "buildVersion": "263",
      "date": "2026-12-23T07:00:46-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Avisos de segurança do servidor com título próprio",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.260/Jarvis-1.0.260.ipa",
      "size": 8065780,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.259",
-     "buildVersion": "259",
-     "date": "2026-12-22T22:59:31-04:00",
-     "localizedDescription": "Energia: Eletricidade junta na Usina Solar (energia por hora e pico); escala vertical sempre na beirada",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.259/Jarvis-1.0.259.ipa",
-     "size": 8065779,
      "minOSVersion": "26.0"
     }
    ],
