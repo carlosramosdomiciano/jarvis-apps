@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.256",
+     "buildVersion": "256",
+     "date": "2026-12-22T21:53:01-04:00",
+     "localizedDescription": "OpenCode: projeto por conversa, recado na hora ou no fim, voltar/restaurar, modo plano e status com motivo",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.256/Jarvis-1.0.256.ipa",
+     "size": 7995252,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.255",
      "buildVersion": "255",
      "date": "2026-12-22T21:04:02-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "IA: seletor OpenCode | Claude Code com os ícones do alto; FreeLLM só nas chaves",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.252/Jarvis-1.0.252.ipa",
      "size": 7743716,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.251",
-     "buildVersion": "251",
-     "date": "2026-12-22T12:06:07-04:00",
-     "localizedDescription": "Retira o modelo local: cartões, textos, GPU e reserva local saem do app",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.251/Jarvis-1.0.251.ipa",
-     "size": 7743508,
      "minOSVersion": "26.0"
     }
    ],
