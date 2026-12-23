@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.5",
+     "buildVersion": "269",
+     "date": "2026-12-23T10:32:03-04:00",
+     "localizedDescription": "Puxar para atualizar com indicador próprio: sem o vão preto que ficava no topo",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.5/Jarvis-1.1.5.ipa",
+     "size": 6894786,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.4",
      "buildVersion": "268",
      "date": "2026-12-23T10:15:38-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Histórico: Registro completo e Portão que se atualiza sozinho",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.1/Jarvis-1.1.1.ipa",
      "size": 6775265,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.0",
-     "buildVersion": "264",
-     "date": "2026-12-23T07:21:30-04:00",
-     "localizedDescription": "ipa.yml: comentário da versão",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.0/Jarvis-1.1.0.ipa",
-     "size": 6643619,
      "minOSVersion": "26.0"
     }
    ],
