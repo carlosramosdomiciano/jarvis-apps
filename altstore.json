@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.11",
+     "buildVersion": "275",
+     "date": "2026-12-23T17:04:24-04:00",
+     "localizedDescription": "Atualização do app: aviso de versão nova e toque que abre a SideStore no LiveContainer",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.11/Jarvis-1.1.11.ipa",
+     "size": 7080388,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.10",
      "buildVersion": "274",
      "date": "2026-12-23T16:11:11-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Ar-condicionado no jeito do controle da TV; gráfico de uso de IA sem o texto de ajuda",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.7/Jarvis-1.1.7.ipa",
      "size": 7011716,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.6",
-     "buildVersion": "270",
-     "date": "2026-12-23T11:47:39-04:00",
-     "localizedDescription": "Clima: lua no lugar do sol nas horas e no cartão quando é noite",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.6/Jarvis-1.1.6.ipa",
-     "size": 6894803,
      "minOSVersion": "26.0"
     }
    ],
