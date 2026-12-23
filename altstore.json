@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.0.260",
+     "buildVersion": "260",
+     "date": "2026-12-22T23:10:54-04:00",
+     "localizedDescription": "Avisos de segurança do servidor com título próprio",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.260/Jarvis-1.0.260.ipa",
+     "size": 8065780,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.259",
      "buildVersion": "259",
      "date": "2026-12-22T22:59:31-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "OpenCode: projeto por conversa, recado na hora ou no fim, voltar/restaurar, modo plano e status com motivo",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.256/Jarvis-1.0.256.ipa",
      "size": 7995252,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.255",
-     "buildVersion": "255",
-     "date": "2026-12-22T21:04:02-04:00",
-     "localizedDescription": "Correções da auditoria de 22/12: usina solar, portão, OpenCode, avisos de leitura e limpeza",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.0.255/Jarvis-1.0.255.ipa",
-     "size": 7860916,
      "minOSVersion": "26.0"
     }
    ],
