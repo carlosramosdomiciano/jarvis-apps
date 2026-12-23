@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.14",
+     "buildVersion": "278",
+     "date": "2026-12-23T17:57:00-04:00",
+     "localizedDescription": "Controles da TV e do ar: toque de vidro em todos os botões, arrastar o nome troca de aparelho, altura da aleta, teclado só com campo aberto e sugestões",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.14/Jarvis-1.1.14.ipa",
+     "size": 7193155,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.13",
      "buildVersion": "277",
      "date": "2026-12-23T17:32:47-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Arquivos: segurar uma pasta fixa na tela inicial, em Fixados",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.10/Jarvis-1.1.10.ipa",
      "size": 7062772,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.9",
-     "buildVersion": "273",
-     "date": "2026-12-23T16:00:11-04:00",
-     "localizedDescription": "OpenCode: tela cheia com os mesmos botões da caixa (modelo, pasta, plano, enviar ou parar)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.9/Jarvis-1.1.9.ipa",
-     "size": 7028419,
      "minOSVersion": "26.0"
     }
    ],
