@@ -5,7 +5,7 @@
  "description": "Os apps que eu uso no iPhone e no iPad, numa fonte só: dois feitos em casa e dois de código aberto.\n\nFEITOS EM CASA\n• Jarvis Home: controla a casa e acompanha o servidor. Só funciona em aparelhos autorizados.\n• YouTube da Alice: vídeos escolhidos pela família, guardados no aparelho, sem anúncios.\n\nDE OUTROS AUTORES\n• Nuvio: filmes e séries das suas próprias fontes, numa biblioteca só.\n• LocalDevVPN: deixa o SideStore instalar e renovar apps sem computador.\nEstes dois são baixados direto do GitHub dos autores. Nada é hospedado nem alterado aqui.\n\nATUALIZAÇÕES\nA fonte confere versões novas a cada 10 minutos. As versões beta ficam separadas: para receber, ligue Ajustes do SideStore → Beta Testing → Beta Updates (vale para todos os apps).\n\nPERMISSÕES\nA página de cada app lista o que ele pede ao iPhone e por quê, lido do próprio arquivo de instalação.\n\nCONTA APPLE GRATUITA\nCabem 3 apps por vez, contando o SideStore, e cada assinatura vale 7 dias. Para caber mais, o Nuvio pode rodar dentro do LiveContainer. Instale o Jarvis Home fora dele, senão os avisos em segundo plano não chegam.",
  "website": "https://github.com/carlosramosdomiciano/jarvis-apps",
  "sourceURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/altstore.json",
- "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icon.png",
+ "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icon.png?v=febdad8045",
  "tintColor": "#3d66ff",
  "apps": [
   {
@@ -14,7 +14,7 @@
    "developerName": "Jarvis · feito em casa",
    "subtitle": "Portão, TV, ar, energia e servidor num app só",
    "localizedDescription": "A casa e o servidor na palma da mão: abrir o portão, ligar o ar, ver quanto a usina solar está gerando e saber se está tudo funcionando.\n\nCASA\n• Portão: abertura total, parcial e fechar, com o estado ao vivo\n• TV e ar-condicionado: controle completo, com teclado para a TV\n• Clima de casa e de onde você está, com previsão de 7 dias\n\nENERGIA E INTERNET\n• Usina solar: potência agora, produção por dia, mês e ano, e o que o clima explica\n• Faturas de energia: gasto, consumo e créditos\n• Internet: velocidade, tempo de resposta e quedas\n\nSERVIDOR\n• Resumo com a situação geral e o que precisa de atenção\n• Desempenho: processador, memória, temperatura, disco e rede, com histórico\n• Serviços, registro do que mudou, backup, arquivos e atalhos\n\nINTELIGÊNCIA ARTIFICIAL\n• Uso do Claude Code e do OpenCode, com limites e modelos\n• Conversa com o OpenCode dentro do app, por texto ou voz\n\nFORA DO APP\n• Widget com atalhos, botões na Central de Controle, botão de Ação e Siri\n• Avisos quando algo falha\n\nPERMISSÕES\n• Face ID: confirma que é você antes de ações sensíveis, como abrir o portão ou reiniciar algo.\n• Rede local: o Jarvis Home fala direto com o servidor Jarvis na sua rede de casa, sem precisar da VPN.\n• Localização, só com o app aberto: usa onde você está para mostrar o tempo do seu lugar. A localização não é guardada.\n• Microfone: usa o microfone para ditar mensagens ao OpenCode.\n• Reconhecimento de fala: transforma a sua fala em texto na conversa do OpenCode, no aparelho.\n• Notificações: avisa quando algo falha\n• Atualização em segundo plano: confere a situação com o app fechado\nDá para desligar qualquer uma nos Ajustes do iPhone: só o recurso ligado a ela deixa de funcionar.\n\nSEGURANÇA E PRIVACIDADE\n• Só entra aparelho autorizado, com certificado próprio ou pela VPN Tailscale\n• Ações sensíveis, como mexer no portão, pedem Face ID\n• Sem anúncios e sem rastreamento: os dados da casa vêm do servidor da casa\n• Nenhuma senha ou chave vai dentro do arquivo de instalação\n\nPARA INSTALAR\n• iPhone com iOS 26 ou iPad com iPadOS 26, ou mais novo\n• Ao instalar, escolha manter as extensões: sem elas, o widget e os botões não aparecem\n\nAs capturas usam dados fictícios.",
-   "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icon.png",
+   "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icon.png?v=febdad8045",
    "tintColor": "#3d66ff",
    "category": "utilities",
    "screenshots": [
@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.43",
+     "buildVersion": "307",
+     "date": "2026-12-24T08:54:40-04:00",
+     "localizedDescription": "Backup: mostra a cópia mais antiga (entre ela e hoje há dias sem cópia)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.43/Jarvis-1.1.43.ipa",
+     "size": 8656163,
+     "minOSVersion": "26.0",
+     "sha256": "e3b0c1d8849bd68efe27ea430dddf26bf2a6f76d078b7b8bf05fad0c33a5e0ef"
+    },
+    {
      "version": "1.1.42",
      "buildVersion": "306",
      "date": "2026-12-24T08:43:52-04:00",
@@ -99,16 +109,6 @@
      "size": 8638738,
      "minOSVersion": "26.0",
      "sha256": "74d605b842bbc4640d94b517fbe1a314109470f945de1a9afeece312b3521ad8"
-    },
-    {
-     "version": "1.1.38",
-     "buildVersion": "302",
-     "date": "2026-12-24T07:59:20-04:00",
-     "localizedDescription": "Desempenho: vídeo integrado em Sistema e grupo próprio para a GPU NVIDIA",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.38/Jarvis-1.1.38.ipa",
-     "size": 8638738,
-     "minOSVersion": "26.0",
-     "sha256": "7490424bcfdcb3a7943bc7912efdfc593b77e614c913f870a8e9882fa6d51936"
     }
    ],
    "appPermissions": {
