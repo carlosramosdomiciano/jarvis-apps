@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.24",
+     "buildVersion": "288",
+     "date": "2026-12-23T20:36:13-04:00",
+     "localizedDescription": "Controles: anel do OK com a espessura das setas; arrastar o nome divide o caminho até o meio da tela entre os aparelhos",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.24/Jarvis-1.1.24.ipa",
+     "size": 8135204,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.23",
      "buildVersion": "287",
      "date": "2026-12-23T20:28:34-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Selo do alto por tela: Offline quando o serviço que a tela mostra está fora, mesmo com a Central no ar",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.20/Jarvis-1.1.20.ipa",
      "size": 8113588,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.19",
-     "buildVersion": "283",
-     "date": "2026-12-23T18:53:05-04:00",
-     "localizedDescription": "IA: tela única Provedores, com portal de cada um; Modelos do dia e Classificação em telas próprias, com gráficos",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.19/Jarvis-1.1.19.ipa",
-     "size": 8097013,
      "minOSVersion": "26.0"
     }
    ],
