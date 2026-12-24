@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.22",
+     "buildVersion": "286",
+     "date": "2026-12-23T20:22:53-04:00",
+     "localizedDescription": "Clima: grau ao lado da temperatura, sem encostar no número",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.22/Jarvis-1.1.22.ipa",
+     "size": 8116948,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.21",
      "buildVersion": "285",
      "date": "2026-12-23T20:11:43-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Energia: abre na Usina Solar, cartão da usina com clima do sítio e animação, gráfico de gasto e consumo das faturas, PDF pelo + da barra e unidades ativas e encerradas",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.18/Jarvis-1.1.18.ipa",
      "size": 7846645,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.17",
-     "buildVersion": "281",
-     "date": "2026-12-23T18:35:24-04:00",
-     "localizedDescription": "Clima no desenho do app Tempo, com segunda tela por cartão; Mídia diz quais TVs estão ligadas",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.17/Jarvis-1.1.17.ipa",
-     "size": 7563220,
      "minOSVersion": "26.0"
     }
    ],
