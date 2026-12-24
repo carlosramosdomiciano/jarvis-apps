@@ -376,15 +376,25 @@
   {
    "name": "YouTube da Alice",
    "bundleIdentifier": "app.alice.videos",
-   "developerName": "Jarvis · app da Alice",
-   "subtitle": "Player de vídeos da Alice, offline e sem conta",
-   "localizedDescription": "Um player de vídeo para a Alice, feito pela família: só toca os arquivos que estão no próprio aparelho.\n\nCOMO FUNCIONA\n• Os vídeos entram pelo app Arquivos: cada pasta dentro de \"Vídeos\" é um canal e o nome do arquivo vira o título.\n• A tela inicial mostra os vídeos em cartões grandes, com botões no alto para escolher o canal, e tem busca por nome.\n• O player é em tela cheia; um toque mostra os controles e outros vídeos, outro toque volta. Retoma do ponto onde parou. Os vídeos trocados no servidor saem também do aparelho.\n\nMODO CRIANÇA\nLigado por padrão: a Alice vê Início e Buscar. A aba Configurações aparece, mas pede uma conta do dia antes de abrir os ajustes.\n\nPRIVACIDADE\nNada sai do aparelho: sem conta, sem internet, sem analytics. O app só lê os arquivos de vídeo que estão no iPhone ou no iPad.\n\nRequer iOS 26 ou iPadOS 26.",
+   "developerName": "Jarvis · feito em casa",
+   "subtitle": "Vídeos escolhidos pela família, sem anúncios",
+   "localizedDescription": "Os vídeos da Alice num lugar só, escolhidos pela família: sem anúncios, sem comentários e sem sugestões de fora.\n\nO QUE FAZ\n• Início com cartões grandes e um botão para cada canal\n• Player em tela cheia, em pé ou deitado, que continua de onde parou\n• Ao terminar, toca o próximo vídeo da fila\n• Busca por nome, escrevendo ou falando\n• Funciona sem internet: os vídeos ficam guardados no aparelho\n\nDE ONDE VÊM OS VÍDEOS\n• Do servidor da casa, que manda os canais escolhidos e troca os vídeos de tempos em tempos\n• Ou do app Arquivos: cada pasta dentro de \"Vídeos\" vira um canal\n\nPARA OS PAIS\n• As Configurações ficam atrás de uma conta de somar, que muda todo dia\n• O primeiro acesso ao servidor pede um convite de uso único, criado no Jarvis Home\n\nPERMISSÕES\n• Microfone: para você falar o nome do vídeo na busca. O áudio não sai do aparelho.\n• Reconhecimento de fala: para transformar a fala em texto na busca, no próprio aparelho.\n• Rede local: baixa os vídeos do servidor de casa pelo Wi-Fi.\n• Arquivos: a pasta de vídeos do app aparece no app Arquivos, para a família pôr e tirar vídeos.\nMicrofone e fala só servem para a busca por voz. Sem eles, dá para escrever.\n\nPRIVACIDADE\n• Sem conta, sem anúncios e sem rastreamento\n• O app só conversa com o servidor da casa\n\nPARA INSTALAR\n• iPhone com iOS 26 ou iPad com iPadOS 26, ou mais novo\n\nApp da família, sem ligação com o YouTube ou o Google. As capturas usam desenhos de exemplo.",
    "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icone-youtube-da-alice-512.png",
    "screenshots": [
     {
-     "imageURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/screenshots/youtube-da-alice-inicio.png",
-     "width": 1186,
-     "height": 2576
+     "imageURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/screenshots/youtube-da-alice-1-inicio.png",
+     "width": 1320,
+     "height": 2868
+    },
+    {
+     "imageURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/screenshots/youtube-da-alice-2-player.png",
+     "width": 1320,
+     "height": 2868
+    },
+    {
+     "imageURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/screenshots/youtube-da-alice-3-busca.png",
+     "width": 1320,
+     "height": 2868
     }
    ],
    "tintColor": "#fa6ea0",
