@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.58",
+     "buildVersion": "322",
+     "date": "2026-12-24T19:20:01-04:00",
+     "localizedDescription": "Acessos: um botão só copia o link de pareamento e abre a versão web do OpenCode já conectada",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.58/Jarvis-1.1.58.ipa",
+     "size": 8893586,
+     "minOSVersion": "26.0",
+     "sha256": "181b2d4e32b5b52ae0d68f8632602bde041e6d603428c9a0e8381634e20cbbe6"
+    },
+    {
      "version": "1.1.57",
      "buildVersion": "321",
      "date": "2026-12-24T16:47:00-04:00",
@@ -99,16 +109,6 @@
      "size": 8794177,
      "minOSVersion": "26.0",
      "sha256": "8d7f077ab283bce8db441df1e6e7dbf86fe319e7394b303491fcb8cba90a0f6e"
-    },
-    {
-     "version": "1.1.53",
-     "buildVersion": "317",
-     "date": "2026-12-24T14:44:58-04:00",
-     "localizedDescription": "Controles: o arrasto do tipo só troca a tela ao soltar, e o aviso de volume do iPhone não aparece mais na troca",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.53/Jarvis-1.1.53.ipa",
-     "size": 8776387,
-     "minOSVersion": "26.0",
-     "sha256": "c0471b2bfef1bb1bc3df59f669790394b5a472cf174dfbc96a31b19708434384"
     }
    ],
    "appPermissions": {
