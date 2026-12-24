@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.30",
+     "buildVersion": "294",
+     "date": "2026-12-23T21:41:12-04:00",
+     "localizedDescription": "Cartão de clima: um só para a Casa e a Usina Solar, com trava contra cópias",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.30/Jarvis-1.1.30.ipa",
+     "size": 8304405,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.29",
      "buildVersion": "293",
      "date": "2026-12-23T21:27:15-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Usina Solar: análise da produção pelo clima do lugar, com médias por céu e por mês",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.26/Jarvis-1.1.26.ipa",
      "size": 8270708,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.25",
-     "buildVersion": "289",
-     "date": "2026-12-23T20:48:47-04:00",
-     "localizedDescription": "Clima: um cartão só para a Casa e a Usina, que desliza entre a casa e onde você está; CEP dos dois lugares em Ajustes",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.25/Jarvis-1.1.25.ipa",
-     "size": 8187348,
      "minOSVersion": "26.0"
     }
    ],
