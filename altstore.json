@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.55",
+     "buildVersion": "319",
+     "date": "2026-12-24T15:21:05-04:00",
+     "localizedDescription": "Usina Solar: corrige a compilação dos alertas (import que faltava)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.55/Jarvis-1.1.55.ipa",
+     "size": 8877106,
+     "minOSVersion": "26.0",
+     "sha256": "f8a41fcec55590fc533d16cc826b523c3194795e35b5d5201710827d74ef66d4"
+    },
+    {
      "version": "1.1.54",
      "buildVersion": "318",
      "date": "2026-12-24T15:01:16-04:00",
@@ -99,16 +109,6 @@
      "size": 8758658,
      "minOSVersion": "26.0",
      "sha256": "8d35a423a4691f3668f0b67ffe313ac952f7a536f0fef2ce66142cbee0210dc6"
-    },
-    {
-     "version": "1.1.50",
-     "buildVersion": "314",
-     "date": "2026-12-24T10:52:22-04:00",
-     "localizedDescription": "Voltar deslizando da esquerda em todas as folhas e telas cheias, menos nos controles",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.50/Jarvis-1.1.50.ipa",
-     "size": 8758674,
-     "minOSVersion": "26.0",
-     "sha256": "67ace6deaf9459f9f6872196222b8c45682723171c97ecc77ed0a49fa7cf9442"
     }
    ],
    "appPermissions": {
