@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.37",
+     "buildVersion": "301",
+     "date": "2026-12-24T07:52:00-04:00",
+     "localizedDescription": "Internet: seletor Fibra | Starlink; a Beta sai do menu Mais",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.37/Jarvis-1.1.37.ipa",
+     "size": 8638738,
+     "minOSVersion": "26.0",
+     "sha256": "1b127b7874675298270c306c861f3a4091991568caf3df6505934336798c9c8a"
+    },
+    {
      "version": "1.1.36",
      "buildVersion": "300",
      "date": "2026-12-24T04:24:37-04:00",
@@ -95,15 +105,6 @@
      "localizedDescription": "Análise da produção: hoje abre com a expectativa; o previsto de manhã aparece ao lado do resultado",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.33/Jarvis-1.1.33.ipa",
      "size": 8387973,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.32",
-     "buildVersion": "296",
-     "date": "2026-12-23T22:48:17-04:00",
-     "localizedDescription": "Análise da produção: mês do título e fim da comparação ao cair no mesmo período",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.32/Jarvis-1.1.32.ipa",
-     "size": 8387972,
      "minOSVersion": "26.0"
     }
    ],
