@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.35",
+     "buildVersion": "299",
+     "date": "2026-12-24T03:59:41-04:00",
+     "localizedDescription": "Correções da análise: envio, acesso de fora, privacidade, downloads e avisos",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.35/Jarvis-1.1.35.ipa",
+     "size": 8505410,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.34",
      "buildVersion": "298",
      "date": "2026-12-23T23:37:27-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "IA: eixo legível nos gráficos de hora e de notas; Sem classificação junta o mesmo modelo e mostra quem está fora do OpenCode",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.31/Jarvis-1.1.31.ipa",
      "size": 8304420,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.30",
-     "buildVersion": "294",
-     "date": "2026-12-23T21:41:12-04:00",
-     "localizedDescription": "Cartão de clima: um só para a Casa e a Usina Solar, com trava contra cópias",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.30/Jarvis-1.1.30.ipa",
-     "size": 8304405,
      "minOSVersion": "26.0"
     }
    ],
