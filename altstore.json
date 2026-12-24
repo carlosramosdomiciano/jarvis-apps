@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.31",
+     "buildVersion": "295",
+     "date": "2026-12-23T22:47:41-04:00",
+     "localizedDescription": "IA: eixo legível nos gráficos de hora e de notas; Sem classificação junta o mesmo modelo e mostra quem está fora do OpenCode",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.31/Jarvis-1.1.31.ipa",
+     "size": 8304420,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.30",
      "buildVersion": "294",
      "date": "2026-12-23T21:41:12-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Controles: arrastar o nome troca de aparelho a cada 85 pontos, meio-termo entre as duas versões",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.27/Jarvis-1.1.27.ipa",
      "size": 8287957,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.26",
-     "buildVersion": "290",
-     "date": "2026-12-23T21:03:24-04:00",
-     "localizedDescription": "Usina Solar: análise da produção pelo clima do lugar, com médias por céu e por mês",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.26/Jarvis-1.1.26.ipa",
-     "size": 8270708,
      "minOSVersion": "26.0"
     }
    ],
