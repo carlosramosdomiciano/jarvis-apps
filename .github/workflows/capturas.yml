@@ -1,0 +1,108 @@
+# Capturas de tela dos apps da fonte, no simulador do iPhone Pro Max (modo escuro, português, 24 h). Manual.
+# - Jarvis Home e YouTube da Alice: o código é privado, então o servidor compila a versão de simulador e a deixa numa
+#   Release temporária ("capturas-temp": Jarvis.zip e Alice.zip, com os dados fictícios de demonstração). Aqui só se
+#   abre o app pronto e se tira a foto. A Release é apagada depois.
+# - LocalDevVPN: código aberto do autor, compilado aqui sem assinatura.
+# Saída: um artefato por app, com os PNG no tamanho do aparelho.
+name: Capturas
+on:
+  workflow_dispatch:
+    inputs:
+      app: { description: "Qual app", type: choice, options: [todos, jarvis, alice, localdevvpn], default: todos }
+permissions: { contents: read }
+jobs:
+  capturas:
+    strategy:
+      fail-fast: false
+      matrix: { app: [jarvis, alice, localdevvpn] }
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - name: Pular os que não foram pedidos
+        run: |
+          P="${{ inputs.app }}"
+          if [ "$P" = todos ] || [ "$P" = "${{ matrix.app }}" ]; then echo "FAZER=1" >> "$GITHUB_ENV"; fi
+          X="$(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -V | tail -1)"
+          sudo xcode-select -s "$X" && xcodebuild -version
+      - name: App pronto (Jarvis Home e YouTube da Alice)
+        if: env.FAZER && matrix.app != 'localdevvpn'
+        run: |
+          case ${{ matrix.app }} in jarvis) Z=Jarvis.zip ;; alice) Z=Alice.zip ;; esac
+          curl -fsSL -o app.zip "https://github.com/$GITHUB_REPOSITORY/releases/download/capturas-temp/$Z"
+          mkdir app && ditto -xk app.zip app
+          codesign --force --deep --sign - app/*.app
+      - uses: actions/checkout@v4
+        if: env.FAZER && matrix.app == 'localdevvpn'
+        with: { repository: SiamSadik/LocalDevVPN, path: codigo }
+      - name: Compilar o LocalDevVPN (sem assinatura)
+        if: env.FAZER && matrix.app == 'localdevvpn'
+        working-directory: codigo
+        run: |
+          xcodebuild -project LocalDevVPN.xcodeproj -scheme LocalDevVPN -configuration Debug -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build | tail -5
+          mkdir ../app && cp -R build/Build/Products/Debug-iphonesimulator/LocalDevVPN.app ../app/
+      - name: Ligar o simulador e instalar
+        if: env.FAZER
+        run: |
+          # Fuso em que agora são 14 h: a usina aparece gerando e os horários da tela batem com o relógio.
+          D=$(( 14 - 10#$(date -u +%H) )); if [ $D -ge 0 ]; then F="Etc/GMT-$D"; else F="Etc/GMT+$(( -D ))"; fi
+          echo "TZ=$F" >> "$GITHUB_ENV"; echo "SIMCTL_CHILD_TZ=$F" >> "$GITHUB_ENV"; export TZ="$F"
+          sudo ln -sf "/var/db/timezone/zoneinfo/$F" /etc/localtime
+          UDID=$(xcrun simctl list devices available -j | jq -r '[.devices[][] | select(.name | test("Pro Max"))] | last | .udid')
+          test -n "$UDID" && test "$UDID" != null
+          echo "UDID=$UDID" >> "$GITHUB_ENV"
+          xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl spawn "$UDID" defaults write -g AppleLocale pt_BR
+          xcrun simctl spawn "$UDID" defaults write -g AppleLanguages -array pt-BR
+          xcrun simctl spawn "$UDID" defaults write -g AppleICUForce24HourTime -bool true
+          xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl ui "$UDID" appearance dark
+          xcrun simctl install "$UDID" app/*.app
+          mkdir -p out
+          sleep 45 # avisos de primeiro uso do sistema
+      - name: Tirar as capturas
+        if: env.FAZER
+        run: |
+          foto() { # nome, bundle, segundos (as variáveis SIMCTL_CHILD_* de quem chama vão para o app)
+            xcrun simctl launch --terminate-running-process "$UDID" "$2" -AppleLanguages "(pt-BR)" -AppleLocale pt_BR
+            sleep "$3"
+            xcrun simctl status_bar "$UDID" override --time "$(date +%H:%M)" --batteryState charged --batteryLevel 100 \
+              --wifiBars 3 --cellularBars 4 --dataNetwork wifi --operatorName ""
+            sleep 1
+            xcrun simctl io "$UDID" screenshot --type=png "out/$1.png"
+          }
+          case ${{ matrix.app }} in
+          jarvis)
+            B=app.jarvis.central
+            xcrun simctl privacy "$UDID" grant location "$B" || true
+            DADOS="$(xcrun simctl get_app_container "$UDID" $B data)/tmp/demo"
+            aba() { # nome da imagem, aba, aparelho da Casa
+              python3 -I app/gerar.py "$DADOS"
+              SIMCTL_CHILD_JARVIS_DEMO_DIR="$DADOS" SIMCTL_CHILD_JARVIS_DEMO_TAB="$2" ${3:+env SIMCTL_CHILD_JARVIS_DEMO_CASA=$3} \
+                bash -c "$(declare -f foto); foto '$1' $B 10"
+            }
+            aba aquecimento resumo; rm out/aquecimento.png; sleep 10
+            aba jarvis-home-1-resumo resumo
+            aba jarvis-home-2-casa casa
+            aba jarvis-home-3-controle-tv casa media_player.demo_tv
+            aba jarvis-home-4-portao portao
+            aba jarvis-home-5-usina-solar energia
+            aba jarvis-home-6-ia ia
+            aba jarvis-home-7-desempenho desempenho
+            aba jarvis-home-8-internet internet ;;
+          alice)
+            B=app.alice.videos
+            foto aquecimento $B 8; rm out/aquecimento.png
+            DOCS="$(xcrun simctl get_app_container "$UDID" $B data)/Documents/Vídeos"
+            mkdir -p "$DOCS" && cp -R app/videos/. "$DOCS/"
+            foto aquecimento $B 15; rm out/aquecimento.png
+            foto youtube-da-alice-1-inicio $B 8
+            SIMCTL_CHILD_DEMO=player foto youtube-da-alice-2-player $B 14
+            SIMCTL_CHILD_DEMO=busca foto youtube-da-alice-3-busca $B 8 ;;
+          localdevvpn)
+            foto localdevvpn-1-inicio com.siamsadik.LocalDevVPN 10 ;;
+          esac
+          sips -g pixelWidth -g pixelHeight out/*.png
+      - uses: actions/upload-artifact@v4
+        if: env.FAZER && !cancelled()
+        with: { name: "capturas-${{ matrix.app }}", path: out, retention-days: 7 }
