@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.28",
+     "buildVersion": "292",
+     "date": "2026-12-23T21:14:41-04:00",
+     "localizedDescription": "Cartão de clima: sem a linha divisória, com sensação e chuva de hoje (Casa e Usina)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.28/Jarvis-1.1.28.ipa",
+     "size": 8287973,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.27",
      "buildVersion": "291",
      "date": "2026-12-23T21:13:43-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Controles: anel do OK com a espessura das setas; arrastar o nome divide o caminho até o meio da tela entre os aparelhos",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.24/Jarvis-1.1.24.ipa",
      "size": 8135204,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.23",
-     "buildVersion": "287",
-     "date": "2026-12-23T20:28:34-04:00",
-     "localizedDescription": "Energia: gráfico de gasto e consumo com filtro por endereço",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.23/Jarvis-1.1.23.ipa",
-     "size": 8135205,
      "minOSVersion": "26.0"
     }
    ],
