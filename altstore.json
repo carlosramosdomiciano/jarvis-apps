@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.47",
+     "buildVersion": "311",
+     "date": "2026-12-24T10:13:57-04:00",
+     "localizedDescription": "Modelos do dia: gráfico por hora vai do primeiro ao último uso, com barras proporcionais",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.47/Jarvis-1.1.47.ipa",
+     "size": 8690450,
+     "minOSVersion": "26.0",
+     "sha256": "0f90ee14cfcba1c5e028524a9fdc08fa7f4d5e226a1ce0e9a1ab892cdf6f07ad"
+    },
+    {
      "version": "1.1.46",
      "buildVersion": "310",
      "date": "2026-12-24T09:26:00-04:00",
@@ -99,16 +109,6 @@
      "size": 8656163,
      "minOSVersion": "26.0",
      "sha256": "e3b0c1d8849bd68efe27ea430dddf26bf2a6f76d078b7b8bf05fad0c33a5e0ef"
-    },
-    {
-     "version": "1.1.42",
-     "buildVersion": "306",
-     "date": "2026-12-24T08:43:52-04:00",
-     "localizedDescription": "Usina Solar: placa vai do cinza ao amarelo sem passar pelo verde",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.42/Jarvis-1.1.42.ipa",
-     "size": 8656162,
-     "minOSVersion": "26.0",
-     "sha256": "b2bd4853a8ce3853764e1e6332eba5d6ce47da5f5a8f1a7b93a4d470d043fec4"
     }
    ],
    "appPermissions": {
