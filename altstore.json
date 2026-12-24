@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.44",
+     "buildVersion": "308",
+     "date": "2026-12-24T09:13:55-04:00",
+     "localizedDescription": "Usina Solar: sol e lua atravessam o céu conforme a hora, com raios mais finos",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.44/Jarvis-1.1.44.ipa",
+     "size": 8657554,
+     "minOSVersion": "26.0",
+     "sha256": "5cde4250d5000553c599575479e2b114e162acb79b50ad109f473facde28a4a5"
+    },
+    {
      "version": "1.1.43",
      "buildVersion": "307",
      "date": "2026-12-24T08:54:40-04:00",
@@ -99,16 +109,6 @@
      "size": 8656162,
      "minOSVersion": "26.0",
      "sha256": "6b69d0b96a225f4ebd7defd818fd6ac89d927ed9a0e9c596fae12a4ded8f06e8"
-    },
-    {
-     "version": "1.1.39",
-     "buildVersion": "303",
-     "date": "2026-12-24T08:09:31-04:00",
-     "localizedDescription": "Usina Solar: raios de sol batendo nas placas, em quantidade conforme a potência",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.39/Jarvis-1.1.39.ipa",
-     "size": 8638738,
-     "minOSVersion": "26.0",
-     "sha256": "74d605b842bbc4640d94b517fbe1a314109470f945de1a9afeece312b3521ad8"
     }
    ],
    "appPermissions": {
