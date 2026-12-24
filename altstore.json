@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.45",
+     "buildVersion": "309",
+     "date": "2026-12-24T09:23:03-04:00",
+     "localizedDescription": "Starlink: botão para marcar fatura como paga e desfazer",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.45/Jarvis-1.1.45.ipa",
+     "size": 8674033,
+     "minOSVersion": "26.0",
+     "sha256": "eb486d7be17f4faa71773f6a843cbd619c57e73b7eb2d7b599417307a7c21e74"
+    },
+    {
      "version": "1.1.44",
      "buildVersion": "308",
      "date": "2026-12-24T09:13:55-04:00",
@@ -99,16 +109,6 @@
      "size": 8656161,
      "minOSVersion": "26.0",
      "sha256": "6f432da2dab94a105fb0ca41efab319c90247fcbd0a8252bdeb01f804bfca5a4"
-    },
-    {
-     "version": "1.1.40",
-     "buildVersion": "304",
-     "date": "2026-12-24T08:18:52-04:00",
-     "localizedDescription": "Backup: cópias que ainda existem, até quando dá para voltar, apagados no histórico e espaço usado",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.40/Jarvis-1.1.40.ipa",
-     "size": 8656162,
-     "minOSVersion": "26.0",
-     "sha256": "6b69d0b96a225f4ebd7defd818fd6ac89d927ed9a0e9c596fae12a4ded8f06e8"
     }
    ],
    "appPermissions": {
