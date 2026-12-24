@@ -382,7 +382,7 @@
    "bundleIdentifier": "app.alice.videos",
    "developerName": "Jarvis · feito em casa",
    "subtitle": "Vídeos escolhidos pela família, sem anúncios",
-   "localizedDescription": "Os vídeos da Alice num lugar só, escolhidos pela família: sem anúncios, sem comentários e sem sugestões de fora.\n\nO QUE FAZ\n• Início com cartões grandes e um botão para cada canal\n• Player em tela cheia, em pé ou deitado, que continua de onde parou\n• Ao terminar, toca o próximo vídeo da fila\n• Busca por nome, escrevendo ou falando\n• Funciona sem internet: os vídeos ficam guardados no aparelho\n\nDE ONDE VÊM OS VÍDEOS\n• Do servidor da casa, que manda os canais escolhidos e troca os vídeos de tempos em tempos\n• Ou do app Arquivos: cada pasta dentro de \"Vídeos\" vira um canal\n\nPARA OS PAIS\n• As Configurações ficam atrás de uma conta de somar, que muda todo dia\n• O primeiro acesso ao servidor pede um convite de uso único, criado no Jarvis Home\n\nPERMISSÕES\n• Microfone: para você falar o nome do vídeo na busca. O áudio não sai do aparelho.\n• Reconhecimento de fala: para transformar a fala em texto na busca, no próprio aparelho.\n• Rede local: baixa os vídeos do servidor de casa pelo Wi-Fi.\n• Arquivos: a pasta de vídeos do app aparece no app Arquivos, para a família pôr e tirar vídeos.\nMicrofone e fala só servem para a busca por voz. Sem eles, dá para escrever.\n\nPRIVACIDADE\n• Sem conta, sem anúncios e sem rastreamento\n• O app só conversa com o servidor da casa\n\nPARA INSTALAR\n• iPhone com iOS 26 ou iPad com iPadOS 26, ou mais novo\n\nApp da família, sem ligação com o YouTube ou o Google. As capturas usam desenhos de exemplo.",
+   "localizedDescription": "Os vídeos da Alice num lugar só, escolhidos pela família: sem anúncios, sem comentários e sem sugestões de fora.\n\nO QUE FAZ\n• Início com cartões grandes e um botão para cada canal\n• Player em tela cheia, em pé ou deitado, que continua de onde parou\n• Ao terminar, toca o próximo vídeo da fila\n• Busca por nome, escrevendo ou falando\n• Funciona sem internet: os vídeos ficam guardados no aparelho\n\nDE ONDE VÊM OS VÍDEOS\n• Do servidor da casa, que manda os canais escolhidos e troca os vídeos de tempos em tempos\n• Ou do app Arquivos: cada pasta dentro de \"Vídeos\" vira um canal\n\nPARA OS PAIS\n• As Configurações ficam atrás de uma conta de somar, sorteada a cada vez\n• O primeiro acesso ao servidor pede um convite de uso único, criado no Jarvis Home\n\nPERMISSÕES\n• Microfone: para você falar o nome do vídeo na busca. O áudio não sai do aparelho.\n• Reconhecimento de fala: para transformar a fala em texto na busca, no próprio aparelho.\n• Rede local: baixa os vídeos do servidor de casa pelo Wi-Fi.\n• Arquivos: a pasta de vídeos do app aparece no app Arquivos, para a família pôr e tirar vídeos.\nMicrofone e fala só servem para a busca por voz. Sem eles, dá para escrever.\n\nPRIVACIDADE\n• Sem conta, sem anúncios e sem rastreamento\n• O app só conversa com o servidor da casa\n\nPARA INSTALAR\n• iPhone com iOS 26 ou iPad com iPadOS 26, ou mais novo\n\nApp da família, sem ligação com o YouTube ou o Google. As capturas usam desenhos de exemplo.",
    "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icone-youtube-da-alice-512.png?v=705c1ca44f",
    "screenshots": [
     {
@@ -405,6 +405,16 @@
    "category": "entertainment",
    "versions": [
     {
+     "version": "1.0.33",
+     "buildVersion": "33",
+     "date": "2026-12-24T19:38:31-04:00",
+     "localizedDescription": "Publicação confere o IPA por dentro (segredo no programa e endereço novo) e script de conferência",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.33/YouTube-da-Alice-1.0.33.ipa",
+     "size": 1122654,
+     "sha256": "3bcff4eff026c96830a319d463ac0e08d3d8880ffd5bdbd97d8033e6a12d8ac0",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.32",
      "buildVersion": "32",
      "date": "2026-12-21T17:21:22-04:00",
@@ -422,16 +432,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.31/YouTube-da-Alice-1.0.31.ipa",
      "size": 1046094,
      "sha256": "cb8909bde97054163b894aaa569770cbc9ed202485c946f7a331869dce181bb7",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.30",
-     "buildVersion": "30",
-     "date": "2026-12-21T16:52:23-04:00",
-     "localizedDescription": "Cadastro de canal: explica a regra de duração",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.30/YouTube-da-Alice-1.0.30.ipa",
-     "size": 1029677,
-     "sha256": "2f03d9080747a5953e551ec1152a332c95c97c9dcd642ee0e4ff8e274f51388e",
      "minOSVersion": "26.0"
     }
    ],
