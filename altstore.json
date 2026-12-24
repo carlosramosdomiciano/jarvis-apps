@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.34",
+     "buildVersion": "298",
+     "date": "2026-12-23T23:37:27-04:00",
+     "localizedDescription": "Classificação: gráfico e legenda por provedor, com as cores da tela de chaves; tocar no provedor destaca os modelos dele",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.34/Jarvis-1.1.34.ipa",
+     "size": 8420789,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.33",
      "buildVersion": "297",
      "date": "2026-12-23T23:27:07-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Cartão de clima: um só para a Casa e a Usina Solar, com trava contra cópias",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.30/Jarvis-1.1.30.ipa",
      "size": 8304405,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.29",
-     "buildVersion": "293",
-     "date": "2026-12-23T21:27:15-04:00",
-     "localizedDescription": "Acessos: copiar o link de pareamento da versão web do OpenCode (uso único, 5 min, com Face ID)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.29/Jarvis-1.1.29.ipa",
-     "size": 8304420,
      "minOSVersion": "26.0"
     }
    ],
