@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.56",
+     "buildVersion": "320",
+     "date": "2026-12-24T16:26:35-04:00",
+     "localizedDescription": "Usina Solar: \"Ver no gráfico\" dos alertas já rola a tela até o gráfico",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.56/Jarvis-1.1.56.ipa",
+     "size": 8877123,
+     "minOSVersion": "26.0",
+     "sha256": "4c1e545393914d6a5cf52e065751c5d4b6896508dbf4e16e829860c6e54217d5"
+    },
+    {
      "version": "1.1.55",
      "buildVersion": "319",
      "date": "2026-12-24T15:21:05-04:00",
@@ -99,16 +109,6 @@
      "size": 8776370,
      "minOSVersion": "26.0",
      "sha256": "39e535e573c2dbbb323629d094505b9be78dec93deb175bf0a419f2c5626b30a"
-    },
-    {
-     "version": "1.1.51",
-     "buildVersion": "315",
-     "date": "2026-12-24T11:07:37-04:00",
-     "localizedDescription": "Portão: abertura pelo controle remoto é sempre total no desenho",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.51/Jarvis-1.1.51.ipa",
-     "size": 8758658,
-     "minOSVersion": "26.0",
-     "sha256": "8d35a423a4691f3668f0b67ffe313ac952f7a536f0fef2ce66142cbee0210dc6"
     }
    ],
    "appPermissions": {
