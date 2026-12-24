@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.57",
+     "buildVersion": "321",
+     "date": "2026-12-24T16:47:00-04:00",
+     "localizedDescription": "Histórico por dia: botão Hoje ao lado da data para voltar ao dia atual",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.57/Jarvis-1.1.57.ipa",
+     "size": 8893570,
+     "minOSVersion": "26.0",
+     "sha256": "748246f31047ca61d1c311b693c7d1eb50122395f16cab8098010d3a9285613a"
+    },
+    {
      "version": "1.1.56",
      "buildVersion": "320",
      "date": "2026-12-24T16:26:35-04:00",
@@ -99,16 +109,6 @@
      "size": 8776387,
      "minOSVersion": "26.0",
      "sha256": "c0471b2bfef1bb1bc3df59f669790394b5a472cf174dfbc96a31b19708434384"
-    },
-    {
-     "version": "1.1.52",
-     "buildVersion": "316",
-     "date": "2026-12-24T13:57:12-04:00",
-     "localizedDescription": "Controles: ícone ao lado do X troca entre ar, portão e TV, tocando ou arrastando",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.52/Jarvis-1.1.52.ipa",
-     "size": 8776370,
-     "minOSVersion": "26.0",
-     "sha256": "39e535e573c2dbbb323629d094505b9be78dec93deb175bf0a419f2c5626b30a"
     }
    ],
    "appPermissions": {
