@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.52",
+     "buildVersion": "316",
+     "date": "2026-12-24T13:57:12-04:00",
+     "localizedDescription": "Controles: ícone ao lado do X troca entre ar, portão e TV, tocando ou arrastando",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.52/Jarvis-1.1.52.ipa",
+     "size": 8776370,
+     "minOSVersion": "26.0",
+     "sha256": "39e535e573c2dbbb323629d094505b9be78dec93deb175bf0a419f2c5626b30a"
+    },
+    {
      "version": "1.1.51",
      "buildVersion": "315",
      "date": "2026-12-24T11:07:37-04:00",
@@ -99,16 +109,6 @@
      "size": 8725026,
      "minOSVersion": "26.0",
      "sha256": "be7b4b77b6ca4b060a50ed7c80b81ba7f24dd8fe467f5b4e759ab180ed2e898a"
-    },
-    {
-     "version": "1.1.47",
-     "buildVersion": "311",
-     "date": "2026-12-24T10:13:57-04:00",
-     "localizedDescription": "Modelos do dia: gráfico por hora vai do primeiro ao último uso, com barras proporcionais",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.47/Jarvis-1.1.47.ipa",
-     "size": 8690450,
-     "minOSVersion": "26.0",
-     "sha256": "0f90ee14cfcba1c5e028524a9fdc08fa7f4d5e226a1ce0e9a1ab892cdf6f07ad"
     }
    ],
    "appPermissions": {
