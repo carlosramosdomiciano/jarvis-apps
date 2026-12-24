@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.25",
+     "buildVersion": "289",
+     "date": "2026-12-23T20:48:47-04:00",
+     "localizedDescription": "Clima: um cartão só para a Casa e a Usina, que desliza entre a casa e onde você está; CEP dos dois lugares em Ajustes",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.25/Jarvis-1.1.25.ipa",
+     "size": 8187348,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.24",
      "buildVersion": "288",
      "date": "2026-12-23T20:36:13-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Controles da TV e do ar: setas e OK do painel sem vidro, só com o pulso ao tocar, no mesmo tamanho nos dois",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.21/Jarvis-1.1.21.ipa",
      "size": 8117156,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.20",
-     "buildVersion": "284",
-     "date": "2026-12-23T19:05:20-04:00",
-     "localizedDescription": "Selo do alto por tela: Offline quando o serviço que a tela mostra está fora, mesmo com a Central no ar",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.20/Jarvis-1.1.20.ipa",
-     "size": 8113588,
      "minOSVersion": "26.0"
     }
    ],
