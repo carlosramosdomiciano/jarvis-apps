@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.53",
+     "buildVersion": "317",
+     "date": "2026-12-24T14:44:58-04:00",
+     "localizedDescription": "Controles: o arrasto do tipo só troca a tela ao soltar, e o aviso de volume do iPhone não aparece mais na troca",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.53/Jarvis-1.1.53.ipa",
+     "size": 8776387,
+     "minOSVersion": "26.0",
+     "sha256": "c0471b2bfef1bb1bc3df59f669790394b5a472cf174dfbc96a31b19708434384"
+    },
+    {
      "version": "1.1.52",
      "buildVersion": "316",
      "date": "2026-12-24T13:57:12-04:00",
@@ -99,16 +109,6 @@
      "size": 8741778,
      "minOSVersion": "26.0",
      "sha256": "2ca832d52279b44704ae5f9ab911602536de829874fac7940268ab7e041bc3d0"
-    },
-    {
-     "version": "1.1.48",
-     "buildVersion": "312",
-     "date": "2026-12-24T10:20:24-04:00",
-     "localizedDescription": "Gráficos: período vai do começo das medidas até agora; medição que faltou fica em branco e é apontada",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.48/Jarvis-1.1.48.ipa",
-     "size": 8725026,
-     "minOSVersion": "26.0",
-     "sha256": "be7b4b77b6ca4b060a50ed7c80b81ba7f24dd8fe467f5b4e759ab180ed2e898a"
     }
    ],
    "appPermissions": {
