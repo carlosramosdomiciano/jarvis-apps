@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.36",
+     "buildVersion": "300",
+     "date": "2026-12-24T04:24:37-04:00",
+     "localizedDescription": "Beta › Starlink: plano, faturas, preços e avisos da assinatura, lidos dos e-mails",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.36/Jarvis-1.1.36.ipa",
+     "size": 8672642,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.35",
      "buildVersion": "299",
      "date": "2026-12-24T03:59:41-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Análise da produção: mês do título e fim da comparação ao cair no mesmo período",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.32/Jarvis-1.1.32.ipa",
      "size": 8387972,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.31",
-     "buildVersion": "295",
-     "date": "2026-12-23T22:47:41-04:00",
-     "localizedDescription": "IA: eixo legível nos gráficos de hora e de notas; Sem classificação junta o mesmo modelo e mostra quem está fora do OpenCode",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.31/Jarvis-1.1.31.ipa",
-     "size": 8304420,
      "minOSVersion": "26.0"
     }
    ],
