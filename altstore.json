@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.27",
+     "buildVersion": "291",
+     "date": "2026-12-23T21:13:43-04:00",
+     "localizedDescription": "Controles: arrastar o nome troca de aparelho a cada 85 pontos, meio-termo entre as duas versões",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.27/Jarvis-1.1.27.ipa",
+     "size": 8287957,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.26",
      "buildVersion": "290",
      "date": "2026-12-23T21:03:24-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Energia: gráfico de gasto e consumo com filtro por endereço",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.23/Jarvis-1.1.23.ipa",
      "size": 8135205,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.22",
-     "buildVersion": "286",
-     "date": "2026-12-23T20:22:53-04:00",
-     "localizedDescription": "Clima: grau ao lado da temperatura, sem encostar no número",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.22/Jarvis-1.1.22.ipa",
-     "size": 8116948,
      "minOSVersion": "26.0"
     }
    ],
