@@ -1,103 +1,92 @@
 <p align="center">
-  <img src="icon.png" width="128" alt="Ícone do Jarvis">
+  <img src="icon.png" width="112" alt="Ícone do Jarvis">
 </p>
 
-<h1 align="center">Jarvis · central de aplicativos</h1>
+<h1 align="center">Jarvis · fonte de apps</h1>
 
 <p align="center">
-  Os apps que eu uso no iPhone e no iPad, reunidos numa fonte só do <b>SideStore</b> / AltStore,<br>
-  para instalar, renovar e atualizar tudo do mesmo lugar.
+  Os apps que eu uso no iPhone e no iPad, para instalar e atualizar pelo <b>SideStore</b>.<br>
+  Dois feitos em casa e dois de código aberto.
 </p>
-
----
 
 ## Adicionar a fonte
 
-No **SideStore** (ou AltStore Classic): **Fontes → +**, e cole:
+No SideStore (ou AltStore Classic), abra **Fontes → +** e cole:
 
 ```
 https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/altstore.json
 ```
 
-As versões novas aparecem sozinhas na aba de atualizações.
+A AltStore PAL não serve: ela só instala apps autenticados pela Apple.
 
-> **AltStore PAL não funciona com esta fonte.** A PAL só instala apps notarizados pela Apple, e os IPAs daqui são para assinar com a sua própria conta Apple (SideStore, AltStore Classic, LiveContainer, Sideloadly).
+## Os apps
 
-## Apps desta fonte
+| | App | O que faz | De quem é | Requer |
+|:---:|:---|:---|:---|:---|
+| <img src="icon.png" width="40" alt=""> | **Jarvis Home** | Controla a casa e acompanha o servidor. Só funciona em aparelhos autorizados. | feito em casa | iOS 26 |
+| <img src="icone-youtube-da-alice-512.png" width="40" alt=""> | **YouTube da Alice** | Vídeos escolhidos pela família, guardados no aparelho, sem anúncios. | feito em casa | iOS 26 |
+| | **Nuvio** | Filmes e séries das suas próprias fontes, numa biblioteca só. | [NuvioMedia](https://github.com/NuvioMedia/NuvioMobile) · GPL-3.0 | iOS 16.1 |
+| | **LocalDevVPN** | Deixa o SideStore instalar e renovar apps sem computador. | [Siam Sadik](https://github.com/SiamSadik/LocalDevVPN), baseado no StosVPN | iOS 14 |
 
-| App | De quem é | O que faz | Canais |
-|:---|:---|:---|:---|
-| **Jarvis Home** | próprio | central de controle da casa e do servidor | estável (compilado no servidor, publicado em até 10 min) |
-| **Conduit** | [cogwheel0/conduit](https://github.com/cogwheel0/conduit) · GPL-3.0 | chat com a IA do seu servidor (Open WebUI, LibreChat, Ollama…) | estável + beta (quando o autor publicar) |
-| **Nuvio** | [NuvioMedia/NuvioMobile](https://github.com/NuvioMedia/NuvioMobile) · GPL-3.0 | player de mídia para a sua biblioteca | estável + beta |
+Nuvio e LocalDevVPN são baixados direto do GitHub dos autores, sem alteração. Ajuda com eles é nos repositórios acima.
 
-### Conduit e Nuvio são espelhos
+### Jarvis Home
 
-Os dois apps de terceiros são **espelhos dos repositórios originais**: a cada 10 minutos o servidor lê as Releases oficiais no GitHub e copia para a fonte a versão, o build, as notas da versão, as permissões que o app pede (lidas do próprio IPA), o sha256 e o tamanho, e usa as capturas de tela oficiais. O download sai **direto do GitHub dos autores**: nada é hospedado, alterado ou recompilado aqui, e o SideStore confere o sha256 e o tamanho de cada IPA ao instalar. Suporte e problemas ficam com os autores.
-
-### Estável ou beta
-
-| Canal | Quem recebe | Como |
-|:---|:---|:---|
-| **Estável** | todo mundo | padrão; é também o único que a AltStore Classic mostra |
-| **Beta** (`nightly`) | só quem pedir | SideStore → **Ajustes → Beta Testing → Beta Updates** |
-
-Só entram betas **mais novas que a estável** (quando sai a estável seguinte, ela passa na frente). Desligando o Beta Updates, o SideStore volta a oferecer só as estáveis; para voltar de uma beta para a estável antes disso, instale o IPA estável por cima (por exemplo pelo cabo, com o iloader ou o Sideloadly). A chave vale para todos os apps de todas as fontes do SideStore, inclusive o próprio SideStore.
-
-### Conta Apple gratuita: 3 apps e LiveContainer
-
-Uma conta Apple gratuita permite **3 apps ao mesmo tempo** (o SideStore já ocupa um) e cada assinatura **vale 7 dias**. O SideStore renova tudo sozinho. Para caber mais apps, o [LiveContainer](https://github.com/LiveContainer/LiveContainer) (que já traz o SideStore embutido) roda vários apps dentro dele ocupando um lugar só:
-
-| Onde instalar | Apps | Por quê |
-|:---|:---|:---|
-| normal (ocupa lugar) | **Jarvis Home** | os avisos de falha em segundo plano só funcionam fora do LiveContainer |
-| dentro do LiveContainer | **Nuvio**, **Conduit** | apps comuns, funcionam bem sem segundo plano nem widgets |
-
-## Jarvis Home
-<img src="icon.png" width="64" align="right" alt="">
-
-A Central de Controle do meu servidor de casa no iPhone e no iPad: Home Assistant, IA local (Ollama + Open WebUI), IA na nuvem opcional, agente de programação e monitoramento da máquina.
-
-- **Estado:** dezenas de checagens automáticas (serviços, containers, acessos, segurança, Home Assistant, IA), cada aviso com a sugestão de correção.
-- **Desempenho:** CPU, memória, GPU, temperatura, disco e rede, com histórico de até 24 h.
-- **Registro:** eventos dos últimos 14 dias e os programas que mais consomem no momento.
-- **Acessos:** atalhos que abrem direto o app certo (Home Assistant, Conduit, OpenClient, Termius, Tailscale).
-- **Avisos de falha** em segundo plano e ações rápidas (reiniciar a IA, o chat ou o Home Assistant).
-- **iOS 26 ou mais novo**, visual Liquid Glass, 100% nativo (SwiftUI).
+Portão, TV, ar-condicionado, clima, usina solar, faturas de energia, internet, servidor e uso de IA, num app só. Tem widget, botões na Central de Controle, botão de Ação, Siri e avisos quando algo falha.
 
 <p align="center">
-  <img src="screenshots/jarvis-home-1-resumo-escuro.png" width="160" alt="Resumo">
-  <img src="screenshots/jarvis-home-2-desempenho-escuro.png" width="160" alt="Desempenho">
-  <img src="screenshots/jarvis-home-3-servicos-escuro.png" width="160" alt="Serviços">
-  <img src="screenshots/jarvis-home-4-registro-escuro.png" width="160" alt="Registro">
-  <img src="screenshots/jarvis-home-5-acessos-escuro.png" width="160" alt="Acessos">
+  <img src="screenshots/jarvis-home-1-resumo.png" width="190" alt="Resumo">
+  <img src="screenshots/jarvis-home-2-casa.png" width="190" alt="Casa">
+  <img src="screenshots/jarvis-home-3-controle-tv.png" width="190" alt="Controle da TV">
+  <img src="screenshots/jarvis-home-4-portao.png" width="190" alt="Portão">
 </p>
-<p align="center"><sub>Resumo · Desempenho · Serviços · Registro · Acessos — capturas com dados fictícios de demonstração.</sub></p>
+<p align="center">
+  <img src="screenshots/jarvis-home-5-usina-solar.png" width="190" alt="Usina solar">
+  <img src="screenshots/jarvis-home-6-ia.png" width="190" alt="IA">
+  <img src="screenshots/jarvis-home-7-desempenho.png" width="190" alt="Desempenho">
+  <img src="screenshots/jarvis-home-8-internet.png" width="190" alt="Internet">
+</p>
+<p align="center"><sub>Dados fictícios.</sub></p>
 
-**Só funciona dentro da VPN privada (Tailscale) do servidor.** Para qualquer outra pessoa, o app não acessa nada.
+### YouTube da Alice
 
-## Segurança e privacidade
+Início com um botão para cada canal, player em tela cheia, busca por texto ou voz e Configurações protegidas para a criança não mexer. Não tem ligação com o YouTube nem com o Google.
 
-- **Só instaladores aqui.** O código-fonte do Jarvis é privado. Este repositório tem apenas a fonte `altstore.json`, o ícone, as capturas e as Releases com os IPAs do Jarvis Home.
-- **Cada IPA do Jarvis é verificado antes de publicar:** procura de segredos com o [gitleaks](https://github.com/gitleaks/gitleaks), conferência do identificador do app e de que não há nenhum endereço além do da própria Central.
-- **Apps de terceiros:** só entram versões cujo download sai das Releases oficiais do próprio projeto no GitHub.
-- **Sem senha nem chave dentro do app**, e nenhuma coleta de dados: o Jarvis Home fala só com o servidor de casa, pela rede privada.
+<p align="center">
+  <img src="screenshots/youtube-da-alice-1-inicio.png" width="190" alt="Início">
+  <img src="screenshots/youtube-da-alice-2-player.png" width="190" alt="Player">
+  <img src="screenshots/youtube-da-alice-3-busca.png" width="190" alt="Busca">
+</p>
+<p align="center"><sub>Desenhos de exemplo.</sub></p>
 
-## Como as versões chegam aqui
+## Permissões
 
-```
-Jarvis Home: mudança no código (privado) → o servidor compila o IPA (Linux + xtool)
-             → confere (gitleaks, identificador, endereços) → Release aqui + altstore.json
-Conduit/Nuvio: o servidor lê as Releases oficiais (estáveis e betas) a cada 10 min
-               → confere bundle, versão, sha256 e permissões de cada IPA → altstore.json
-                                    ↓
-                     o SideStore mostra a atualização
-```
+| App | O que pede ao iPhone |
+|:---|:---|
+| **Jarvis Home** | Face ID, rede local, localização (só com o app aberto), microfone, reconhecimento de fala, notificações e atualização em segundo plano |
+| **YouTube da Alice** | Rede local, microfone, reconhecimento de fala e a pasta de vídeos no app Arquivos |
+| **Nuvio** | Rede local e áudio em segundo plano |
+| **LocalDevVPN** | Criar uma VPN no aparelho |
 
-## Instalação sem SideStore
+O motivo de cada uma está na página do app, no SideStore. A lista é lida do próprio arquivo de instalação.
 
-Baixe o `.ipa` em [Releases](https://github.com/carlosramosdomiciano/jarvis-apps/releases) (ou nas releases oficiais dos apps de terceiros) e instale com o iloader, o Sideloadly ou outra ferramenta de sideload, assinando com a sua conta Apple.
+## Versões beta
 
----
+Só o Nuvio tem betas no momento. Para receber, ligue **Ajustes do SideStore → Beta Testing → Beta Updates**. A chave vale para todos os apps. Desligada, só chegam as estáveis.
 
-<sub>Projeto pessoal, sem ligação oficial com os autores dos apps de terceiros. Home Assistant, Tailscale, Open WebUI, Conduit, Nuvio, SideStore, AltStore, LiveContainer e demais nomes pertencem aos seus respectivos donos.</sub>
+## Conta Apple gratuita
+
+Cabem 3 apps por vez, contando o SideStore, e cada assinatura vale 7 dias (o SideStore renova). Para caber mais, o [LiveContainer](https://github.com/LiveContainer/LiveContainer) roda vários apps num lugar só. O Nuvio funciona bem dentro dele. Instale o Jarvis Home fora, senão os avisos em segundo plano não chegam.
+
+## Segurança
+
+- Aqui ficam só os arquivos de instalação, as imagens e a fonte. O código do Jarvis Home e do YouTube da Alice é privado.
+- Cada versão feita em casa passa por uma busca de senhas e chaves antes de ser publicada.
+- Os apps de casa levam o endereço do próprio servidor, que só atende aparelhos autorizados.
+- Nada de anúncios nem de rastreamento nos apps feitos em casa.
+
+## Instalar pelo computador
+
+Baixe o `.ipa` em [Releases](https://github.com/carlosramosdomiciano/jarvis-apps/releases) e instale com o iloader ou o Sideloadly, usando a sua conta Apple.
+
+<sub>Projeto pessoal, sem ligação com os autores dos outros apps. Os nomes citados pertencem aos respectivos donos.</sub>
