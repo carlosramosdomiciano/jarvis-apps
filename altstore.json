@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.42",
+     "buildVersion": "306",
+     "date": "2026-12-24T08:43:52-04:00",
+     "localizedDescription": "Usina Solar: placa vai do cinza ao amarelo sem passar pelo verde",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.42/Jarvis-1.1.42.ipa",
+     "size": 8656162,
+     "minOSVersion": "26.0",
+     "sha256": "b2bd4853a8ce3853764e1e6332eba5d6ce47da5f5a8f1a7b93a4d470d043fec4"
+    },
+    {
      "version": "1.1.41",
      "buildVersion": "305",
      "date": "2026-12-24T08:37:50-04:00",
@@ -99,16 +109,6 @@
      "size": 8638738,
      "minOSVersion": "26.0",
      "sha256": "7490424bcfdcb3a7943bc7912efdfc593b77e614c913f870a8e9882fa6d51936"
-    },
-    {
-     "version": "1.1.37",
-     "buildVersion": "301",
-     "date": "2026-12-24T07:52:00-04:00",
-     "localizedDescription": "Internet: seletor Fibra | Starlink; a Beta sai do menu Mais",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.37/Jarvis-1.1.37.ipa",
-     "size": 8638738,
-     "minOSVersion": "26.0",
-     "sha256": "1b127b7874675298270c306c861f3a4091991568caf3df6505934336798c9c8a"
     }
    ],
    "appPermissions": {
