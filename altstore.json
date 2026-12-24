@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.51",
+     "buildVersion": "315",
+     "date": "2026-12-24T11:07:37-04:00",
+     "localizedDescription": "Portão: abertura pelo controle remoto é sempre total no desenho",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.51/Jarvis-1.1.51.ipa",
+     "size": 8758658,
+     "minOSVersion": "26.0",
+     "sha256": "8d35a423a4691f3668f0b67ffe313ac952f7a536f0fef2ce66142cbee0210dc6"
+    },
+    {
      "version": "1.1.50",
      "buildVersion": "314",
      "date": "2026-12-24T10:52:22-04:00",
@@ -99,16 +109,6 @@
      "size": 8690450,
      "minOSVersion": "26.0",
      "sha256": "0f90ee14cfcba1c5e028524a9fdc08fa7f4d5e226a1ce0e9a1ab892cdf6f07ad"
-    },
-    {
-     "version": "1.1.46",
-     "buildVersion": "310",
-     "date": "2026-12-24T09:26:00-04:00",
-     "localizedDescription": "Classificação: tocar na barra acende na legenda todos os provedores do modelo",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.46/Jarvis-1.1.46.ipa",
-     "size": 8690434,
-     "minOSVersion": "26.0",
-     "sha256": "4ca3c4d6e6ed38661b274fe5d72cc7112ff28994093c966fba3ab059ad1831c6"
     }
    ],
    "appPermissions": {
