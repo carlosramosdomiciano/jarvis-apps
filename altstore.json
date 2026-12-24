@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.54",
+     "buildVersion": "318",
+     "date": "2026-12-24T15:01:16-04:00",
+     "localizedDescription": "Usina Solar: a curva do dia mostra em cinza onde faltou produção ou leitura",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.54/Jarvis-1.1.54.ipa",
+     "size": 8794177,
+     "minOSVersion": "26.0",
+     "sha256": "8d7f077ab283bce8db441df1e6e7dbf86fe319e7394b303491fcb8cba90a0f6e"
+    },
+    {
      "version": "1.1.53",
      "buildVersion": "317",
      "date": "2026-12-24T14:44:58-04:00",
@@ -99,16 +109,6 @@
      "size": 8758674,
      "minOSVersion": "26.0",
      "sha256": "67ace6deaf9459f9f6872196222b8c45682723171c97ecc77ed0a49fa7cf9442"
-    },
-    {
-     "version": "1.1.49",
-     "buildVersion": "313",
-     "date": "2026-12-24T10:37:10-04:00",
-     "localizedDescription": "Portão: desenho de portão de correr no lugar da porta, com cadeado no fim",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.49/Jarvis-1.1.49.ipa",
-     "size": 8741778,
-     "minOSVersion": "26.0",
-     "sha256": "2ca832d52279b44704ae5f9ab911602536de829874fac7940268ab7e041bc3d0"
     }
    ],
    "appPermissions": {
