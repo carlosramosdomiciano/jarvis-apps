@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.29",
+     "buildVersion": "293",
+     "date": "2026-12-23T21:27:15-04:00",
+     "localizedDescription": "Acessos: copiar o link de pareamento da versão web do OpenCode (uso único, 5 min, com Face ID)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.29/Jarvis-1.1.29.ipa",
+     "size": 8304420,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.28",
      "buildVersion": "292",
      "date": "2026-12-23T21:14:41-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Clima: um cartão só para a Casa e a Usina, que desliza entre a casa e onde você está; CEP dos dois lugares em Ajustes",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.25/Jarvis-1.1.25.ipa",
      "size": 8187348,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.24",
-     "buildVersion": "288",
-     "date": "2026-12-23T20:36:13-04:00",
-     "localizedDescription": "Controles: anel do OK com a espessura das setas; arrastar o nome divide o caminho até o meio da tela entre os aparelhos",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.24/Jarvis-1.1.24.ipa",
-     "size": 8135204,
      "minOSVersion": "26.0"
     }
    ],
