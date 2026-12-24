@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.40",
+     "buildVersion": "304",
+     "date": "2026-12-24T08:18:52-04:00",
+     "localizedDescription": "Backup: cópias que ainda existem, até quando dá para voltar, apagados no histórico e espaço usado",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.40/Jarvis-1.1.40.ipa",
+     "size": 8656162,
+     "minOSVersion": "26.0",
+     "sha256": "6b69d0b96a225f4ebd7defd818fd6ac89d927ed9a0e9c596fae12a4ded8f06e8"
+    },
+    {
      "version": "1.1.39",
      "buildVersion": "303",
      "date": "2026-12-24T08:09:31-04:00",
@@ -99,15 +109,6 @@
      "size": 8672642,
      "minOSVersion": "26.0",
      "sha256": "b83847cafd2bcf04180d825a1448951c4d2b5e391b9b6ba593d507dbc6d4dec1"
-    },
-    {
-     "version": "1.1.35",
-     "buildVersion": "299",
-     "date": "2026-12-24T03:59:41-04:00",
-     "localizedDescription": "Correções da análise: envio, acesso de fora, privacidade, downloads e avisos",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.35/Jarvis-1.1.35.ipa",
-     "size": 8505410,
-     "minOSVersion": "26.0"
     }
    ],
    "appPermissions": {
