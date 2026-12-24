@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.32",
+     "buildVersion": "296",
+     "date": "2026-12-23T22:48:17-04:00",
+     "localizedDescription": "Análise da produção: mês do título e fim da comparação ao cair no mesmo período",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.32/Jarvis-1.1.32.ipa",
+     "size": 8387972,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.31",
      "buildVersion": "295",
      "date": "2026-12-23T22:47:41-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Cartão de clima: sem a linha divisória, com sensação e chuva de hoje (Casa e Usina)",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.28/Jarvis-1.1.28.ipa",
      "size": 8287973,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.27",
-     "buildVersion": "291",
-     "date": "2026-12-23T21:13:43-04:00",
-     "localizedDescription": "Controles: arrastar o nome troca de aparelho a cada 85 pontos, meio-termo entre as duas versões",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.27/Jarvis-1.1.27.ipa",
-     "size": 8287957,
      "minOSVersion": "26.0"
     }
    ],
