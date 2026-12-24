@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.49",
+     "buildVersion": "313",
+     "date": "2026-12-24T10:37:10-04:00",
+     "localizedDescription": "Portão: desenho de portão de correr no lugar da porta, com cadeado no fim",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.49/Jarvis-1.1.49.ipa",
+     "size": 8741778,
+     "minOSVersion": "26.0",
+     "sha256": "2ca832d52279b44704ae5f9ab911602536de829874fac7940268ab7e041bc3d0"
+    },
+    {
      "version": "1.1.48",
      "buildVersion": "312",
      "date": "2026-12-24T10:20:24-04:00",
@@ -99,16 +109,6 @@
      "size": 8674033,
      "minOSVersion": "26.0",
      "sha256": "eb486d7be17f4faa71773f6a843cbd619c57e73b7eb2d7b599417307a7c21e74"
-    },
-    {
-     "version": "1.1.44",
-     "buildVersion": "308",
-     "date": "2026-12-24T09:13:55-04:00",
-     "localizedDescription": "Usina Solar: sol e lua atravessam o céu conforme a hora, com raios mais finos",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.44/Jarvis-1.1.44.ipa",
-     "size": 8657554,
-     "minOSVersion": "26.0",
-     "sha256": "5cde4250d5000553c599575479e2b114e162acb79b50ad109f473facde28a4a5"
     }
    ],
    "appPermissions": {
