@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.23",
+     "buildVersion": "287",
+     "date": "2026-12-23T20:28:34-04:00",
+     "localizedDescription": "Energia: gráfico de gasto e consumo com filtro por endereço",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.23/Jarvis-1.1.23.ipa",
+     "size": 8135205,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.22",
      "buildVersion": "286",
      "date": "2026-12-23T20:22:53-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "IA: tela única Provedores, com portal de cada um; Modelos do dia e Classificação em telas próprias, com gráficos",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.19/Jarvis-1.1.19.ipa",
      "size": 8097013,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.18",
-     "buildVersion": "282",
-     "date": "2026-12-23T18:46:38-04:00",
-     "localizedDescription": "Energia: abre na Usina Solar, cartão da usina com clima do sítio e animação, gráfico de gasto e consumo das faturas, PDF pelo + da barra e unidades ativas e encerradas",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.18/Jarvis-1.1.18.ipa",
-     "size": 7846645,
      "minOSVersion": "26.0"
     }
    ],
