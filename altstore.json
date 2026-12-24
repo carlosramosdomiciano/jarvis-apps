@@ -46,6 +46,15 @@
    ],
    "versions": [
     {
+     "version": "1.1.26",
+     "buildVersion": "290",
+     "date": "2026-12-23T21:03:24-04:00",
+     "localizedDescription": "Usina Solar: análise da produção pelo clima do lugar, com médias por céu e por mês",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.26/Jarvis-1.1.26.ipa",
+     "size": 8270708,
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.1.25",
      "buildVersion": "289",
      "date": "2026-12-23T20:48:47-04:00",
@@ -79,15 +88,6 @@
      "localizedDescription": "Clima: grau ao lado da temperatura, sem encostar no número",
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.22/Jarvis-1.1.22.ipa",
      "size": 8116948,
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.1.21",
-     "buildVersion": "285",
-     "date": "2026-12-23T20:11:43-04:00",
-     "localizedDescription": "Controles da TV e do ar: setas e OK do painel sem vidro, só com o pulso ao tocar, no mesmo tamanho nos dois",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.21/Jarvis-1.1.21.ipa",
-     "size": 8117156,
      "minOSVersion": "26.0"
     }
    ],
