@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.50",
+     "buildVersion": "314",
+     "date": "2026-12-24T10:52:22-04:00",
+     "localizedDescription": "Voltar deslizando da esquerda em todas as folhas e telas cheias, menos nos controles",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.50/Jarvis-1.1.50.ipa",
+     "size": 8758674,
+     "minOSVersion": "26.0",
+     "sha256": "67ace6deaf9459f9f6872196222b8c45682723171c97ecc77ed0a49fa7cf9442"
+    },
+    {
      "version": "1.1.49",
      "buildVersion": "313",
      "date": "2026-12-24T10:37:10-04:00",
@@ -99,16 +109,6 @@
      "size": 8690434,
      "minOSVersion": "26.0",
      "sha256": "4ca3c4d6e6ed38661b274fe5d72cc7112ff28994093c966fba3ab059ad1831c6"
-    },
-    {
-     "version": "1.1.45",
-     "buildVersion": "309",
-     "date": "2026-12-24T09:23:03-04:00",
-     "localizedDescription": "Starlink: botão para marcar fatura como paga e desfazer",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.45/Jarvis-1.1.45.ipa",
-     "size": 8674033,
-     "minOSVersion": "26.0",
-     "sha256": "eb486d7be17f4faa71773f6a843cbd619c57e73b7eb2d7b599417307a7c21e74"
     }
    ],
    "appPermissions": {
