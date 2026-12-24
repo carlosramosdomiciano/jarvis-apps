@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.41",
+     "buildVersion": "305",
+     "date": "2026-12-24T08:37:50-04:00",
+     "localizedDescription": "Selo Ao vivo com a mesma largura em qualquer estado: o título fica sempre no meio",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.41/Jarvis-1.1.41.ipa",
+     "size": 8656161,
+     "minOSVersion": "26.0",
+     "sha256": "6f432da2dab94a105fb0ca41efab319c90247fcbd0a8252bdeb01f804bfca5a4"
+    },
+    {
      "version": "1.1.40",
      "buildVersion": "304",
      "date": "2026-12-24T08:18:52-04:00",
@@ -99,16 +109,6 @@
      "size": 8638738,
      "minOSVersion": "26.0",
      "sha256": "1b127b7874675298270c306c861f3a4091991568caf3df6505934336798c9c8a"
-    },
-    {
-     "version": "1.1.36",
-     "buildVersion": "300",
-     "date": "2026-12-24T04:24:37-04:00",
-     "localizedDescription": "Beta › Starlink: plano, faturas, preços e avisos da assinatura, lidos dos e-mails",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.36/Jarvis-1.1.36.ipa",
-     "size": 8672642,
-     "minOSVersion": "26.0",
-     "sha256": "b83847cafd2bcf04180d825a1448951c4d2b5e391b9b6ba593d507dbc6d4dec1"
     }
    ],
    "appPermissions": {
