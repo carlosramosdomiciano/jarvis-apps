@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.69",
+     "buildVersion": "333",
+     "date": "2026-12-25T09:51:39-04:00",
+     "localizedDescription": "Servidor: com um reinício em curso, o outro trilho fica apagado; texto com a lista nova",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.69/Jarvis-1.1.69.ipa",
+     "size": 9782994,
+     "minOSVersion": "26.0",
+     "sha256": "e4f72b049d3f02974e7bf61482b06fcb0f90fc8e714a31b402042e5ade91a30d"
+    },
+    {
      "version": "1.1.68",
      "buildVersion": "332",
      "date": "2026-12-25T09:40:20-04:00",
@@ -99,16 +109,6 @@
      "size": 9681186,
      "minOSVersion": "26.0",
      "sha256": "73db7f792cbebf624ba4ab5ed59ac85940361c4e7576be9e0b6d38790e674f48"
-    },
-    {
-     "version": "1.1.64",
-     "buildVersion": "328",
-     "date": "2026-12-24T21:19:09-04:00",
-     "localizedDescription": "Arquivos: busca fixa no alto e perguntas que não perdem o item",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.64/Jarvis-1.1.64.ipa",
-     "size": 9648178,
-     "minOSVersion": "26.0",
-     "sha256": "41a8642622bde5d1f5581b3bc8e292d889a3ee88ed063b780f8c79111b04888a"
     }
    ],
    "appPermissions": {
