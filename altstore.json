@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.70",
+     "buildVersion": "334",
+     "date": "2026-12-25T11:17:01-04:00",
+     "localizedDescription": "Controle do ar: cada modo mostra só o que o ar aceita",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.70/Jarvis-1.1.70.ipa",
+     "size": 9782995,
+     "minOSVersion": "26.0",
+     "sha256": "df18f85c07808df5c60f1aa8715a53047f4e2eb59490ec0ccece695d1aa8761b"
+    },
+    {
      "version": "1.1.69",
      "buildVersion": "333",
      "date": "2026-12-25T09:51:39-04:00",
@@ -99,16 +109,6 @@
      "size": 9681186,
      "minOSVersion": "26.0",
      "sha256": "43314a7fa12f2059dfc5453684b6ad7e1420ab973d18bdd6c817b2685d9e4661"
-    },
-    {
-     "version": "1.1.65",
-     "buildVersion": "329",
-     "date": "2026-12-24T21:27:57-04:00",
-     "localizedDescription": "Controles: ar-condicionado em beta, pelo plugin próprio",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.65/Jarvis-1.1.65.ipa",
-     "size": 9681186,
-     "minOSVersion": "26.0",
-     "sha256": "73db7f792cbebf624ba4ab5ed59ac85940361c4e7576be9e0b6d38790e674f48"
     }
    ],
    "appPermissions": {
