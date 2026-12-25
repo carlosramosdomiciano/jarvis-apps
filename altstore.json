@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.63",
+     "buildVersion": "327",
+     "date": "2026-12-24T21:05:04-04:00",
+     "localizedDescription": "Servidor: reiniciar é deslizar até o fim, com Face ID, como no portão",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.63/Jarvis-1.1.63.ipa",
+     "size": 9109938,
+     "minOSVersion": "26.0",
+     "sha256": "39eef1a61b37ce007758c729a416496846d969701e59d3d01c9d350f4fdd26ca"
+    },
+    {
      "version": "1.1.62",
      "buildVersion": "326",
      "date": "2026-12-24T20:43:46-04:00",
@@ -99,16 +109,6 @@
      "size": 8927650,
      "minOSVersion": "26.0",
      "sha256": "acbdaaae7bb3a48e514275dc1089ed6b3e86f8b366ad149b6c612c8d239c7218"
-    },
-    {
-     "version": "1.1.58",
-     "buildVersion": "322",
-     "date": "2026-12-24T19:20:01-04:00",
-     "localizedDescription": "Acessos: um botão só copia o link de pareamento e abre a versão web do OpenCode já conectada",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.58/Jarvis-1.1.58.ipa",
-     "size": 8893586,
-     "minOSVersion": "26.0",
-     "sha256": "181b2d4e32b5b52ae0d68f8632602bde041e6d603428c9a0e8381634e20cbbe6"
     }
    ],
    "appPermissions": {
