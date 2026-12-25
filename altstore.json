@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.61",
+     "buildVersion": "325",
+     "date": "2026-12-24T20:40:55-04:00",
+     "localizedDescription": "Resumo: a sessão do Claude que já zerou mostra 0%, como na aba IA",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.61/Jarvis-1.1.61.ipa",
+     "size": 8927665,
+     "minOSVersion": "26.0",
+     "sha256": "2d5dcd6e1ce61aa736237f69a5aca0e959fa1af9bfac012c17e3b215e29767c5"
+    },
+    {
      "version": "1.1.60",
      "buildVersion": "324",
      "date": "2026-12-24T20:06:30-04:00",
@@ -99,16 +109,6 @@
      "size": 8893570,
      "minOSVersion": "26.0",
      "sha256": "748246f31047ca61d1c311b693c7d1eb50122395f16cab8098010d3a9285613a"
-    },
-    {
-     "version": "1.1.56",
-     "buildVersion": "320",
-     "date": "2026-12-24T16:26:35-04:00",
-     "localizedDescription": "Usina Solar: \"Ver no gráfico\" dos alertas já rola a tela até o gráfico",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.56/Jarvis-1.1.56.ipa",
-     "size": 8877123,
-     "minOSVersion": "26.0",
-     "sha256": "4c1e545393914d6a5cf52e065751c5d4b6896508dbf4e16e829860c6e54217d5"
     }
    ],
    "appPermissions": {
