@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.67",
+     "buildVersion": "331",
+     "date": "2026-12-25T09:16:26-04:00",
+     "localizedDescription": "Servidor: reiniciar abre o andamento no cartão, até os programas voltarem",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.67/Jarvis-1.1.67.ipa",
+     "size": 9748338,
+     "minOSVersion": "26.0",
+     "sha256": "98262129f86faa8813b9a1c3501ad94dc7536e7fd90e3e20a0bdc1ed4f780d23"
+    },
+    {
      "version": "1.1.66",
      "buildVersion": "330",
      "date": "2026-12-24T21:30:28-04:00",
@@ -99,16 +109,6 @@
      "size": 9109938,
      "minOSVersion": "26.0",
      "sha256": "39eef1a61b37ce007758c729a416496846d969701e59d3d01c9d350f4fdd26ca"
-    },
-    {
-     "version": "1.1.62",
-     "buildVersion": "326",
-     "date": "2026-12-24T20:43:46-04:00",
-     "localizedDescription": "Servidor › Testes: regressões em falha, erros repetidos, histórico e Rodar agora",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.62/Jarvis-1.1.62.ipa",
-     "size": 9109873,
-     "minOSVersion": "26.0",
-     "sha256": "5140931622367b802836d4d347d15fbbfec7a253575e2431a34dbc8c764915c1"
     }
    ],
    "appPermissions": {
