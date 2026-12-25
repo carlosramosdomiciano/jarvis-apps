@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.59",
+     "buildVersion": "323",
+     "date": "2026-12-24T19:44:28-04:00",
+     "localizedDescription": "iPhone: corrige a auditoria de 24/12 (ditado, balão repetido, modelos prontos, gráfico da usina e telas)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.59/Jarvis-1.1.59.ipa",
+     "size": 8927650,
+     "minOSVersion": "26.0",
+     "sha256": "acbdaaae7bb3a48e514275dc1089ed6b3e86f8b366ad149b6c612c8d239c7218"
+    },
+    {
      "version": "1.1.58",
      "buildVersion": "322",
      "date": "2026-12-24T19:20:01-04:00",
@@ -99,16 +109,6 @@
      "size": 8877106,
      "minOSVersion": "26.0",
      "sha256": "f8a41fcec55590fc533d16cc826b523c3194795e35b5d5201710827d74ef66d4"
-    },
-    {
-     "version": "1.1.54",
-     "buildVersion": "318",
-     "date": "2026-12-24T15:01:16-04:00",
-     "localizedDescription": "Usina Solar: a curva do dia mostra em cinza onde faltou produção ou leitura",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.54/Jarvis-1.1.54.ipa",
-     "size": 8794177,
-     "minOSVersion": "26.0",
-     "sha256": "8d7f077ab283bce8db441df1e6e7dbf86fe319e7394b303491fcb8cba90a0f6e"
     }
    ],
    "appPermissions": {
