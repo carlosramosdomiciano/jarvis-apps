@@ -405,6 +405,16 @@
    "category": "entertainment",
    "versions": [
     {
+     "version": "1.0.34",
+     "buildVersion": "34",
+     "date": "2026-12-24T20:01:25-04:00",
+     "localizedDescription": "Player: voltar para a tela cheia com o vídeo pausado já dá o play",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.34/YouTube-da-Alice-1.0.34.ipa",
+     "size": 1122652,
+     "sha256": "42668404e57a00e7a44cd3b9c9511a674826dd9832fb22eb1e94f4bd59d38a07",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.33",
      "buildVersion": "33",
      "date": "2026-12-24T19:38:31-04:00",
@@ -422,16 +432,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.32/YouTube-da-Alice-1.0.32.ipa",
      "size": 1051806,
      "sha256": "3e905e0bf3d2c4ec426b331fbeb15c1db4b63faad1e8fe6a6ca4dea3db76b343",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.31",
-     "buildVersion": "31",
-     "date": "2026-12-21T17:08:51-04:00",
-     "localizedDescription": "Apaga do aparelho o que saiu do catálogo do servidor, depois de os novos chegarem",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.31/YouTube-da-Alice-1.0.31.ipa",
-     "size": 1046094,
-     "sha256": "cb8909bde97054163b894aaa569770cbc9ed202485c946f7a331869dce181bb7",
      "minOSVersion": "26.0"
     }
    ],
