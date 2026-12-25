@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.68",
+     "buildVersion": "332",
+     "date": "2026-12-25T09:40:20-04:00",
+     "localizedDescription": "Controle do ar: faixa Auto nos seletores, azul cheio e ícones que sobem, giram e inclinam",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.68/Jarvis-1.1.68.ipa",
+     "size": 9782994,
+     "minOSVersion": "26.0",
+     "sha256": "b6d6491600851da6dd927d4a0ac6fa4333602876acaae20ba0429ae8e728e314"
+    },
+    {
      "version": "1.1.67",
      "buildVersion": "331",
      "date": "2026-12-25T09:16:26-04:00",
@@ -99,16 +109,6 @@
      "size": 9648178,
      "minOSVersion": "26.0",
      "sha256": "41a8642622bde5d1f5581b3bc8e292d889a3ee88ed063b780f8c79111b04888a"
-    },
-    {
-     "version": "1.1.63",
-     "buildVersion": "327",
-     "date": "2026-12-24T21:05:04-04:00",
-     "localizedDescription": "Servidor: reiniciar é deslizar até o fim, com Face ID, como no portão",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.63/Jarvis-1.1.63.ipa",
-     "size": 9109938,
-     "minOSVersion": "26.0",
-     "sha256": "39eef1a61b37ce007758c729a416496846d969701e59d3d01c9d350f4fdd26ca"
     }
    ],
    "appPermissions": {
