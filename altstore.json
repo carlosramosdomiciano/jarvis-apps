@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.74",
+     "buildVersion": "338",
+     "date": "2026-12-25T13:01:31-04:00",
+     "localizedDescription": "Controle do ar: consumo com o histórico da LG, dias de uso e cartão Sobre o aparelho",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.74/Jarvis-1.1.74.ipa",
+     "size": 9968754,
+     "minOSVersion": "26.0",
+     "sha256": "aec97a3d8bfb992dd4c7fb31000c60ea40bf58d199ca551f1b571a8d9c9514c9"
+    },
+    {
      "version": "1.1.73",
      "buildVersion": "337",
      "date": "2026-12-25T12:19:04-04:00",
@@ -99,16 +109,6 @@
      "size": 9782995,
      "minOSVersion": "26.0",
      "sha256": "df18f85c07808df5c60f1aa8715a53047f4e2eb59490ec0ccece695d1aa8761b"
-    },
-    {
-     "version": "1.1.69",
-     "buildVersion": "333",
-     "date": "2026-12-25T09:51:39-04:00",
-     "localizedDescription": "Servidor: com um reinício em curso, o outro trilho fica apagado; texto com a lista nova",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.69/Jarvis-1.1.69.ipa",
-     "size": 9782994,
-     "minOSVersion": "26.0",
-     "sha256": "e4f72b049d3f02974e7bf61482b06fcb0f90fc8e714a31b402042e5ade91a30d"
     }
    ],
    "appPermissions": {
