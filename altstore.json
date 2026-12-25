@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.65",
+     "buildVersion": "329",
+     "date": "2026-12-24T21:27:57-04:00",
+     "localizedDescription": "Controles: ar-condicionado em beta, pelo plugin próprio",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.65/Jarvis-1.1.65.ipa",
+     "size": 9681186,
+     "minOSVersion": "26.0",
+     "sha256": "73db7f792cbebf624ba4ab5ed59ac85940361c4e7576be9e0b6d38790e674f48"
+    },
+    {
      "version": "1.1.64",
      "buildVersion": "328",
      "date": "2026-12-24T21:19:09-04:00",
@@ -99,16 +109,6 @@
      "size": 8927665,
      "minOSVersion": "26.0",
      "sha256": "2d5dcd6e1ce61aa736237f69a5aca0e959fa1af9bfac012c17e3b215e29767c5"
-    },
-    {
-     "version": "1.1.60",
-     "buildVersion": "324",
-     "date": "2026-12-24T20:06:30-04:00",
-     "localizedDescription": "OpenCode: conversa reaproveitada envia a escolha até no Automático e deixa de ser reaproveitada quando aberta",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.60/Jarvis-1.1.60.ipa",
-     "size": 8927666,
-     "minOSVersion": "26.0",
-     "sha256": "b9e08f928543df8d3ce7f3507aa9d4137dbde13ac54f9f8167ce865d7afcbab2"
     }
    ],
    "appPermissions": {
