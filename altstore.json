@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.76",
+     "buildVersion": "340",
+     "date": "2026-12-25T18:21:08-04:00",
+     "localizedDescription": "Resumo: Críticos separados dos Alertas, com os problemas de todas as áreas; \"Mais informações\" abre a parte certa (Fibra, Starlink, Plano móvel, faturas)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.76/Jarvis-1.1.76.ipa",
+     "size": 10052226,
+     "minOSVersion": "26.0",
+     "sha256": "dd8fd42bf750088f5a9a64123a4a3def67b4adcaaa5b6c36bfe1ee326e3a399e"
+    },
+    {
      "version": "1.1.75",
      "buildVersion": "339",
      "date": "2026-12-25T17:50:43-04:00",
@@ -99,16 +109,6 @@
      "size": 9919249,
      "minOSVersion": "26.0",
      "sha256": "614c96040b8c30cfe2b4fe946fbeef5cacb963fa4a1a7d6fdf91ba3b0e1c9ffa"
-    },
-    {
-     "version": "1.1.71",
-     "buildVersion": "335",
-     "date": "2026-12-25T11:54:42-04:00",
-     "localizedDescription": "Controle do ar: trocar de modo com transição suave",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.71/Jarvis-1.1.71.ipa",
-     "size": 9799713,
-     "minOSVersion": "26.0",
-     "sha256": "b67ba59f67a998cbd654e510ed09062b71ed1ae93ff7ab8157be7a9917802931"
     }
    ],
    "appPermissions": {
