@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.78",
+     "buildVersion": "342",
+     "date": "2026-12-25T19:13:21-04:00",
+     "localizedDescription": "Alertas: cada um abre a tela em que se resolve",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.78/Jarvis-1.1.78.ipa",
+     "size": 10152179,
+     "minOSVersion": "26.0",
+     "sha256": "cf69dcc002c113cee97174f6d019a2b1fdb9630f7bf7f763c7bfc7422019605a"
+    },
+    {
      "version": "1.1.77",
      "buildVersion": "341",
      "date": "2026-12-25T18:46:52-04:00",
@@ -99,16 +109,6 @@
      "size": 9968754,
      "minOSVersion": "26.0",
      "sha256": "aec97a3d8bfb992dd4c7fb31000c60ea40bf58d199ca551f1b571a8d9c9514c9"
-    },
-    {
-     "version": "1.1.73",
-     "buildVersion": "337",
-     "date": "2026-12-25T12:19:04-04:00",
-     "localizedDescription": "Plano móvel: análise, planos anteriores com preço por GB, projeção e número completo",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.73/Jarvis-1.1.73.ipa",
-     "size": 9952258,
-     "minOSVersion": "26.0",
-     "sha256": "47a081049e2462a2b20a0d6186e392f8784bc8634d0b5d8421321ef2ba6c9b7a"
     }
    ],
    "appPermissions": {
