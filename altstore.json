@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.72",
+     "buildVersion": "336",
+     "date": "2026-12-25T12:03:31-04:00",
+     "localizedDescription": "Controle do ar: programação semanal, consumo e conforto inteligente na segunda tela; Jato mostra Auto",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.72/Jarvis-1.1.72.ipa",
+     "size": 9919249,
+     "minOSVersion": "26.0",
+     "sha256": "614c96040b8c30cfe2b4fe946fbeef5cacb963fa4a1a7d6fdf91ba3b0e1c9ffa"
+    },
+    {
      "version": "1.1.71",
      "buildVersion": "335",
      "date": "2026-12-25T11:54:42-04:00",
@@ -99,16 +109,6 @@
      "size": 9782994,
      "minOSVersion": "26.0",
      "sha256": "b6d6491600851da6dd927d4a0ac6fa4333602876acaae20ba0429ae8e728e314"
-    },
-    {
-     "version": "1.1.67",
-     "buildVersion": "331",
-     "date": "2026-12-25T09:16:26-04:00",
-     "localizedDescription": "Servidor: reiniciar abre o andamento no cartão, até os programas voltarem",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.67/Jarvis-1.1.67.ipa",
-     "size": 9748338,
-     "minOSVersion": "26.0",
-     "sha256": "98262129f86faa8813b9a1c3501ad94dc7536e7fd90e3e20a0bdc1ed4f780d23"
     }
    ],
    "appPermissions": {
