@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.73",
+     "buildVersion": "337",
+     "date": "2026-12-25T12:19:04-04:00",
+     "localizedDescription": "Plano móvel: análise, planos anteriores com preço por GB, projeção e número completo",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.73/Jarvis-1.1.73.ipa",
+     "size": 9952258,
+     "minOSVersion": "26.0",
+     "sha256": "47a081049e2462a2b20a0d6186e392f8784bc8634d0b5d8421321ef2ba6c9b7a"
+    },
+    {
      "version": "1.1.72",
      "buildVersion": "336",
      "date": "2026-12-25T12:03:31-04:00",
@@ -99,16 +109,6 @@
      "size": 9782994,
      "minOSVersion": "26.0",
      "sha256": "e4f72b049d3f02974e7bf61482b06fcb0f90fc8e714a31b402042e5ade91a30d"
-    },
-    {
-     "version": "1.1.68",
-     "buildVersion": "332",
-     "date": "2026-12-25T09:40:20-04:00",
-     "localizedDescription": "Controle do ar: faixa Auto nos seletores, azul cheio e ícones que sobem, giram e inclinam",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.68/Jarvis-1.1.68.ipa",
-     "size": 9782994,
-     "minOSVersion": "26.0",
-     "sha256": "b6d6491600851da6dd927d4a0ac6fa4333602876acaae20ba0429ae8e728e314"
     }
    ],
    "appPermissions": {
