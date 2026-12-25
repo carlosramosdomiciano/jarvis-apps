@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.60",
+     "buildVersion": "324",
+     "date": "2026-12-24T20:06:30-04:00",
+     "localizedDescription": "OpenCode: conversa reaproveitada envia a escolha até no Automático e deixa de ser reaproveitada quando aberta",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.60/Jarvis-1.1.60.ipa",
+     "size": 8927666,
+     "minOSVersion": "26.0",
+     "sha256": "b9e08f928543df8d3ce7f3507aa9d4137dbde13ac54f9f8167ce865d7afcbab2"
+    },
+    {
      "version": "1.1.59",
      "buildVersion": "323",
      "date": "2026-12-24T19:44:28-04:00",
@@ -99,16 +109,6 @@
      "size": 8877123,
      "minOSVersion": "26.0",
      "sha256": "4c1e545393914d6a5cf52e065751c5d4b6896508dbf4e16e829860c6e54217d5"
-    },
-    {
-     "version": "1.1.55",
-     "buildVersion": "319",
-     "date": "2026-12-24T15:21:05-04:00",
-     "localizedDescription": "Usina Solar: corrige a compilação dos alertas (import que faltava)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.55/Jarvis-1.1.55.ipa",
-     "size": 8877106,
-     "minOSVersion": "26.0",
-     "sha256": "f8a41fcec55590fc533d16cc826b523c3194795e35b5d5201710827d74ef66d4"
     }
    ],
    "appPermissions": {
