@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.77",
+     "buildVersion": "341",
+     "date": "2026-12-25T18:46:52-04:00",
+     "localizedDescription": "Testes: erros dos serviços, versões e correções; a tela abre com a última leitura",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.77/Jarvis-1.1.77.ipa",
+     "size": 10135730,
+     "minOSVersion": "26.0",
+     "sha256": "70d265334534f3566129ff40714cb0c4152e2471175031617a769ae659e377d3"
+    },
+    {
      "version": "1.1.76",
      "buildVersion": "340",
      "date": "2026-12-25T18:21:08-04:00",
@@ -99,16 +109,6 @@
      "size": 9952258,
      "minOSVersion": "26.0",
      "sha256": "47a081049e2462a2b20a0d6186e392f8784bc8634d0b5d8421321ef2ba6c9b7a"
-    },
-    {
-     "version": "1.1.72",
-     "buildVersion": "336",
-     "date": "2026-12-25T12:03:31-04:00",
-     "localizedDescription": "Controle do ar: programação semanal, consumo e conforto inteligente na segunda tela; Jato mostra Auto",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.72/Jarvis-1.1.72.ipa",
-     "size": 9919249,
-     "minOSVersion": "26.0",
-     "sha256": "614c96040b8c30cfe2b4fe946fbeef5cacb963fa4a1a7d6fdf91ba3b0e1c9ffa"
     }
    ],
    "appPermissions": {
