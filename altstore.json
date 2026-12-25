@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.64",
+     "buildVersion": "328",
+     "date": "2026-12-24T21:19:09-04:00",
+     "localizedDescription": "Arquivos: busca fixa no alto e perguntas que não perdem o item",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.64/Jarvis-1.1.64.ipa",
+     "size": 9648178,
+     "minOSVersion": "26.0",
+     "sha256": "41a8642622bde5d1f5581b3bc8e292d889a3ee88ed063b780f8c79111b04888a"
+    },
+    {
      "version": "1.1.63",
      "buildVersion": "327",
      "date": "2026-12-24T21:05:04-04:00",
@@ -99,16 +109,6 @@
      "size": 8927666,
      "minOSVersion": "26.0",
      "sha256": "b9e08f928543df8d3ce7f3507aa9d4137dbde13ac54f9f8167ce865d7afcbab2"
-    },
-    {
-     "version": "1.1.59",
-     "buildVersion": "323",
-     "date": "2026-12-24T19:44:28-04:00",
-     "localizedDescription": "iPhone: corrige a auditoria de 24/12 (ditado, balão repetido, modelos prontos, gráfico da usina e telas)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.59/Jarvis-1.1.59.ipa",
-     "size": 8927650,
-     "minOSVersion": "26.0",
-     "sha256": "acbdaaae7bb3a48e514275dc1089ed6b3e86f8b366ad149b6c612c8d239c7218"
     }
    ],
    "appPermissions": {
