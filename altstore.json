@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.62",
+     "buildVersion": "326",
+     "date": "2026-12-24T20:43:46-04:00",
+     "localizedDescription": "Servidor › Testes: regressões em falha, erros repetidos, histórico e Rodar agora",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.62/Jarvis-1.1.62.ipa",
+     "size": 9109873,
+     "minOSVersion": "26.0",
+     "sha256": "5140931622367b802836d4d347d15fbbfec7a253575e2431a34dbc8c764915c1"
+    },
+    {
      "version": "1.1.61",
      "buildVersion": "325",
      "date": "2026-12-24T20:40:55-04:00",
@@ -99,16 +109,6 @@
      "size": 8893586,
      "minOSVersion": "26.0",
      "sha256": "181b2d4e32b5b52ae0d68f8632602bde041e6d603428c9a0e8381634e20cbbe6"
-    },
-    {
-     "version": "1.1.57",
-     "buildVersion": "321",
-     "date": "2026-12-24T16:47:00-04:00",
-     "localizedDescription": "Histórico por dia: botão Hoje ao lado da data para voltar ao dia atual",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.57/Jarvis-1.1.57.ipa",
-     "size": 8893570,
-     "minOSVersion": "26.0",
-     "sha256": "748246f31047ca61d1c311b693c7d1eb50122395f16cab8098010d3a9285613a"
     }
    ],
    "appPermissions": {
