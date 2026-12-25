@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.75",
+     "buildVersion": "339",
+     "date": "2026-12-25T17:50:43-04:00",
+     "localizedDescription": "Velocidade: funções locais viram valores dentro da tela",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.75/Jarvis-1.1.75.ipa",
+     "size": 10035778,
+     "minOSVersion": "26.0",
+     "sha256": "2cadbdad681af671459369f1ad937ee7613adc501dd2d9f6b30eb9660f6ca506"
+    },
+    {
      "version": "1.1.74",
      "buildVersion": "338",
      "date": "2026-12-25T13:01:31-04:00",
@@ -99,16 +109,6 @@
      "size": 9799713,
      "minOSVersion": "26.0",
      "sha256": "b67ba59f67a998cbd654e510ed09062b71ed1ae93ff7ab8157be7a9917802931"
-    },
-    {
-     "version": "1.1.70",
-     "buildVersion": "334",
-     "date": "2026-12-25T11:17:01-04:00",
-     "localizedDescription": "Controle do ar: cada modo mostra só o que o ar aceita",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.70/Jarvis-1.1.70.ipa",
-     "size": 9782995,
-     "minOSVersion": "26.0",
-     "sha256": "df18f85c07808df5c60f1aa8715a53047f4e2eb59490ec0ccece695d1aa8761b"
     }
    ],
    "appPermissions": {
