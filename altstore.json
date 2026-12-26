@@ -405,6 +405,16 @@
    "category": "entertainment",
    "versions": [
     {
+     "version": "1.0.37",
+     "buildVersion": "37",
+     "date": "2026-12-26T09:47:16-04:00",
+     "localizedDescription": "Servidor de vídeos: escolher a resolução (360p, 480p, 720p ou 1080p)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.37/YouTube-da-Alice-1.0.37.ipa",
+     "size": 1155599,
+     "sha256": "0c0feea40d74a15f3c3bcfdc0502b651ce2e3c4a2b747925c4f0de91fa6c84ce",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.36",
      "buildVersion": "36",
      "date": "2026-12-26T09:40:44-04:00",
@@ -422,16 +432,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.35/YouTube-da-Alice-1.0.35.ipa",
      "size": 1122653,
      "sha256": "a0c4bf9bcb77369c1b72284bbc4287f8704f7b003cac9bd48253f44ac6f9cf37",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.34",
-     "buildVersion": "34",
-     "date": "2026-12-24T20:01:25-04:00",
-     "localizedDescription": "Player: voltar para a tela cheia com o vídeo pausado já dá o play",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.34/YouTube-da-Alice-1.0.34.ipa",
-     "size": 1122652,
-     "sha256": "42668404e57a00e7a44cd3b9c9511a674826dd9832fb22eb1e94f4bd59d38a07",
      "minOSVersion": "26.0"
     }
    ],
