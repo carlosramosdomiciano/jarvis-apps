@@ -405,6 +405,16 @@
    "category": "entertainment",
    "versions": [
     {
+     "version": "1.0.35",
+     "buildVersion": "35",
+     "date": "2026-12-25T23:41:46-04:00",
+     "localizedDescription": "Trava dos adultos: conta fácil, com números de 1 a 9",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.35/YouTube-da-Alice-1.0.35.ipa",
+     "size": 1122653,
+     "sha256": "a0c4bf9bcb77369c1b72284bbc4287f8704f7b003cac9bd48253f44ac6f9cf37",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.34",
      "buildVersion": "34",
      "date": "2026-12-24T20:01:25-04:00",
@@ -422,16 +432,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.33/YouTube-da-Alice-1.0.33.ipa",
      "size": 1122654,
      "sha256": "3bcff4eff026c96830a319d463ac0e08d3d8880ffd5bdbd97d8033e6a12d8ac0",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.32",
-     "buildVersion": "32",
-     "date": "2026-12-21T17:21:22-04:00",
-     "localizedDescription": "Ícone do YouTube da Alice maior: play, coração e brilhos com mais presença",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.32/YouTube-da-Alice-1.0.32.ipa",
-     "size": 1051806,
-     "sha256": "3e905e0bf3d2c4ec426b331fbeb15c1db4b63faad1e8fe6a6ca4dea3db76b343",
      "minOSVersion": "26.0"
     }
    ],
