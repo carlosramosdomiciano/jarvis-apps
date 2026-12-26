@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.86",
+     "buildVersion": "350",
+     "date": "2026-12-26T07:43:32-04:00",
+     "localizedDescription": "Provedores: escolher os modelos marcados, em sincronia com a FreeLLMAPI",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.86/Jarvis-1.1.86.ipa",
+     "size": 10452228,
+     "minOSVersion": "26.0",
+     "sha256": "14b12bebe19579778cec9195fcddf8fd0e2f48da89feb2c63b4e34c228e395b1"
+    },
+    {
      "version": "1.1.85",
      "buildVersion": "349",
      "date": "2026-12-25T21:28:13-04:00",
@@ -99,16 +109,6 @@
      "size": 10239268,
      "minOSVersion": "26.0",
      "sha256": "780897065fad52f19ca04c82dd0efa1dbc4b6d9c722f6f54f3de2b1c207c5ee0"
-    },
-    {
-     "version": "1.1.81",
-     "buildVersion": "345",
-     "date": "2026-12-25T20:36:32-04:00",
-     "localizedDescription": "Lugares do clima: o teclado fecha no OK, ao tocar fora, ao rolar e nos botões",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.81/Jarvis-1.1.81.ipa",
-     "size": 10239267,
-     "minOSVersion": "26.0",
-     "sha256": "379d12030963e145c3f33ea97ec69f53dd11130efbc4c621c8595a81d3f83f67"
     }
    ],
    "appPermissions": {
