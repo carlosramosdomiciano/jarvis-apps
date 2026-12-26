@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.91",
+     "buildVersion": "355",
+     "date": "2026-12-26T11:08:22-04:00",
+     "localizedDescription": "Acessos: ícone do cartão do YouTube da Alice",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.91/Jarvis-1.1.91.ipa",
+     "size": 10452996,
+     "minOSVersion": "26.0",
+     "sha256": "7692a84a833fcddfb2ebaa6fa99fcef37a8299290869d92cb47d07fa267bdee7"
+    },
+    {
      "version": "1.1.90",
      "buildVersion": "354",
      "date": "2026-12-26T10:06:52-04:00",
@@ -99,16 +109,6 @@
      "size": 10468612,
      "minOSVersion": "26.0",
      "sha256": "88bfb22e846ad9320e5d1264ecfb5738a88a7c55d2b0439a96f11ee60f86535b"
-    },
-    {
-     "version": "1.1.86",
-     "buildVersion": "350",
-     "date": "2026-12-26T07:43:32-04:00",
-     "localizedDescription": "Provedores: escolher os modelos marcados, em sincronia com a FreeLLMAPI",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.86/Jarvis-1.1.86.ipa",
-     "size": 10452228,
-     "minOSVersion": "26.0",
-     "sha256": "14b12bebe19579778cec9195fcddf8fd0e2f48da89feb2c63b4e34c228e395b1"
     }
    ],
    "appPermissions": {
