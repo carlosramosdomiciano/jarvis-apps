@@ -13,7 +13,7 @@
    "bundleIdentifier": "app.jarvis.central",
    "developerName": "Jarvis · feito em casa",
    "subtitle": "Portão, TV, ar, energia e servidor num app só",
-   "localizedDescription": "A casa e o servidor na palma da mão: abrir o portão, ligar o ar, ver quanto a usina solar está gerando e saber se está tudo funcionando.\n\nCASA\n• Portão: abertura total, parcial e fechar, com o estado ao vivo\n• TV e ar-condicionado: controle completo, com teclado para a TV\n• Clima de casa e de onde você está, com previsão de 7 dias\n\nENERGIA E INTERNET\n• Usina solar: potência agora, produção por dia, mês e ano, e o que o clima explica\n• Faturas de energia: gasto, consumo e créditos\n• Internet: velocidade, tempo de resposta e quedas\n\nSERVIDOR\n• Resumo com a situação geral e o que precisa de atenção\n• Desempenho: processador, memória, temperatura, disco e rede, com histórico\n• Serviços, registro do que mudou, backup, arquivos e atalhos\n\nINTELIGÊNCIA ARTIFICIAL\n• Uso do Claude Code e do OpenCode, com limites e modelos\n• Conversa com o OpenCode dentro do app, por texto ou voz\n\nFORA DO APP\n• Widget com atalhos, botões na Central de Controle, botão de Ação e Siri\n• Avisos quando algo falha\n\nPERMISSÕES\n• Face ID: confirma que é você antes de ações sensíveis, como abrir o portão ou reiniciar algo.\n• Rede local: o Jarvis Home fala direto com o servidor Jarvis na sua rede de casa, sem precisar da VPN.\n• Localização, só com o app aberto: usa onde você está para mostrar o tempo do seu lugar. A localização não é guardada.\n• Microfone: usa o microfone para ditar mensagens ao OpenCode.\n• Reconhecimento de fala: transforma a sua fala em texto na conversa do OpenCode, no aparelho.\n• Notificações: avisa quando algo falha\n• Atualização em segundo plano: confere a situação com o app fechado\nDá para desligar qualquer uma nos Ajustes do iPhone: só o recurso ligado a ela deixa de funcionar.\n\nSEGURANÇA E PRIVACIDADE\n• Só entra aparelho autorizado, com certificado próprio ou pela VPN Tailscale\n• Ações sensíveis, como mexer no portão, pedem Face ID\n• Sem anúncios e sem rastreamento: os dados da casa vêm do servidor da casa\n• Nenhuma senha ou chave vai dentro do arquivo de instalação\n\nPARA INSTALAR\n• iPhone com iOS 26 ou iPad com iPadOS 26, ou mais novo\n• Ao instalar, escolha manter as extensões: sem elas, o widget e os botões não aparecem\n\nAs capturas usam dados fictícios.",
+   "localizedDescription": "A casa e o servidor na palma da mão: abrir o portão, ligar o ar, ver quanto a usina solar está gerando e saber se está tudo funcionando.\n\nCASA\n• Portão: abertura total, parcial e fechar, com o estado ao vivo\n• TV e ar-condicionado: controle completo, com teclado para a TV\n• Clima de casa e de onde você está, com previsão de 7 dias\n\nENERGIA E INTERNET\n• Usina solar: potência agora, produção por dia, mês e ano, e o que o clima explica\n• Faturas de energia: gasto, consumo e créditos\n• Internet: velocidade, tempo de resposta e quedas\n\nSERVIDOR\n• Resumo com a situação geral e o que precisa de atenção\n• Desempenho: processador, memória, temperatura, disco e rede, com histórico\n• Serviços, registro do que mudou, backup, arquivos e atalhos\n\nINTELIGÊNCIA ARTIFICIAL\n• Uso do Claude Code e do OpenCode, com limites e modelos\n• Conversa com o OpenCode dentro do app, por texto ou voz\n\nFORA DO APP\n• Widget com atalhos, botões na Central de Controle, botão de Ação e Siri\n• Avisos quando algo falha\n\nPERMISSÕES\n• Face ID: confirma que é você antes de ações sensíveis, como abrir o portão ou reiniciar algo.\n• Rede local: o Jarvis Home fala direto com o servidor Jarvis na sua rede de casa, sem precisar da VPN.\n• Localização, só com o app aberto: usa onde você está para mostrar o tempo do seu lugar. Só é guardada se você marcar a casa ou a usina com ela.\n• Microfone: usa o microfone para ditar mensagens ao OpenCode.\n• Reconhecimento de fala: transforma a sua fala em texto na conversa do OpenCode, no aparelho.\n• Notificações: avisa quando algo falha\n• Atualização em segundo plano: confere a situação com o app fechado\nDá para desligar qualquer uma nos Ajustes do iPhone: só o recurso ligado a ela deixa de funcionar.\n\nSEGURANÇA E PRIVACIDADE\n• Só entra aparelho autorizado, com certificado próprio ou pela VPN Tailscale\n• Ações sensíveis, como mexer no portão, pedem Face ID\n• Sem anúncios e sem rastreamento: os dados da casa vêm do servidor da casa\n• Nenhuma senha ou chave vai dentro do arquivo de instalação\n\nPARA INSTALAR\n• iPhone com iOS 26 ou iPad com iPadOS 26, ou mais novo\n• Ao instalar, escolha manter as extensões: sem elas, o widget e os botões não aparecem\n\nAs capturas usam dados fictícios.",
    "iconURL": "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/icon.png?v=febdad8045",
    "tintColor": "#3d66ff",
    "category": "utilities",
@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.80",
+     "buildVersion": "344",
+     "date": "2026-12-25T20:08:53-04:00",
+     "localizedDescription": "Lugares do clima: ponto exato por link do Google Maps, coordenadas ou GPS, conferido no mapa",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.80/Jarvis-1.1.80.ipa",
+     "size": 10239397,
+     "minOSVersion": "26.0",
+     "sha256": "06bb814b2aa3679969ea806d4d3999e601487100219476b8a56e3fe004720e1b"
+    },
+    {
      "version": "1.1.79",
      "buildVersion": "343",
      "date": "2026-12-25T20:07:43-04:00",
@@ -99,16 +109,6 @@
      "size": 10052226,
      "minOSVersion": "26.0",
      "sha256": "dd8fd42bf750088f5a9a64123a4a3def67b4adcaaa5b6c36bfe1ee326e3a399e"
-    },
-    {
-     "version": "1.1.75",
-     "buildVersion": "339",
-     "date": "2026-12-25T17:50:43-04:00",
-     "localizedDescription": "Velocidade: funções locais viram valores dentro da tela",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.75/Jarvis-1.1.75.ipa",
-     "size": 10035778,
-     "minOSVersion": "26.0",
-     "sha256": "2cadbdad681af671459369f1ad937ee7613adc501dd2d9f6b30eb9660f6ca506"
     }
    ],
    "appPermissions": {
@@ -116,7 +116,7 @@
     "privacy": {
      "NSFaceIDUsageDescription": "Confirma que é você antes de ações sensíveis, como abrir o portão ou reiniciar algo.",
      "NSLocalNetworkUsageDescription": "O Jarvis Home fala direto com o servidor Jarvis na sua rede de casa, sem precisar da VPN.",
-     "NSLocationWhenInUseUsageDescription": "Usa onde você está para mostrar o tempo do seu lugar. A localização não é guardada.",
+     "NSLocationWhenInUseUsageDescription": "Usa onde você está para mostrar o tempo do seu lugar. Só é guardada se você marcar a casa ou a usina com ela.",
      "NSMicrophoneUsageDescription": "Usa o microfone para ditar mensagens ao OpenCode.",
      "NSSpeechRecognitionUsageDescription": "Transforma a sua fala em texto na conversa do OpenCode, no aparelho."
     }
