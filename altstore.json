@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.79",
+     "buildVersion": "343",
+     "date": "2026-12-25T20:07:43-04:00",
+     "localizedDescription": "Testes: seção Vigilância e teste de contrato com as respostas reais da Central",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.79/Jarvis-1.1.79.ipa",
+     "size": 10201491,
+     "minOSVersion": "26.0",
+     "sha256": "a9cb9efdffbcec58fd7c923501e11865a25e9308d77d3367f28beb01effc6532"
+    },
+    {
      "version": "1.1.78",
      "buildVersion": "342",
      "date": "2026-12-25T19:13:21-04:00",
@@ -99,16 +109,6 @@
      "size": 10035778,
      "minOSVersion": "26.0",
      "sha256": "2cadbdad681af671459369f1ad937ee7613adc501dd2d9f6b30eb9660f6ca506"
-    },
-    {
-     "version": "1.1.74",
-     "buildVersion": "338",
-     "date": "2026-12-25T13:01:31-04:00",
-     "localizedDescription": "Controle do ar: consumo com o histórico da LG, dias de uso e cartão Sobre o aparelho",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.74/Jarvis-1.1.74.ipa",
-     "size": 9968754,
-     "minOSVersion": "26.0",
-     "sha256": "aec97a3d8bfb992dd4c7fb31000c60ea40bf58d199ca551f1b571a8d9c9514c9"
     }
    ],
    "appPermissions": {
