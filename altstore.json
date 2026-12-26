@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.90",
+     "buildVersion": "354",
+     "date": "2026-12-26T10:06:52-04:00",
+     "localizedDescription": "Casa 3D: nada passa das paredes na casa toda, rodapé, e cômodos numa fileira de botões",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.90/Jarvis-1.1.90.ipa",
+     "size": 10452996,
+     "minOSVersion": "26.0",
+     "sha256": "bb3e4c42fb5bb03c8d11b6b12bc0ce3f47e215119aa0d0900f7a9923c7b86759"
+    },
+    {
      "version": "1.1.89",
      "buildVersion": "353",
      "date": "2026-12-26T10:05:01-04:00",
@@ -99,16 +109,6 @@
      "size": 10452228,
      "minOSVersion": "26.0",
      "sha256": "14b12bebe19579778cec9195fcddf8fd0e2f48da89feb2c63b4e34c228e395b1"
-    },
-    {
-     "version": "1.1.85",
-     "buildVersion": "349",
-     "date": "2026-12-25T21:28:13-04:00",
-     "localizedDescription": "Análise da usina: comparar com o mesmo dia ou mês do ano passado",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.85/Jarvis-1.1.85.ipa",
-     "size": 10402836,
-     "minOSVersion": "26.0",
-     "sha256": "b095b6704fd59630ff4fd0f0647078db59e8c4195eb79222e25bfbabdd77ef65"
     }
    ],
    "appPermissions": {
