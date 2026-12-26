@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.85",
+     "buildVersion": "349",
+     "date": "2026-12-25T21:28:13-04:00",
+     "localizedDescription": "Análise da usina: comparar com o mesmo dia ou mês do ano passado",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.85/Jarvis-1.1.85.ipa",
+     "size": 10402836,
+     "minOSVersion": "26.0",
+     "sha256": "b095b6704fd59630ff4fd0f0647078db59e8c4195eb79222e25bfbabdd77ef65"
+    },
+    {
      "version": "1.1.84",
      "buildVersion": "348",
      "date": "2026-12-25T21:19:43-04:00",
@@ -99,16 +109,6 @@
      "size": 10239267,
      "minOSVersion": "26.0",
      "sha256": "379d12030963e145c3f33ea97ec69f53dd11130efbc4c621c8595a81d3f83f67"
-    },
-    {
-     "version": "1.1.80",
-     "buildVersion": "344",
-     "date": "2026-12-25T20:08:53-04:00",
-     "localizedDescription": "Lugares do clima: ponto exato por link do Google Maps, coordenadas ou GPS, conferido no mapa",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.80/Jarvis-1.1.80.ipa",
-     "size": 10239397,
-     "minOSVersion": "26.0",
-     "sha256": "06bb814b2aa3679969ea806d4d3999e601487100219476b8a56e3fe004720e1b"
     }
    ],
    "appPermissions": {
