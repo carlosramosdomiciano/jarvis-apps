@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.88",
+     "buildVersion": "352",
+     "date": "2026-12-26T09:26:14-04:00",
+     "localizedDescription": "Casa 3D: cor de reserva com todos os campos (o compilador do Linux pede)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.88/Jarvis-1.1.88.ipa",
+     "size": 10520773,
+     "minOSVersion": "26.0",
+     "sha256": "05a876e328044cbc1c25b08650be218c90b40f6fe1ce98e07fde92fe187c6677"
+    },
+    {
      "version": "1.1.87",
      "buildVersion": "351",
      "date": "2026-12-26T09:07:15-04:00",
@@ -99,16 +109,6 @@
      "size": 10402724,
      "minOSVersion": "26.0",
      "sha256": "d0da465f789b1e6dc8ffb82e4db208b0048913f6fca0503211bc7a71412d8bca"
-    },
-    {
-     "version": "1.1.83",
-     "buildVersion": "347",
-     "date": "2026-12-25T21:16:47-04:00",
-     "localizedDescription": "Análise da usina: \"Previsto\" no lugar de \"Previsto de manhã\"",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.83/Jarvis-1.1.83.ipa",
-     "size": 10239267,
-     "minOSVersion": "26.0",
-     "sha256": "842e33f713c46df6e8635617ad6da47ef860891533bf649fb42c593043f81b0e"
     }
    ],
    "appPermissions": {
