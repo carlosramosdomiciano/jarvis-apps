@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.84",
+     "buildVersion": "348",
+     "date": "2026-12-25T21:19:43-04:00",
+     "localizedDescription": "Casa 3D: campos do móvel em linhas separadas (o compilador do Linux recusava)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.84/Jarvis-1.1.84.ipa",
+     "size": 10402724,
+     "minOSVersion": "26.0",
+     "sha256": "d0da465f789b1e6dc8ffb82e4db208b0048913f6fca0503211bc7a71412d8bca"
+    },
+    {
      "version": "1.1.83",
      "buildVersion": "347",
      "date": "2026-12-25T21:16:47-04:00",
@@ -99,16 +109,6 @@
      "size": 10239397,
      "minOSVersion": "26.0",
      "sha256": "06bb814b2aa3679969ea806d4d3999e601487100219476b8a56e3fe004720e1b"
-    },
-    {
-     "version": "1.1.79",
-     "buildVersion": "343",
-     "date": "2026-12-25T20:07:43-04:00",
-     "localizedDescription": "Testes: seção Vigilância e teste de contrato com as respostas reais da Central",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.79/Jarvis-1.1.79.ipa",
-     "size": 10201491,
-     "minOSVersion": "26.0",
-     "sha256": "a9cb9efdffbcec58fd7c923501e11865a25e9308d77d3367f28beb01effc6532"
     }
    ],
    "appPermissions": {
