@@ -405,6 +405,16 @@
    "category": "entertainment",
    "versions": [
     {
+     "version": "1.0.36",
+     "buildVersion": "36",
+     "date": "2026-12-26T09:40:44-04:00",
+     "localizedDescription": "Liberar espaço: botão que apaga os vídeos deste aparelho; depois nada baixa sozinho até pedirem",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.36/YouTube-da-Alice-1.0.36.ipa",
+     "size": 1139100,
+     "sha256": "f42aa30bed725b9484f5be19a85c12c2ecdc984291ca6c25128870aec51780db",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "1.0.35",
      "buildVersion": "35",
      "date": "2026-12-25T23:41:46-04:00",
@@ -422,16 +432,6 @@
      "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.34/YouTube-da-Alice-1.0.34.ipa",
      "size": 1122652,
      "sha256": "42668404e57a00e7a44cd3b9c9511a674826dd9832fb22eb1e94f4bd59d38a07",
-     "minOSVersion": "26.0"
-    },
-    {
-     "version": "1.0.33",
-     "buildVersion": "33",
-     "date": "2026-12-24T19:38:31-04:00",
-     "localizedDescription": "Publicação confere o IPA por dentro (segredo no programa e endereço novo) e script de conferência",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/alice-v1.0.33/YouTube-da-Alice-1.0.33.ipa",
-     "size": 1122654,
-     "sha256": "3bcff4eff026c96830a319d463ac0e08d3d8880ffd5bdbd97d8033e6a12d8ac0",
      "minOSVersion": "26.0"
     }
    ],
