@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.87",
+     "buildVersion": "351",
+     "date": "2026-12-26T09:07:15-04:00",
+     "localizedDescription": "Provedores: dizer o que foi validado e o que é só o cadastro da FreeLLM",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.87/Jarvis-1.1.87.ipa",
+     "size": 10468612,
+     "minOSVersion": "26.0",
+     "sha256": "88bfb22e846ad9320e5d1264ecfb5738a88a7c55d2b0439a96f11ee60f86535b"
+    },
+    {
      "version": "1.1.86",
      "buildVersion": "350",
      "date": "2026-12-26T07:43:32-04:00",
@@ -99,16 +109,6 @@
      "size": 10239267,
      "minOSVersion": "26.0",
      "sha256": "842e33f713c46df6e8635617ad6da47ef860891533bf649fb42c593043f81b0e"
-    },
-    {
-     "version": "1.1.82",
-     "buildVersion": "346",
-     "date": "2026-12-25T20:38:25-04:00",
-     "localizedDescription": "Lugares do clima: Conferir logo abaixo da caixa e Confirmar em cima do mapa",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.82/Jarvis-1.1.82.ipa",
-     "size": 10239268,
-     "minOSVersion": "26.0",
-     "sha256": "780897065fad52f19ca04c82dd0efa1dbc4b6d9c722f6f54f3de2b1c207c5ee0"
     }
    ],
    "appPermissions": {
