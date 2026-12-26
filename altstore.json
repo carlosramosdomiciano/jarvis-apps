@@ -61,6 +61,16 @@
    ],
    "versions": [
     {
+     "version": "1.1.89",
+     "buildVersion": "353",
+     "date": "2026-12-26T10:05:01-04:00",
+     "localizedDescription": "Ajustes: sai o código dos Vídeos da Alice (o app agora é o atalho web, só com a VPN)",
+     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.89/Jarvis-1.1.89.ipa",
+     "size": 10452933,
+     "minOSVersion": "26.0",
+     "sha256": "19e4de56b9f5b57797360cbced3a2b118cfffe8137c3de0ea68ac1cef84b2b33"
+    },
+    {
      "version": "1.1.88",
      "buildVersion": "352",
      "date": "2026-12-26T09:26:14-04:00",
@@ -99,16 +109,6 @@
      "size": 10402836,
      "minOSVersion": "26.0",
      "sha256": "b095b6704fd59630ff4fd0f0647078db59e8c4195eb79222e25bfbabdd77ef65"
-    },
-    {
-     "version": "1.1.84",
-     "buildVersion": "348",
-     "date": "2026-12-25T21:19:43-04:00",
-     "localizedDescription": "Casa 3D: campos do móvel em linhas separadas (o compilador do Linux recusava)",
-     "downloadURL": "https://github.com/carlosramosdomiciano/jarvis-apps/releases/download/v1.1.84/Jarvis-1.1.84.ipa",
-     "size": 10402724,
-     "minOSVersion": "26.0",
-     "sha256": "d0da465f789b1e6dc8ffb82e4db208b0048913f6fca0503211bc7a71412d8bca"
     }
    ],
    "appPermissions": {
